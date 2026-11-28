@@ -14,11 +14,11 @@
 #define NNTP_SECURE_PORT		563
 
 enum {
-	NNTP_CAP_LABEL_T_
+	NNTP_CAP_LABEL_
 };
 
 enum {
-	NNTP_COMP_ALGO_T_
+	NNTP_COMP_ALGO_
 };
 
 #endif /* _NBAPI_VOLTOS_NNTP_H */

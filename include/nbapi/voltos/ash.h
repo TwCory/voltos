@@ -14,7 +14,7 @@
 #define ASH_PREFIX_LEN			(16)
 
 struct sockaddr_ash {
-	__voltos_sa_family_t 		sash_family;
+	__kernel_sa_family_t 		sash_family;
 	int 				sash_ifindex;
 	__u8 				sash_channel;
 	__u32 				sash_plen;

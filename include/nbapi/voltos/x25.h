@@ -8,7 +8,7 @@
 #ifndef _NBAPI_VOLTOS_X25_H
 #define _NBAPI_VOLTOS_X25_H
 
-#define X25_L3_ETHERTYPE			0x0805
+#define X25_ETHERTYPE				0x0805
 
 enum {
 	X25_TYPE_ID_T_UNSPEC			= 0x00,

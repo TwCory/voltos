@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/wireguard.h
  *
- * 	WireGuard(R) Tunneling Protocol
+ * 	WireGuard(R) tunneling protocol
  */
 
 #ifndef _NBAPI_VOLTOS_WIREGUARD_H

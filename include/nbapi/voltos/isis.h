@@ -3,12 +3,13 @@
 /*
  *	include/nbapi/voltos/isis.h
  *
- * 	Intermediate System to Intermediate System (IS-IS) Routing Protocol
+ * 	Intermediate System to Intermediate System (IS-IS) routeing protocol
  */
 
 #ifndef _NBAPI_VOLTOS_ISIS_H
 #define _NBAPI_VOLTOS_ISIS_H
 
-#define ISIS_ETHERTYPE		0x22F4
+#define ISIS_ETHERTYPE			0x22F4
+#define ISIS_PROTOCOL			124
 
 #endif /* _NBAPI_VOLTOS_ISIS_H */

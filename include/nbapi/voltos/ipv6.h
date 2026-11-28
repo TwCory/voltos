@@ -12,6 +12,14 @@
 #define IPV6_ETHERTYPE				0x86DD
 #define IPV6_VERSION				6
 
+#define IPV6_HOP_LIMIT_MIN			1
+#define IPV6_HOP_LIMIT_MAX			255
+#define IPV6_HOP_LIMIT_DEFAULT			64
+
+#define IPV6_MTU_MIN				576
+#define IPV6_MTU_MAX				9200
+#define IPV6_MTU_DEFAULT			1500
+
 struct ipv6_hdr {
 	__u32					version:4,
 						traffic_class:8,

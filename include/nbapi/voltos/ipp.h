@@ -12,11 +12,11 @@
 #define IPP_PORT			631
 
 enum {
-	IPP_OBJECT_T_
+	IPP_OBJECT_
 };
 
 enum {
-	IPP_ATTRIBUTE_T_
+	IPP_ATTRIBUTE_
 };
 
 #endif /* _NBAPI_VOLTOS_IPP_H */

@@ -11,35 +11,60 @@
 #define _NBAPI_VOLTOS_BGP_BMP_H
 
 enum {
-	BMP_MSG_TYPE_UNSPEC
+	BMP_MSG_T_Route_Monitoring = 0,
+	BMP_MSG_T_Statistics_Report = 1,
+	BMP_MSG_T_Peer_Down_Notification = 2,
+	BMP_MSG_T_Peer_Up_Notification = 3,
+	BMP_MSG_T_Initiation = 4,
+	BMP_MSG_T_Termination = 5,
+	BMP_MSG_T_Route_Mirroring = 6,
+	__BMP_MSG_T_MAX__
 };
 
 enum {
-	BMP_PEER_TYPE_UNSPEC
+	BMP_PEER_T_Global_Instance = 0,
+	BMP_PEER_T_RD_Instance = 1,
+	BMP_PEER_T_Local_Instance = 2,
+	BMP_PEER_T_Loc_RIB_Instance = 3,
+	__BMP_PEER_T_MAX__
 };
 
 enum {
-	BMP_PEER_FLAG_TYPE0_2_
+	BMP_PEER_TYPE0_2_F_V = (1 << 0),
+	BMP_PEER_TYPE0_2_F_L = (1 << 1),
+	BMP_PEER_TYPE0_2_F_A = (1 << 2),
+	BMP_PEER_TYPE0_2_F_O = (1 << 3),
+	BMP_PEER_TYPE0_2_F_F = (1 << 4),
 };
 
 enum {
-	BMP_PEER_FLAG_TYPE3_
+	BMP_PEER_TYPE3_F_F = (1 << 0),
 };
 
 enum {
-	BMP_STATISTIC_TYPE_
+	BMP_STATISTIC_T_
 };
 
 enum {
-	BMP_INIT_INFO_TLV_
+	BMP_INIT_INFO_TLV_String = 0,
+	BMP_INIT_INFO_TLV_SysDescr = 1,
+	BMP_INIT_INFO_TLV_SysName = 2,
+	__BMP_INIT_INFO_TLV_MAX__
 };
 
 enum {
-	BMP_TERM_MSG_TLV_
+	BMP_TERM_MSG_TLV_String = 0,
+	BMP_TERM_MSG_TLV_Reason = 1,
+	__BMP_TERM_MSG_TLV_MAX__
 };
 
 enum {
-	BMP_TERM_MSG_REASON_
+	BMP_TERM_MSG_REASON_Administratively_Closed
+	BMP_TERM_MSG_REASON_Unspecified
+	BMP_TERM_MSG_REASON_Out_of_Resources
+	BMP_TERM_MSG_REASON_Redundant_Connection
+	BMP_TERM_MSG_REASON_Permenantly_Administratively_Closed
+	__BMP_TERM_MSG_REASON_MAX__
 };
 
 enum {

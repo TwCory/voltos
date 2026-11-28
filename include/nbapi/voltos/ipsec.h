@@ -9,6 +9,9 @@
 #ifndef _NBAPI_VOLTOS_IPSEC_H
 #define _NBAPI_VOLTOS_IPSEC_H
 
+#define ESP_PROTOCOL				50
+#define AH_PROTOCOL				51
+
 #define ISAKMP_PORT				500
 #define IKE_PORT				500
 #define IPSEC_PORT				1293

@@ -12,7 +12,7 @@
 #define NTP_PORT	123
 
 enum {
-	NTP_REFERENCE_ID_T_
+	NTP_REFERENCE_ID_
 };
 
 enum {
@@ -20,7 +20,7 @@ enum {
 };
 
 enum {
-	NTP_EXT_FIELD_T_
+	NTP_EXT_FIELD_
 };
 
 struct ntp_hdr {

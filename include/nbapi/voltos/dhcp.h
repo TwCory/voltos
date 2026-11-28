@@ -13,19 +13,19 @@
 #define DHCP_CLIENT_PORT	68
 
 enum {
-	DHCP_OPTION_Pad
-	DHCP_OPTION_Subnet_Mask
-	DHCP_OPTION_Time_Offset
-	DHCP_OPTION_Router
-	DHCP_OPTION_Time_Server
-	DHCP_OPTION_Name_Server
-	DHCP_OPTION_Domain_Server
-	DHCP_OPTION_Log_Server
-	DHCP_OPTION_Quote_Server
+	DHCP_OPTION_Pad,
+	DHCP_OPTION_Subnet_Mask,
+	DHCP_OPTION_Time_Offset,
+	DHCP_OPTION_Router,
+	DHCP_OPTION_Time_Server,
+	DHCP_OPTION_Name_Server,
+	DHCP_OPTION_Domain_Server,
+	DHCP_OPTION_Log_Server,
+	DHCP_OPTION_Quote_Server,
 };
 
 enum {
-	DHCP_MSG_TYPE_
+	DHCP_MSG_T_
 };
 
 struct dhcp_msg {

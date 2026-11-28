@@ -12,31 +12,31 @@
 #define NSFNET_PROTOCOL		85
 
 enum {
-	IGP_ALGORITHM_T_
+	IGP_ALGORITHM_
 };
 
 enum {
-	IGP_MSD_TYPE_T_
+	IGP_MSD_T_
 };
 
 enum {
-	IGP_LAA_ID_T_
+	IGP_LAA_ID_
 };
 
 enum {
-	IGP_METRIC_TYPE_T_
+	IGP_METRIC_T_
 };
 
 enum {
-	IGP_FAD_FLAG_F_
+	IGP_FAD_F_
 };
 
 enum {
-	IGP_CFT_ALGORITHM_T_
+	IGP_CFT_ALGORITHM_
 };
 
 enum {
-	IGP_FAPC_RULE_T_
+	IGP_FAPC_RULE_
 };
 
 #endif /* _NBAPI_VOLTOS_NSFNET_H */

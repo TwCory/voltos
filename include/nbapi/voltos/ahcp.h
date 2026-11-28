@@ -9,7 +9,7 @@
 #ifndef _NBAPI_VOLTOS_AHCP_H
 #define _NBAPI_VOLTOS_AHCP_H
 
-#define AHCP_CLIENT_PORT
-#define AHCP_SERVER_PORT
+#define AHCP_CLIENT_PORT		0
+#define AHCP_SERVER_PORT		0
 
 #endif /* _NBAPI_VOLTOS_AHCP_H */

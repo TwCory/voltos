@@ -8,12 +8,35 @@
 #ifndef _NBAPI_VOLTOS_INET_DIAG_H
 #define _NBAPI_VOLTOS_INET_DIAG_H
 
+struct inet_diag_sockid {
+
+};
+
 struct inet_diag_req {
-	__u8 idiag_family;
-	__u8 idiag_protocol;
+
 };
 
 struct inet_diag_req_v2 {
+
+};
+
+struct inet_diag_req_raw {
+
+};
+
+struct inet_diag_bytecode_op {
+
+};
+
+struct inet_diag_hostcond {
+
+};
+
+struct inet_diag_markcond {
+
+};
+
+struct inet_diag_msg {
 
 };
 

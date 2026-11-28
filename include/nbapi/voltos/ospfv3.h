@@ -9,4 +9,7 @@
 #ifndef _NBAPI_VOLTOS_OSPFV3_H
 #define _NBAPI_VOLTOS_OSPFV3_H
 
+#define OSPFV3_PROTOCOL		89
+#define OSPFV3_VERSION		3
+
 #endif /* _NBAPI_VOLTOS_OSPFV3_H */
