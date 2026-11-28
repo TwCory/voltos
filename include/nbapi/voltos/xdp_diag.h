@@ -9,7 +9,8 @@
 #define _NBAPI_VOLTOS_XDP_DIAG_H
 
 struct xdp_diag_req {
-
+	__u8 xdiag_family;
+	__u8 xdiag_protocol;
 };
 
 #endif /* _NBAPI_VOLTOS_XDP_DIAG_H */

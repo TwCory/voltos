@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/vines.h
  *
- * 	Banyan VINES Socket Family
+ * 	Banyan VINES (AF_VINES) Socket Family
  */
 
 #ifndef _NBAPI_VOLTOS_VINES_H

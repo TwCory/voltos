@@ -3,6 +3,7 @@
 /*
  *	include/nbapi/voltos/zwave.h
  *
+ *	Z-Wave automation protocol
  */
 
 #ifndef _NBAPI_VOLTOS_ZWAVE_H

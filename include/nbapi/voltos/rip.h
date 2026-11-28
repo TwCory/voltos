@@ -15,8 +15,8 @@
 #define RIP_INFINITY				16
 #define RIP_PORT				520
 
-#define RIP_V1					1
-#define RIP_V2					2
+#define RIPv1					1
+#define RIPv2					2
 
 #define RIP_METRIC_MIN				1
 #define RIP_METRIC_MAX				15

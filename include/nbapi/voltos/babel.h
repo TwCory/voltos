@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/babel.h
  *
- * 	Babel Routing Protocol
+ * 	Babel routing protocol
  */
 
 #ifndef _NBAPI_VOLTOS_BABEL_H

@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/yellow.h
  *
- * 	Yellow Alarms
+ * 	Yellow alarms
  */
 
 #ifndef _NBAPI_VOLTOS_YELLOW_H

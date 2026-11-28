@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/acct.h
  *
- * 	Generic Accounting Definitions
+ * 	Generic accounting definitions
  */
 
 #ifndef _NBAPI_VOLTOS_ACCT_H
@@ -17,7 +17,7 @@ typedef __u32 				__comp2_t;
 #define ACCT_CMD			(16)
 #define ACCT_VERSION			(2)
 
-struct __voltos_acct {
+struct __acct_v2 {
 	char 				ac_flag;
 	char 				ac_version;
 	__u16 				ac_uid16;
@@ -42,7 +42,7 @@ struct __voltos_acct {
 	__u32 				ac_gid;
 };
 
-struct __voltos_acct_v3 {
+struct __acct_v3 {
 	char 				ac_flag;
 	char 				ac_version;
 	__u16 				ac_terminal;

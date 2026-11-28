@@ -3,6 +3,7 @@
 /*
  *	include/nbapi/voltos/vc-group.h
  *
+ *	Virtual Circuit Group
  */
 
 #ifndef _NBAPI_VOLTOS_VC_GROUP_H

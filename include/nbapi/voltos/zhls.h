@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/zhls.h
  *
- * 	Zone-Based Heirarchical Link State (ZHLS)
+ * 	Zone-based Heirarchical Link State (ZHLS)
  */
 
 #ifndef _NBAPI_VOLTOS_ZHLS_H

@@ -9,6 +9,7 @@
 #ifndef _NBAPI_VOLTOS_GRE_H
 #define _NBAPI_VOLTOS_GRE_H
 
-#define GRE_CHANNEL_ID_ETHERTYPE	0xB7EA
+#define GRE_ETHERTYPE			0xB7EA
+#define GRE_PROTOCOL			47
 
 #endif /* _NBAPI_VOLTOS_GRE_H */

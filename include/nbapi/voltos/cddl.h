@@ -10,7 +10,7 @@
 #define _NBAPI_VOLTOS_CDDL_H
 
 enum {
-	CDDL_OPERATOR_T_
+	CDDL_OPERATOR_
 };
 
 #endif /* _NBAPI_VOLTOS_CDDL_H */

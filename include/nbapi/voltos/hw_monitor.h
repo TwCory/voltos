@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/hw_monitor.h
  *
- * 	Hardware Monitoring
+ * 	Hardware monitoring
  */
 
 #ifndef _NBAPI_VOLTOS_HW_MONITOR_H

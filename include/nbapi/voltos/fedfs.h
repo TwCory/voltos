@@ -10,7 +10,7 @@
 #define _NBAPI_VOLTOS_FEDFS_H
 
 enum {
-	FEDFS_OID_T_
+	FEDFS_OID_
 };
 
 #endif /* _NBAPI_VOLTOS_FEDFS_H */

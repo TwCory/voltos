@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/hw_module.h
  *
- * 	Hardware Module
+ * 	Hardware module
  */
 
 #ifndef _NBAPI_VOLTOS_HW_MODULE_H

@@ -9,7 +9,8 @@
 #define _NBAPI_VOLTOS_VM_SOCK_DIAG_H
 
 struct vm_sock_diag_req {
-
+	__u8 vdiag_family;
+	__u8 vdiag_protocol;
 };
 
 #endif /* _NBAPI_VOLTOS_VM_SOCK_DIAG_H */

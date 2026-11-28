@@ -46,28 +46,32 @@ typedef union {
 	double				s_float64[FLOAT128_LEN64];
 } __attribute__ ((packed)) __f128;
 
-typedef __u16				__be16;
-typedef __u32				__be32;
-typedef __u64				__be64;
-typedef __u128				__be128;
+#ifndef __bitwise
+#define __bitwise
+#endif /* __bitwise */
 
-typedef __u16				__le16;
-typedef __u32				__le32;
-typedef __u64				__le64;
-typedef __u128				__le128;
+typedef __u16	__bitwise		__be16;
+typedef __u32	__bitwise		__be32;
+typedef __u64	__bitwise		__be64;
+typedef __u128	__bitwise		__be128;
 
-typedef __u16				__net16;
-typedef __u32				__net32;
-typedef __u64				__net64;
-typedef __u128				__net128;
+typedef __u16	__bitwise		__le16;
+typedef __u32	__bitwise		__le32;
+typedef __u64	__bitwise		__le64;
+typedef __u128	__bitwise		__le128;
 
-typedef __u16				__host16;
-typedef __u32				__host32;
-typedef __u64				__host64;
-typedef __u128				__host128;
+typedef __u16	__bitwise		__net16;
+typedef __u32	__bitwise		__net32;
+typedef __u64	__bitwise		__net64;
+typedef __u128	__bitwise		__net128;
 
-typedef __u16				__csum16;
-typedef __u32				__csum32;
+typedef __u16	__bitwise		__host16;
+typedef __u32	__bitwise		__host32;
+typedef __u64	__bitwise		__host64;
+typedef __u128	__bitwise		__host128;
+
+typedef __u16	__bitwise		__csum16;
+typedef __u32	__bitwise		__csum32;
 
 #define __aligned_i64			__i64		__attribute__ ((aligned(8)))
 #define __aligned_u64			__u64		__attribute__ ((aligned(8)))

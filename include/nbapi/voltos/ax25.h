@@ -11,11 +11,13 @@
 #include <voltos/socket.h>
 #include <voltos/types.h>
 
+#define AX25_PROTOCOL		93
+
 #define AX25_DIGIS_MAX		8
-#define AX25_CALL_SIZE		6
+#define AX25_CALL_LEN		6
 
 struct ax25_addr {
-	char			s_call[AX25_CALL_SIZE];
+	char			s_call[AX25_CALL_LEN];
 	char			s_ssid;
 };
 

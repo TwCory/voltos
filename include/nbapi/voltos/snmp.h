@@ -13,10 +13,8 @@
 
 #define SNMP_PORT				161
 #define SNMP_TRAP_PORT				162
-
 #define SMUX_PORT				199
-
-#define SECURE_SNMP_PORT			10161
-#define SECURE_SNMP_TRAP_PORT			10162
+#define SNMP_SECURE_PORT			10161
+#define SNMP_TRAP_SECURE_PORT			10162
 
 #endif /* _NBAPI_VOLTOS_SNMP_H */

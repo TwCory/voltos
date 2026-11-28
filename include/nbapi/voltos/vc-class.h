@@ -3,6 +3,7 @@
 /*
  *	include/nbapi/voltos/vc-class.h
  *
+ *	Virtual Circuit Class
  */
 
 #ifndef _NBAPI_VOLTOS_VC_CLASS_H

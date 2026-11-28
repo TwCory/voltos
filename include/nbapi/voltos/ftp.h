@@ -16,7 +16,7 @@
 #define FTPS_CONTROL_PORT				990
 
 enum {
-	FTP_CMD_T_
+	FTP_CMD_
 };
 
 #endif /* _NBAPI_VOLTOS_FTP_H */

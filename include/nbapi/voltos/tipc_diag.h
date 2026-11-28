@@ -9,7 +9,8 @@
 #define _NBAPI_VOLTOS_TIPC_DIAG_H
 
 struct tipc_diag_req {
-
+	__u8 tdiag_family;
+	__u8 tdiag_protocol;
 };
 
 #endif /* _NBAPI_VOLTOS_TIPC_DIAG_H */

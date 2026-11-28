@@ -29,4 +29,7 @@ struct sockaddr_dn {
 	struct dn_naddr			sdn_naddr;
 };
 
+#define sdn_nodeaddrl			sdn_naddr.a_len
+#define sdn_nodeaddr			sdn_naddr.a_addr
+
 #endif /* _NBAPI_VOLTOS_DECNET_H */

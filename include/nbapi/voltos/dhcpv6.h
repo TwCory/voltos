@@ -12,6 +12,10 @@
 #define DHCPV6_CLIENT_PORT	546
 #define DHCPV6_SERVER_PORT	547
 
+enum {
+	DHCPV6_OPTION_
+};
+
 struct dhcpv6_msg {
 
 };

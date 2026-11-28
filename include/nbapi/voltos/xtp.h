@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/xtp.h
  *
- * 	Xpress Transport Protocol (XTP)
+ * 	eXpress Transport Protocol (XTP)
  */
 
 #ifndef _NBAPI_VOLTOS_XTP_H

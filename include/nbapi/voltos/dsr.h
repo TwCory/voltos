@@ -9,4 +9,6 @@
 #ifndef _NBAPI_VOLTOS_DSR_H
 #define _NBAPI_VOLTOS_DSR_H
 
+#define DSR_PROTOCOL	48
+
 #endif /* _NBAPI_VOLTOS_DSR_H */

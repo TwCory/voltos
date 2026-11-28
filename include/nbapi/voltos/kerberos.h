@@ -3,13 +3,13 @@
 /*
  *	include/nbapi/voltos/kerberos.h
  *
- * 	Kerberos Authentication Protocol
+ * 	Kerberos authentication protocol
  */
 
 #ifndef _NBAPI_VOLTOS_KERBEROS_H
 #define _NBAPI_VOLTOS_KERBEROS_H
 
-#define KERBEROS_PORT					88
+#define KERBEROS_AUTH_PORT				88
 #define KERBEROS_LOGIN_PORT				543
 #define KERBEROS_SHELL_PORT				544
 #define KERBEROS_ADMIN_PORT				749
