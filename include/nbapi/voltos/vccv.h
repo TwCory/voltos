@@ -3,6 +3,7 @@
 /*
  *	include/nbapi/voltos/vccv.h
  *
+ *	Virtual Circuit Connection Verification (VCCV)
  */
 
 #ifndef _NBAPI_VOLTOS_VCCV_H

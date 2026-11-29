@@ -16,4 +16,8 @@ enum {
 	__DECNET_ROUTE_P_MAX__
 };
 
+enum {
+	DECNET_ROUTE_F_Default,
+};
+
 #endif /* _NBAPI_VOLTOS_DECNET_ROUTE_H */

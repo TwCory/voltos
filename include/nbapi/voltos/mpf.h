@@ -3,6 +3,7 @@
 /*
  *	include/nbapi/voltos/mpf.h
  *
+ *	Multi-Processor Forwarding (MPF)
  */
 
 #ifndef _NBAPI_VOLTOS_MPF_H

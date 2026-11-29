@@ -3,6 +3,7 @@
 /*
  *	include/nbapi/voltos/x3.h
  *
+ *	ITU-T X.3
  */
 
 #ifndef _NBAPI_VOLTOS_X3_H

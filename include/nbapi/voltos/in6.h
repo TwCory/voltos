@@ -32,7 +32,7 @@ struct in6_addr {
 };
 
 struct sockaddr_in6 {
-	__voltos_sa_family_t		sin6_family;
+	__kernel_sa_family_t		sin6_family;
 	__net16				sin6_port;
 	__net32				sin6_flowinfo;
 	struct in6_addr			sin6_addr;

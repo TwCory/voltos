@@ -95,7 +95,7 @@ enum {
 #define XDP_SOCKOPT_MAX				(__XDP_SOCKOPT_T_MAX__ - 1)
 
 struct sockaddr_xdp {
-	__voltos_sa_family_t 			sxdp_family;
+	__kernel_sa_family_t 			sxdp_family;
 	__u16 					sxdp_flags;
 	__u32 					sxdp_ifindex;
 	__u32 					sxdp_queue_id;

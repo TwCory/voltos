@@ -10,4 +10,8 @@
 
 #define X25_PROFILE_NAME_SIZE		(32)
 
+enum {
+	X25_PROFILE_A_
+};
+
 #endif /* _NBAPI_VOLTOS_X25_PROFILE_H */
