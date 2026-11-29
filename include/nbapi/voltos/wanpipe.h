@@ -13,7 +13,7 @@
 #include <voltos/types.h>
 
 struct sockaddr_wanpipe {
-	__voltos_sa_family_t 		swanpipe_family;
+	__kernel_sa_family_t 		swanpipe_family;
 };
 
 #endif /* _NBAPI_VOLTOS_WANPIPE_H */

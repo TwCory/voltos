@@ -15,7 +15,7 @@
 #define IPX_NODE_LEN			(6)
 
 struct sockaddr_ipx {
-	__voltos_sa_family_t 		sipx_family;
+	__kernel_sa_family_t 		sipx_family;
 	__net16 			sipx_port;
 	__net32 			sipx_network;
 	unsigned char 			sipx_node[IPX_NODE_LEN];

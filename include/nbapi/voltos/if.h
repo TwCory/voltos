@@ -26,9 +26,13 @@
 #define ALTIFNAMSIZ					(128)
 #endif /* ALTIFNAMSIZ */
 
-typedef int 						__voltos_if_index_t;
+#ifndef IF_NAME_SIZE
+#define IF_NAME_SIZE					IFNAMSIZ
+#endif /* IF_NAME_SIZE */
 
-enum __voltos_if_flags {
+typedef int 						__kernel_if_index_t;
+
+enum __kernel_if_flags {
 	IFF_UP						= (1 << 0),
 #define IFF_UP						IFF_UP
 	IFF_BROADCAST					= (1 << 1),
@@ -71,7 +75,7 @@ enum __voltos_if_flags {
 #define IFF_VOLATILE					IFF_VOLATILE
 };
 
-typedef enum __voltos_if_flags 				__voltos_if_flags_t;
+typedef enum __voltos_if_flags 				__kernel_if_flags_t;
 
 enum {
 	IF_STATE_T_UNKNOWN				= 0,

@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/mpls.h
  *
- * 	Multi-Protocol Label Switching (MPLS) Socket Family
+ * 	Multi-Protocol Label Switching (MPLS)
  */
 
 #ifndef _NBAPI_VOLTOS_MPLS_H
@@ -20,7 +20,7 @@ struct mpls_shim_hdr {
 };
 
 struct sockaddr_mpls {
-	__voltos_sa_family_t 		smpls_family;
+	__kernel_sa_family_t 		smpls_family;
 };
 
 #endif /* _NBAPI_VOLTOS_MPLS_H */

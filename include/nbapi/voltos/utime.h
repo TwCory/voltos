@@ -11,8 +11,8 @@
 #include <voltos/types.h>
 
 struct utimbuf {
-	__voltos_old_time_t actime;
-	__voltos_old_time_t modtime;
+	__kernel_old_time_t actime;
+	__kernel_old_time_t modtime;
 };
 
 #endif /* _NBAPI_VOLTOS_UTIME_H */

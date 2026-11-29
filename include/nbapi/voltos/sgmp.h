@@ -9,5 +9,8 @@
 #ifndef _NBAPI_VOLTOS_SGMP_H
 #define _NBAPI_VOLTOS_SGMP_H
 
+enum {
+	SGMP_VSC_
+};
 
 #endif /* _NBAPI_VOLTOS_SGMP_H */

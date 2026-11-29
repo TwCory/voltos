@@ -16,7 +16,7 @@ struct iso_addr {
 };
 
 struct sockaddr_iso {
-	__voltos_sa_family_t 		siso_family;
+	__kernel_sa_family_t 		siso_family;
 	struct iso_addr 		siso_addr;
 };
 

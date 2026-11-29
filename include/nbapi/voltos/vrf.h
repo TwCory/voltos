@@ -10,17 +10,7 @@
 #define _NBAPI_VOLTOS_VRF_H
 
 #define VRF_NAME_SIZE					(32)
-#define VRF_COMMENT_SIZE				(100)
 
-typedef unsigned int 					__voltos_vrf_id_t;
-
-enum vrf_instance_type {
-	VRF_INSTANCE_TYPE_UNSPEC			= 0,
-	VRF_INSTANCE_TYPE_IPV4_ONLY			= 1,
-	VRF_INSTANCE_TYPE_PROTOCOL_INDEPENDENT		= 2,
-	__VRF_INSTANCE_TYPE_MAX__
-};
-
-#define VRF_INSTANCE_TYPE_MAX				(__VRF_INSTANCE_TYPE_MAX__ - 1)
+typedef unsigned int					__kernel_vrf_id_t;
 
 #endif /* _NBAPI_VOLTOS_VRF_H */

@@ -12,7 +12,7 @@
 #include <voltos/types.h>
 
 struct sockaddr_netbios {
-	__voltos_sa_family_t 		snetbios_family;
+	__kernel_sa_family_t 		snetbios_family;
 };
 
 #endif /* _NBAPI_VOLTOS_NETBIOS_H */

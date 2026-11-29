@@ -13,7 +13,7 @@
 #include <voltos/types.h>
 
 struct sockaddr_nfc {
-	__voltos_sa_family_t 		snfc_family;
+	__kernel_sa_family_t 		snfc_family;
 };
 
 #endif /* _NBAPI_VOLTOS_NFC_H */

@@ -1,56 +1,53 @@
 // SPDX-License-Identifier: BSD-3-Clause
 
 /*
- *	include/nbapi/voltos/ipv6_route.h
+ *	include/nbapi/voltos/ip6_route.h
  *
  *	IPv6 Router
  */
 
-#ifndef _NBAPI_VOLTOS_IPV6_ROUTE_H
-#define _NBAPI_VOLTOS_IPV6_ROUTE_H
+#ifndef _NBAPI_VOLTOS_IP6_ROUTE_H
+#define _NBAPI_VOLTOS_IP6_ROUTE_H
 
 enum {
+	IP6_ROUTE_P_UNSPEC,
 	IP6_ROUTE_P_Application,
-
 	IP6_ROUTE_P_Babel,
 	IP6_ROUTE_P_BATMAN_Advanced,
 	IP6_ROUTE_P_BGP,
-
 	IP6_ROUTE_P_Connected,
-
 	IP6_ROUTE_P_DSR,
-
 	IP6_ROUTE_P_EIGRP,
-
 	IP6_ROUTE_P_HSLS,
-
 	IP6_ROUTE_P_IDPR,
 	IP6_ROUTE_P_IDRP,
 	IP6_ROUTE_P_ISIS,
-
 	IP6_ROUTE_P_LISP,
 	IP6_ROUTE_P_Local,
-
 	IP6_ROUTE_P_MIP,
-
 	IP6_ROUTE_P_ND,
 	IP6_ROUTE_P_NEMO,
 	IP6_ROUTE_P_NHRP,
-
+	IP6_ROUTE_P_OLSR,
+	IP6_ROUTE_P_OMP,
+	IP6_ROUTE_P_OpenFabric,
+	IP6_ROUTE_P_OSPFv3,
 	IP6_ROUTE_P_PNNI,
-
 	IP6_ROUTE_P_RIPng,
 	IP6_ROUTE_P_RPL,
-
 	IP6_ROUTE_P_SDRP,
 	IP6_ROUTE_P_Shim6,
 	IP6_ROUTE_P_Static,
-
 	IP6_ROUTE_P_ZHLS,
+	__IP6_ROUTE_P_MAX__
 };
 
 enum {
-	IP6_ROUTE_F_
+	IP6_ROUTE_F_Anycast,
+	IP6_ROUTE_F_Default,
+	IP6_ROUTE_F_Multicast,
+	IP6_ROUTE_F_Replicated,
+	IP6_ROUTE_F_Unicast,
 };
 
-#endif /* _NBAPI_VOLTOS_IPV6_ROUTE_H */
+#endif /* _NBAPI_VOLTOS_IP6_ROUTE_H */

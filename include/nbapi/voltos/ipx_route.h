@@ -9,6 +9,7 @@
 #define _NBAPI_VOLTOS_IPX_ROUTE_H
 
 enum {
+	IPX_ROUTE_P_UNSPEC,
 	IPX_ROUTE_P_Connected,
 	IPX_ROUTE_P_EIGRP,
 	IPX_ROUTE_P_Local,
@@ -17,6 +18,7 @@ enum {
 	IPX_ROUTE_P_NMSP,
 	IPX_ROUTE_P_RIP,
 	IPX_ROUTE_P_Static,
+	__IPX_ROUTE_P_MAX__
 };
 
 #endif /* _NBAPI_VOLTOS_IPX_ROUTE_H */

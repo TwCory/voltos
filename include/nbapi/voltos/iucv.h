@@ -12,7 +12,7 @@
 #include <voltos/types.h>
 
 struct sockaddr_iucv {
-	__voltos_sa_family_t 		siucv_family;
+	__kernel_sa_family_t 		siucv_family;
 };
 
 #endif /* _NBAPI_VOLTOS_IUCV_H */

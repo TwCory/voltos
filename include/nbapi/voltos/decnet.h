@@ -21,7 +21,7 @@ struct dn_naddr {
 };
 
 struct sockaddr_dn {
-	__voltos_sa_family_t 		sdn_family;
+	__kernel_sa_family_t 		sdn_family;
 	__u8				sdn_flags;
 	__u8 				sdn_objnum;
 	__net16 			sdn_objnamel;

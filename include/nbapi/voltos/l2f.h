@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/l2f.h
  *
- * 	Layer 2 Forwarding (L2F) Tunneling Protocol
+ * 	Layer 2 Forwarding (L2F) tunneling protocol
  */
 
 #ifndef _NBAPI_VOLTOS_L2F_H

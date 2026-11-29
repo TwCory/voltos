@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/attribute.h
  *
- * 	Generic Attribute
+ * 	Generic attribute definitions
  */
 
 #ifndef _NBAPI_VOLTOS_ATTRIBUTE_H

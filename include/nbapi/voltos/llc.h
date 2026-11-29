@@ -13,7 +13,7 @@
 #include <voltos/types.h>
 
 struct sockaddr_llc {
-	__voltos_sa_family_t 		sllc_family;
+	__kernel_sa_family_t 		sllc_family;
 };
 
 #endif /* _NBAPI_VOLTOS_LLC_H */

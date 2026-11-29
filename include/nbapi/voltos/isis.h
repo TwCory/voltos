@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/isis.h
  *
- * 	Intermediate System to Intermediate System (IS-IS) routeing protocol
+ * 	Intermediate System to Intermediate System (IS-IS) rout(e)ing protocol
  */
 
 #ifndef _NBAPI_VOLTOS_ISIS_H

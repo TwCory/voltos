@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/mka.h
  *
- * 	MACsec Key Agreement (MKA)
+ * 	MACsec Key Agreement (MKA) protocol
  */
 
 #ifndef _NBAPI_VOLTOS_MKA_H

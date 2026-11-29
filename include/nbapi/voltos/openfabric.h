@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/openfabric.h
  *
- * 	OpenFabric Routing Protocol
+ * 	OpenFabric routing protocol
  */
 
 #ifndef _NBAPI_VOLTOS_OPENFABRIC_H

@@ -23,12 +23,12 @@ enum {
 };
 
 enum {
-	WESP_VERSION_T_RFC5840			= 0,
-#define WESP_VERSION_RFC5840			WESP_VERSION_T_RFC5840
-	__WESP_VERSION_T_MAX__
+	WESP_VERSION_RFC5840			= 0,
+#define WESP_VERSION_RFC5840			WESP_VERSION_RFC5840
+	__WESP_VERSION_MAX__
 };
 
-#define WESP_VERSION_MAX			(__WESP_VERSION_T_MAX__ - 1)
+#define WESP_VERSION_MAX			(__WESP_VERSION_MAX__ - 1)
 
 struct wesp_hdr {
 	__u8 					next_header;

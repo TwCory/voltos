@@ -10,19 +10,19 @@
 #define _NBAPI_VOLTOS_NTS_H
 
 enum {
-	NTS_KER_TYPE_T_
+	NTS_KER_TYPE_
 };
 
 enum {
-	NTS_NEXT_PROTOCOL_T_
+	NTS_NEXT_PROTOCOL_
 };
 
 enum {
-	NTS_ERROR_T_
+	NTS_ERR_
 };
 
 enum {
-	NTS_WARNING_T_
+	NTS_WARN_
 };
 
 #endif /* _NBAPI_VOLTOS_NTS_H */

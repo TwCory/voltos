@@ -10,11 +10,11 @@
 #define _NBAPI_VOLTOS_NHRP_H
 
 enum {
-	NHRP_PKT_T_
+	NHRP_PKT_TYPE_
 };
 
 enum {
-	NHRP_EXT_T_
+	NHRP_EXT_TYPE_
 };
 
 #endif /* _NBAPI_VOLTOS_NHRP_H */

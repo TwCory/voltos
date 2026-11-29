@@ -3,6 +3,7 @@
 /*
  *	include/nbapi/voltos/mih.h
  *
+ *	Media-Independent Handover (MIH)
  */
 
 #ifndef _NBAPI_VOLTOS_MIH_H

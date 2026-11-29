@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/nvgre.h
  *
- * 	Network Virtualization Using Generic Routing Encapsulation (NVGRE)
+ * 	Network Virtualization using Generic Routing Encapsulation (NVGRE)
  */
 
 #ifndef _NBAPI_VOLTOS_NVGRE_H

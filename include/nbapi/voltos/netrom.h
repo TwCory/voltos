@@ -12,7 +12,7 @@
 #include <voltos/types.h>
 
 struct sockaddr_netrom {
-	__voltos_sa_family_t 		snetrom_family;
+	__kernel_sa_family_t 		snetrom_family;
 };
 
 #endif /* _NBAPI_VOLTOS_NETROM_H */

@@ -9,15 +9,15 @@
 #define _NBAPI_VOLTOS_KINK_H
 
 enum {
-	KINK_MSG_TYPE_T_
+	KINK_MSG_TYPE_
 };
 
 enum {
-	KINK_NEXT_PAYLOAD_T_
+	KINK_NEXT_PAYLOAD_
 };
 
 enum {
-	KINK_ERROR_T_
+	KINK_ERR_
 };
 
 #endif /* _NBAPI_VOLTOS_KINK_H */

@@ -17,7 +17,7 @@ struct mctp_addr {
 };
 
 struct sockaddr_mctp {
-	__voltos_sa_family_t 		smctp_family;
+	__kernel_sa_family_t 		smctp_family;
 	struct mctp_addr 		smctp_addr;
 };
 

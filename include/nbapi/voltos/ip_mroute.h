@@ -13,4 +13,8 @@ enum {
 	MROUTE_F_
 };
 
+enum {
+	MROUTE_IF_F_
+};
+
 #endif /* _NBAPI_VOLTOS_IP_MROUTE_H */

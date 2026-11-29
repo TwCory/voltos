@@ -18,7 +18,7 @@
 #define SNA_LINK_LEN			(8)
 
 struct sockaddr_sna {
-	__voltos_sa_family_t 		ssna_family;
+	__kernel_sa_family_t 		ssna_family;
 	__u8				ssna_len;
 
 	unsigned char 			ssna_node[SNA_NODE_LEN];

@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/ident.h
  *
- * 	Ident Protocol
+ * 	Ident protocol
  */
 
 #ifndef _NBAPI_VOLTOS_IDENT_H

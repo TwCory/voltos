@@ -10,9 +10,11 @@
 #define _NBAPI_VOLTOS_IP_ROUTE_H
 
 enum {
+	IP_ROUTE_P_UNSPEC,
 	IP_ROUTE_P_Application,
 	IP_ROUTE_P_AODV,
 	IP_ROUTE_P_Babel,
+	IP_ROUTE_P_BATMAN_Advanced,
 	IP_ROUTE_P_BGP,
 	IP_ROUTE_P_Connected,
 	IP_ROUTE_P_DSR,
@@ -36,11 +38,18 @@ enum {
 	IP_ROUTE_P_SDRP,
 	IP_ROUTE_P_Static,
 	IP_ROUTE_P_ZHLS,
+	__IP_ROUTE_P_MAX__
 };
 
 enum {
+	IP_ROUTE_F_Anycast,
+	IP_ROUTE_F_Broadcast,
 	IP_ROUTE_F_Default,
 	IP_ROUTE_F_Multicast,
+	IP_ROUTE_F_Next_Hop_Override,
+	IP_ROUTE_F_PFR_Override,
+	IP_ROUTE_F_Replicated,
+	IP_ROUTE_F_Unicast,
 };
 
 #endif /* _NBAPI_VOLTOS_IP_ROUTE_H */

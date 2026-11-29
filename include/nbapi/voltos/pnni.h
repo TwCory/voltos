@@ -9,4 +9,6 @@
 #ifndef _NBAPI_VOLTOS_PNNI_H
 #define _NBAPI_VOLTOS_PNNI_H
 
+#define PNNI_PROTOCOL		102
+
 #endif /* _NBAPI_VOLTOS_PNNI_H */

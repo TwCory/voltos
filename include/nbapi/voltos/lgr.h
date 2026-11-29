@@ -3,6 +3,7 @@
 /*
  *	include/nbapi/voltos/lgr.h
  *
+ *	Label Generation Ruleset (LGR)
  */
 
 #ifndef _NBAPI_VOLTOS_LGR_H

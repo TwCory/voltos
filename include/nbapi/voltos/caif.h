@@ -12,7 +12,7 @@
 #include <voltos/types.h>
 
 struct sockaddr_caif {
-	__voltos_sa_family_t 		scaif_family;
+	__kernel_sa_family_t 		scaif_family;
 };
 
 #endif /* _NBAPI_VOLTOS_CAIF_H */

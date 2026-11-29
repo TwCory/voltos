@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/module.h
  *
- * 	Loadable Module Support
+ * 	Loadable module support
  */
 
 #ifndef _NBAPI_VOLTOS_MODULE_H

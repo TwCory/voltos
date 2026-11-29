@@ -16,7 +16,7 @@ enum {
 };
 
 enum {
-	NTP_KISS_O_DEATH_T_
+	NTP_KISS_O_DEATH_
 };
 
 enum {
