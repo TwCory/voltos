@@ -3,7 +3,7 @@
 /*
  *	include/voltos/sockopt.h
  *
- * 	Socket Options
+ * 	Socket options
  */
 
 #ifndef _VOLTOS_SOCKOPT_H

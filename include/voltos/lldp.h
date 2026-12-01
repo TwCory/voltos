@@ -3,6 +3,7 @@
 /*
  *	include/voltos/lldp.h
  *
+ *	Link-Layer Discovery Protocol (LLDP)
  */
 
 #ifndef _VOLTOS_LLDP_H

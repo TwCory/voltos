@@ -3,6 +3,7 @@
 /*
  *	include/voltos/lapb.h
  *
+ *	Link Access Procedure, Balanced (LAPB)
  */
 
 #ifndef _VOLTOS_LAPB_H

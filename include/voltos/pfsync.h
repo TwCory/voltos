@@ -3,7 +3,7 @@
 /*
  *	include/voltos/pfsync.h
  *
- * 	Packet Filter Synchronizer (PfSync) Protocol
+ * 	Packet Filter Synchronizer (PfSync) protocol
  */
 
 #ifndef _VOLTOS_PFSYNC_H

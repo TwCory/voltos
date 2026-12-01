@@ -3,7 +3,7 @@
 /*
  *	include/voltos/pool.h
  *
- * 	Generic Object Pools
+ * 	Generic object pools
  */
 
 #ifndef _VOLTOS_POOL_H

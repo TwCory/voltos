@@ -3,7 +3,7 @@
 /*
  *	include/voltos/iostream.h
  *
- * 	Generic I/O Streams
+ * 	Generic I/O streams
  */
 
 #ifndef _VOLTOS_IOSTREAM_H

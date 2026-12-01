@@ -3,7 +3,7 @@
 /*
  *	include/voltos/pool_types.h
  *
- * 	Generic Object Pools
+ * 	Generic object pools
  */
 
 #ifndef _VOLTOS_POOL_TYPES_H
@@ -16,7 +16,7 @@ typedef struct pool {
 	char		*comment;
 	unsigned int 	entry_max;
 	unsigned int	entry_total;
-	refcount_t	ref_count;
+	refcount_t	refcount;
 	void		**data;
 } pool_t;
 

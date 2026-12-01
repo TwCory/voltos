@@ -13,7 +13,7 @@
 
 struct table_map {
 	const char name[TABLE_MAP_NAME_SIZE];
-	refcount_t ref_count;
+	refcount_t refcount;
 };
 
 #endif /* _VOLTOS_TABLE_MAP_H */

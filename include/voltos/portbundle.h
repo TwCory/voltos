@@ -13,7 +13,7 @@
 
 struct portbundle {
 	const char *name;
-	refcount_t ref_count;
+	refcount_t refcount;
 };
 
 #endif /* _VOLTOS_PORTBUNDLE_H */

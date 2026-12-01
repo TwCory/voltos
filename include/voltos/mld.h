@@ -3,6 +3,7 @@
 /*
  *	include/voltos/mld.h
  *
+ *	Multicast Listener Discovery (MLD)
  */
 
 #ifndef _VOLTOS_MLD_H

@@ -3,6 +3,7 @@
 /*
  *	include/voltos/mpi.h
  *
+ *	Multi-Precision Integers
  */
 
 #ifndef _VOLTOS_MPI_H

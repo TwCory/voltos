@@ -3,7 +3,7 @@
 /*
  *	include/voltos/hash_tree.h
  *
- * 	Hash Trees
+ * 	Hash trees
  */
 
 #ifndef _VOLTOS_HASH_TREE_H

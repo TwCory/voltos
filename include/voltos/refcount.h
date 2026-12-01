@@ -3,7 +3,7 @@
 /*
  *	include/voltos/refcount.h
  *
- * 	Reference Counting
+ * 	Reference counting
  */
 
 #ifndef _VOLTOS_REFCOUNT_H

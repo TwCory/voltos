@@ -1,13 +1,13 @@
 // SPDX-License-Identifier: BSD-3-Clause
 
 /*
- *	include/voltos/oscp.h
+ *	include/voltos/ocsp.h
  *
  */
 
-#ifndef _VOLTOS_OSCP_H
-#define _VOLTOS_OSCP_H
+#ifndef _VOLTOS_OCSP_H
+#define _VOLTOS_OCSP_H
 
-#include <nbapi/voltos/oscp.h>
+#include <nbapi/voltos/ocsp.h>
 
-#endif /* _VOLTOS_OSCP_H */
+#endif /* _VOLTOS_OCSP_H */

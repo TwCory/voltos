@@ -11,7 +11,7 @@
 #include <sys/statvfs.h>
 #include <nbapi/voltos/statvfs.h>
 
-struct vs_statvfs {
+struct k_statvfs {
 
 };
 

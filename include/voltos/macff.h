@@ -3,6 +3,7 @@
 /*
  *	include/voltos/macff.h
  *
+ *	MAC forced forwarding
  */
 
 #ifndef _VOLTOS_MACFF_H

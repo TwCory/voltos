@@ -3,7 +3,7 @@
 /*
  *	include/voltos/rarp.h
  *
- * 	Reverse ARP (RARP)
+ * 	Reverse Address Resolution Protocol (RARP)
  */
 
 #ifndef _VOLTOS_RARP_H

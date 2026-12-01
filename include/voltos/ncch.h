@@ -3,6 +3,7 @@
 /*
  *	include/voltos/ncch.h
  *
+ *	NETCONF Configuration Client Home
  */
 
 #ifndef _VOLTOS_NCCH_H

@@ -13,7 +13,7 @@
 
 struct translate_entry {
 	const char 				name[TRANSLATE_NAME_SIZE];
-	refcount_t 				ref_count;
+	refcount_t 				refcount;
 };
 
 #endif /* _VOLTOS_TRANSLATE_H */

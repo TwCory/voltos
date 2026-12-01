@@ -3,6 +3,7 @@
 /*
  *	include/voltos/rgmp.h
  *
+ *	Router-port Group Management Protocol (RGMP)
  */
 
 #ifndef _VOLTOS_RGMP_H

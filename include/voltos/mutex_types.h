@@ -3,7 +3,7 @@
 /*
  *	include/voltos/mutex_types.h
  *
- * 	Mutual Exclusions
+ * 	Mutual exclusions
  */
 
 #ifndef _VOLTOS_MUTEX_TYPES_H

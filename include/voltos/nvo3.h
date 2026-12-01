@@ -3,6 +3,7 @@
 /*
  *	include/voltos/nvo3.h
  *
+ *	Network Virtualization Overlay (NVO3)
  */
 
 #ifndef _VOLTOS_NVO3_H

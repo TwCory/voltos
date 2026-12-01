@@ -3,6 +3,7 @@
 /*
  *	include/voltos/lisp.h
  *
+ *	Locator/ID Separation Protocol (LISP)
  */
 
 #ifndef _VOLTOS_LISP_H

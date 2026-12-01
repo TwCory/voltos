@@ -3,6 +3,7 @@
 /*
  *	include/voltos/ipp.h
  *
+ *	Internet Printing Protocol (IPP)
  */
 
 #ifndef _VOLTOS_IPP_H

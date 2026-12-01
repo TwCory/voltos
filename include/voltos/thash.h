@@ -3,7 +3,7 @@
 /*
  *	include/voltos/thash.h
  *
- * 	Toeplitz Hash Functions
+ * 	Toeplitz hash functions
  */
 
 #ifndef _VOLTOS_THASH_H

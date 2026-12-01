@@ -3,7 +3,7 @@
 /*
  *	include/voltos/llist.h
  *
- * 	Lock-Free Linked Lists
+ * 	Lock-free linked lists
  */
 
 #ifndef _VOLTOS_LLIST_H

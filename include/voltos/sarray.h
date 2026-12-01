@@ -3,7 +3,7 @@
 /*
  *	include/voltos/sarray.h
  *
- * 	Suffix Arrays
+ * 	Suffix arrays
  */
 
 #ifndef _VOLTOS_SARRAY_H

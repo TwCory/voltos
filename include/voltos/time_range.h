@@ -13,7 +13,7 @@
 
 struct time_range {
 	const char 				name[TIME_RANGE_NAME_SIZE];
-	refcount_t 				ref_count;
+	refcount_t 				refcount;
 };
 
 #endif /* _VOLTOS_TIME_RANGE_H */

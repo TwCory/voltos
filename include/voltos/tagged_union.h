@@ -3,7 +3,7 @@
 /*
  *	include/voltos/tagged_union.h
  *
- * 	Tagged Unions
+ * 	Tagged unions
  */
 
 #ifndef _VOLTOS_TAGGED_UNION_H

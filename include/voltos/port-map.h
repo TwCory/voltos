@@ -13,7 +13,7 @@
 
 struct port_map {
 	const char 			name[PORT_MAP_NAME_SIZE];
-	refcount_t 			ref_count;
+	refcount_t 			refcount;
 };
 
 #endif /* _VOLTOS_PORT_MAP_H */

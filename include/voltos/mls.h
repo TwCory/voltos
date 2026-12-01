@@ -3,6 +3,7 @@
 /*
  *	include/voltos/mls.h
  *
+ *	Message Layer Security (MLS)
  */
 
 #ifndef _VOLTOS_MLS_H

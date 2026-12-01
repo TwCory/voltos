@@ -3,6 +3,7 @@
 /*
  *	include/voltos/lapd.h
  *
+ *	Link Access Procedure, D-channel (LAPD)
  */
 
 #ifndef _VOLTOS_LAPD_H

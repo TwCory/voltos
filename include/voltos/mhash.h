@@ -3,7 +3,7 @@
 /*
  *	include/voltos/mhash.h
  *
- * 	Murmur Hash Functions
+ * 	Murmur hash functions
  */
 
 #ifndef _VOLTOS_MHASH_H

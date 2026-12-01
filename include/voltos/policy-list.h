@@ -13,7 +13,7 @@
 
 struct policy_list {
 	const char 			name[POLICY_LIST_NAME_SIZE];
-	refcount_t 			ref_count;
+	refcount_t 			refcount;
 };
 
 #endif /* _VOLTOS_POLICY_LIST_H */

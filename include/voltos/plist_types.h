@@ -3,7 +3,7 @@
 /*
  *	include/voltos/plist_types.h
  *
- * 	Priority-Based Linked Lists
+ * 	Priority-based linked lists
  */
 
 #ifndef _VOLTOS_PLIST_TYPES_H

@@ -3,7 +3,7 @@
 /*
  *	include/voltos/rolling_buffer.h
  *
- * 	Rolling Buffers
+ * 	Rolling buffers
  */
 
 #ifndef _VOLTOS_ROLLING_BUFFER_H

@@ -3,7 +3,7 @@
 /*
  *	include/voltos/tagptr.h
  *
- * 	Tagging of Pointers
+ * 	Tagging of pointers
  */
 
 #ifndef _VOLTOS_TAGPTR_H

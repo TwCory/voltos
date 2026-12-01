@@ -3,6 +3,7 @@
 /*
  *	include/voltos/mab.h
  *
+ *	MAC Authentication Bypass (MAB)
  */
 
 #ifndef _VOLTOS_MAB_H

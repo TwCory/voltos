@@ -3,6 +3,7 @@
 /*
  *	include/voltos/lmp.h
  *
+ *	Link Management Protocol (LMP)
  */
 
 #ifndef _VOLTOS_LMP_H

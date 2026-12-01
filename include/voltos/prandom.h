@@ -3,7 +3,7 @@
 /*
  *	include/voltos/prandom.h
  *
- * 	Pseudo-Random Number Generator
+ * 	Pseudorandom number generator
  */
 
 #ifndef _VOLTOS_PRANDOM_H

@@ -3,7 +3,7 @@
 /*
  *	include/voltos/assoc_array.h
  *
- * 	Associative Arrays
+ * 	Associative arrays
  */
 
 #ifndef _VOLTOS_ASSOC_ARRAY_H

@@ -3,6 +3,7 @@
 /*
  *	include/voltos/hid.h
  *
+ *	Human Interface Device (HID)
  */
 
 #ifndef _VOLTOS_HID_H

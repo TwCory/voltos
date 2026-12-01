@@ -3,7 +3,7 @@
 /*
  *	include/voltos/fastblk.h
  *
- * 	Fast Memory Buffer Blocks
+ * 	Fast memory buffer blocks
  */
 
 #ifndef _VOLTOS_FASTBLK_H

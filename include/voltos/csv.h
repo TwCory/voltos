@@ -3,7 +3,7 @@
 /*
  *	include/voltos/csv.h
  *
- * 	Comma-Separated Value (CSV) Parser
+ * 	Comma-separated value (CSV) parser
  */
 
 #ifndef _VOLTOS_CSV_H

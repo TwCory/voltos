@@ -3,7 +3,7 @@
 /*
  *	include/voltos/quic.h
  *
- * 	QUIC Transport-Layer Protocol
+ * 	QUIC transport-layer protocol
  */
 
 #ifndef _VOLTOS_QUIC_H

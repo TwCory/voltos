@@ -13,7 +13,7 @@
 
 struct acct_template {
 	const char 		*name;
-	refcount_t 		ref_count;
+	refcount_t 		refcount;
 };
 
 #endif /* _VOLTOS_ACCT_TEMPLATE_H */

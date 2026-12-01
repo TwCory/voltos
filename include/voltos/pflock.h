@@ -3,7 +3,7 @@
 /*
  *	include/voltos/pflock.h
  *
- * 	Phase-Fair Locks
+ * 	Phase-fair locks
  */
 
 #ifndef _VOLTOS_PFLOCK_H

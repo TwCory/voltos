@@ -12,10 +12,10 @@
 
 typedef struct {
 	union {
-		void 	*system;
-		void 	__user *user;
+		void 		*kernel;
+		void 	__user 	*user;
 	};
-	bool 		is_system:1;
+	bool 		is_kernel:1;
 } sockptr_t;
 
 #endif /* _VOLTOS_SOCKPTR_H */

@@ -3,7 +3,7 @@
 /*
  *	include/voltos/percent.h
  *
- * 	Numeric Percentages
+ * 	Numeric percentages
  */
 
 #ifndef _VOLTOS_PERCENT_H

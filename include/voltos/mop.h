@@ -3,6 +3,7 @@
 /*
  *	include/voltos/mop.h
  *
+ *	Maintenance Operation Protocol (MOP)
  */
 
 #ifndef _VOLTOS_MOP_H

@@ -3,7 +3,7 @@
 /*
  *	include/voltos/list.h
  *
- * 	Linked Lists
+ * 	Linked lists
  */
 
 #ifndef _VOLTOS_LIST_H

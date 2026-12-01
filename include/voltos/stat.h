@@ -11,7 +11,7 @@
 #include <sys/stat.h>
 #include <nbapi/voltos/stat.h>
 
-struct vs_stat {
+struct k_stat {
 
 };
 

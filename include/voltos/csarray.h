@@ -3,7 +3,7 @@
 /*
  *	include/voltos/csarray.h
  *
- * 	Compressed Suffix Arrays
+ * 	Compressed suffix arrays
  */
 
 #ifndef _VOLTOS_CSARRAY_H
