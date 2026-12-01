@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/trunk_group.h
  *
- * 	Trunk Group
+ * 	Trunk group definitions
  */
 
 #ifndef _NBAPI_VOLTOS_TRUNK_GROUP_H

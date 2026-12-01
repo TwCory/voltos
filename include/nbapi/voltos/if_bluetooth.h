@@ -13,7 +13,7 @@
 #include <voltos/types.h>
 
 struct sockaddr_bt {
-	__voltos_sa_family_t 		sbt_family;
+	__kernel_sa_family_t 		sbt_family;
 };
 
 #endif /* _NBAPI_VOLTOS_IF_BLUETOOTH_H */

@@ -3,6 +3,7 @@
 /*
  *	include/nbapi/voltos/pvd.h
  *
+ *	Provisioning Domain (PvD)
  */
 
 #ifndef _NBAPI_VOLTOS_PVD_H

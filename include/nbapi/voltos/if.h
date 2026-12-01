@@ -75,7 +75,7 @@ enum __kernel_if_flags {
 #define IFF_VOLATILE					IFF_VOLATILE
 };
 
-typedef enum __voltos_if_flags 				__kernel_if_flags_t;
+typedef enum __kernel_if_flags 				__kernel_if_flags_t;
 
 enum {
 	IF_STATE_T_UNKNOWN				= 0,

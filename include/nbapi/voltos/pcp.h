@@ -3,6 +3,7 @@
 /*
  *	include/nbapi/voltos/pcp.h
  *
+ *	Port Control Protocol (PCP)
  */
 
 #ifndef _NBAPI_VOLTOS_PCP_H

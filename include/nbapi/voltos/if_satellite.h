@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/if_satellite.h
  *
- *	Satellite Interfaces
+ *	Satellite interfaces
  */
 
 #ifndef _NBAPI_VOLTOS_IF_SATELLITE_H

@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/vnc.h
  *
- * 	Virtual Network Computing (VNC) Remote Access Service
+ * 	Virtual Network Computing (VNC) remote access service
  */
 
 #ifndef _NBAPI_VOLTOS_VNC_H

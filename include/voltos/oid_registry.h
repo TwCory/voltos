@@ -8,7 +8,7 @@
 #ifndef _VOLTOS_OID_REGISTRY_H
 #define _VOLTOS_OID_REGISTRY_H
 
-typedef enum {
+enum OID {
 	OID_id_dsa_with_sha1,			/* 1.2.840.10030.4.3 */
 	OID_id_dsa,				/* 1.2.840.10040.4.1 */
 	OID_id_ecPublicKey,			/* 1.2.840.10045.2.1 */
@@ -143,7 +143,11 @@ typedef enum {
 	OID_id_ml_dsa_87,			/* 2.16.840.1.101.3.4.3.19 */
 
 	__OID_MAX__
-} OID_t;
+};
+
+#define OID_MAX	(__OID_MAX__ - 1)
+
+typedef enum OID OID_t;
 
 extern OID_t lookup_OID(const void *data, size_t data_size);
 extern int parse_OID(const void *data, size_t data_size, OID_t *oid);

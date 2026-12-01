@@ -1,0 +1,12 @@
+// SPDX-License-Identifier: BSD-3-Clause
+
+/*
+ *	include/nbapi/voltos/ip_vs.h
+ *
+ */
+
+#ifndef _NBAPI_VOLTOS_IP_VS_H
+#define _NBAPI_VOLTOS_IP_VS_H
+
+
+#endif /* _NBAPI_VOLTOS_IP_VS_H */

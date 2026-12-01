@@ -9,13 +9,14 @@
 #ifndef _NBAPI_VOLTOS_L2TP_H
 #define _NBAPI_VOLTOS_L2TP_H
 
-#define L2TP_PORT	1701
+#define L2TP_PORT		1701
+#define L2TP_PROTOCOL		115
 
-struct l2tp_v2_hdr {
+struct l2tpv2_hdr {
 
 };
 
-struct l2tp_v3_hdr {
+struct l2tpv3_hdr {
 
 };
 

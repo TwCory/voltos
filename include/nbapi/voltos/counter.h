@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/counter.h
  *
- * 	Counter Definitions
+ * 	Counter definitions
  */
 
 #ifndef _NBAPI_VOLTOS_COUNTER_H

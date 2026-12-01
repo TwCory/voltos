@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/reflexive-list.h
  *
- *	Reflexive Access Control Lists
+ *	Reflexive access control lists
  */
 
 #ifndef _NBAPI_VOLTOS_REFLEXIVE_LIST_H

@@ -3,6 +3,7 @@
 /*
  *	include/nbapi/voltos/eou.h
  *
+ *	EAP over UDP (EoU)
  */
 
 #ifndef _NBAPI_VOLTOS_EOU_H

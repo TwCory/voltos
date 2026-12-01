@@ -30,43 +30,43 @@ typedef __f32				f32;
 typedef __f64				f64;
 typedef __f128				f128;
 
-typedef u64				__voltos_dev_t;
+typedef u64				__kernel_dev_t;
 
-typedef __voltos_fd_set 		fd_set;
+typedef __kernel_fd_set 		fd_set;
 
-typedef __voltos_caddr_t 		caddr_t;
-typedef __voltos_clock_t 		clock_t;
-typedef __voltos_clockid_t 		clockid_t;
-typedef __voltos_daddr_t 		daddr_t;
-typedef __voltos_dev_t			dev_t;
-typedef __voltos_fd_t 			fd_t;
-typedef __voltos_index_t 		index_t;
-typedef __voltos_ino_t 			ino_t;
-typedef __voltos_key_t 			key_t;
-typedef __voltos_loff_t			loff_t;
-typedef __voltos_mode_t 		mode_t;
-typedef __voltos_nlink_t 		nlink_t;
-typedef __voltos_off_t 			off_t;
-typedef __voltos_old_gid_t 		old_gid_t;
-typedef __voltos_old_uid_t 		old_uid_t;
-typedef __voltos_suseconds_t 		suseconds_t;
-typedef __voltos_time_t 		time_t;
-typedef __voltos_timer_t 		timer_t;
-typedef __voltos_uoff_t			uoff_t;
+typedef __kernel_caddr_t 		caddr_t;
+typedef __kernel_clock_t 		clock_t;
+typedef __kernel_clockid_t 		clockid_t;
+typedef __kernel_daddr_t 		daddr_t;
+typedef __kernel_dev_t			dev_t;
+typedef __kernel_fd_t 			fd_t;
+typedef __kernel_index_t 		index_t;
+typedef __kernel_ino_t 			ino_t;
+typedef __kernel_key_t 			key_t;
+typedef __kernel_loff_t			loff_t;
+typedef __kernel_mode_t 		mode_t;
+typedef __kernel_nlink_t 		nlink_t;
+typedef __kernel_off_t 			off_t;
+typedef __kernel_old_gid_t 		old_gid_t;
+typedef __kernel_old_uid_t 		old_uid_t;
+typedef __kernel_suseconds_t 		suseconds_t;
+typedef __kernel_time_t 		time_t;
+typedef __kernel_timer_t 		timer_t;
+typedef __kernel_uoff_t			uoff_t;
 
 #ifndef __SIZE_T
 #define __SIZE_T
-typedef __voltos_size_t			size_t;
+typedef __kernel_size_t			size_t;
 #endif /* __SIZE_T */
 
 #ifndef __SSIZE_T
 #define __SSIZE_T
-typedef __voltos_ssize_t		ssize_t;
+typedef __kernel_ssize_t		ssize_t;
 #endif /* __SIZE_T */
 
 #ifndef __PTRDIFF_T
 #define __PTRDIFF_T
-typedef __voltos_ptrdiff_t		ptrdiff_t;
+typedef __kernel_ptrdiff_t		ptrdiff_t;
 #endif /* __PTRDIFF_T */
 
 typedef signed long			intptr_t;
@@ -139,7 +139,7 @@ typedef u64				blkcnt_t;
 typedef u64 				sector_t;
 typedef unsigned long 			pgoff_t;
 
-typedef i64 				vs_time_t;
+typedef i64 				ktime_t;
 
 typedef void 				(*r_swap_fn_t)(void *a, void *b, int size, const void *priv);
 typedef void 				(*swap_fn_t)(void *a, void *b, int size);

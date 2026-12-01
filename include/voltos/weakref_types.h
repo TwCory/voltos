@@ -3,7 +3,7 @@
 /*
  *	include/voltos/weakref_types.h
  *
- * 	Weak References
+ * 	Weak references
  */
 
 #ifndef _VOLTOS_WEAKREF_TYPES_H

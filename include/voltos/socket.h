@@ -10,7 +10,7 @@
 
 #include <nbapi/voltos/socket.h>
 
-typedef __voltos_sa_family_t 		sa_family_t;
+typedef __kernel_sa_family_t 		sa_family_t;
 
 struct sockaddr {
 	sa_family_t 			sa_family;
@@ -18,7 +18,7 @@ struct sockaddr {
 };
 
 struct sockaddr_generic {
-	__voltos_sa_family_t		sa_family;
+	__kernel_sa_family_t		sa_family;
 	char				sa_data[];
 };
 
@@ -27,7 +27,7 @@ struct linger {
 	int 				l_linger;
 };
 
-#define sockaddr_storage		__voltos_sockaddr_storage
+#define sockaddr_storage		__kernel_sockaddr_storage
 
 struct msghdr {
 

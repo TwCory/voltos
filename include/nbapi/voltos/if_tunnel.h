@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/if_tunnel.h
  *
- *	Tunnel Interfaces
+ *	Tunnel interfaces
  */
 
 #ifndef _NBAPI_VOLTOS_IF_TUNNEL_H
@@ -12,6 +12,6 @@
 #define TUNNEL_ID_MIN			0
 #define TUNNEL_ID_MAX			2147483647
 
-typedef unsigned int 			__voltos_tunnel_key_t;
+typedef unsigned int 			__kernel_tunnel_key_t;
 
 #endif /* _NBAPI_VOLTOS_IF_TUNNEL_H */

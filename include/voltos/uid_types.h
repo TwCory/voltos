@@ -13,6 +13,6 @@
 
 typedef struct {
 	uid_t value;
-} vs_uid_t;
+} kuid_t;
 
 #endif /* _VOLTOS_UID_TYPES_H */

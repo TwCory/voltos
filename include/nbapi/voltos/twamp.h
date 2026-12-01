@@ -11,11 +11,11 @@
 #define TWAMP_CONTROL_PORT	862
 
 enum {
-	TWAMP_CCN_T_
+	TWAMP_CCN_
 };
 
 enum {
-	TWAMP_MODE_T_
+	TWAMP_MODE_
 };
 
 #endif /* _NBAPI_VOLTOS_TWAMP_H */

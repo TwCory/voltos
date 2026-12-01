@@ -10,7 +10,8 @@
 #define _NBAPI_VOLTOS_IP6_MROUTE_H
 
 enum {
-	MROUTE6_F_
+	MROUTE6_F_Dense
+	MROUTE6_F_Sparse
 };
 
 #endif /* _NBAPI_VOLTOS_IP6_MROUTE_H */

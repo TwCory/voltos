@@ -3,6 +3,7 @@
 /*
  *	include/nbapi/voltos/vlt.h
  *
+ *	Virtual Link Trunking (VLT)
  */
 
 #ifndef _NBAPI_VOLTOS_VLT_H

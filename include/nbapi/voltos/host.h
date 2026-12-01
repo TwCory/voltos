@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/host.h
  *
- * 	Host Table
+ * 	Host name table
  */
 
 #ifndef _NBAPI_VOLTOS_HOST_H

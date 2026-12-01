@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/rlogin.h
  *
- * 	Remote Login (RLOGIN) Service
+ * 	Remote Login (RLOGIN) service
  */
 
 #ifndef _NBAPI_VOLTOS_RLOGIN_H

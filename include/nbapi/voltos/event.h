@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/event.h
  *
- * 	Event Handler Definitions
+ * 	Event handler definitions
  */
 
 #ifndef _NBAPI_VOLTOS_EVENT_H

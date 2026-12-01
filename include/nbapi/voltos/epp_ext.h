@@ -3,6 +3,7 @@
 /*
  *	include/nbapi/voltos/epp_ext.h
  *
+ *	Extensible Provisioning Protocol (EPP) extensions
  */
 
 #ifndef _NBAPI_VOLTOS_EPP_EXT_H

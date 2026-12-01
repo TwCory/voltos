@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/mdns.h
  *
- * 	Multicast Domain Name System (MDNS)
+ * 	Multicast Domain Name System (mDNS)
  */
 
 #ifndef _NBAPI_VOLTOS_MDNS_H

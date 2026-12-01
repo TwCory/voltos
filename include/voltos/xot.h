@@ -3,7 +3,7 @@
 /*
  *	include/voltos/xot.h
  *
- * 	X.25 over TCP/IP (XOT)
+ * 	X.25 over TCP/IP (XoT)
  */
 
 #ifndef _VOLTOS_XOT_H

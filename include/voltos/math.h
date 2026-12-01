@@ -8,8 +8,6 @@
 #ifndef _VOLTOS_MATH_H
 #define _VOLTOS_MATH_H
 
-#include <math.h>
-
 #include <nbapi/voltos/voltos.h>
 
 #define __round_mask(x, y)			\

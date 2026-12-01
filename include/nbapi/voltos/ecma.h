@@ -14,7 +14,7 @@
 #define ECMA_ETHERTYPE			0x0803
 
 struct sockaddr_ecma {
-	__voltos_sa_family_t 		secma_family;
+	__kernel_sa_family_t 		secma_family;
 };
 
 #endif /* _NBAPI_VOLTOS_ECMA_H */

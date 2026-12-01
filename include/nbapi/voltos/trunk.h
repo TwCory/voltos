@@ -3,6 +3,7 @@
 /*
  *	include/nbapi/voltos/trunk.h
  *
+ *	Trunk object definitions
  */
 
 #ifndef _NBAPI_VOLTOS_TRUNK_H

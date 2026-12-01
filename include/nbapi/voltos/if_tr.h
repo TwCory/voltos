@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/if_tr.h
  *
- *	Token Ring Interfaces
+ *	Token Ring interfaces
  */
 
 #ifndef _NBAPI_VOLTOS_IF_TR_H

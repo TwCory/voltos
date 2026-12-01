@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/if_cablemodem.h
  *
- *	Cable Modem Interfaces
+ *	Cable modem interfaces
  */
 
 #ifndef _NBAPI_VOLTOS_IF_CABLEMODEM_H

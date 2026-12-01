@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/phb.h
  *
- *	Per-Hop Behavior
+ *	Per-Hop Behavior (PHB)
  */
 
 #ifndef _NBAPI_VOLTOS_PHB_H

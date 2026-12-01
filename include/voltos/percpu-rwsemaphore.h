@@ -12,4 +12,6 @@ struct percpu_rw_semaphore {
 
 };
 
+typedef struct percpu_rw_semaphore percpu_rw_semaphore_t;
+
 #endif /* _VOLTOS_PERCPU_RWSEMAPHORE_H */

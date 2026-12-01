@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/rpf.h
  *
- * 	Reverse Path Forwarding (RPF) Definitions
+ * 	Reverse Path Forwarding (RPF) definitions
  */
 
 #ifndef _NBAPI_VOLTOS_RPF_H

@@ -3,6 +3,7 @@
 /*
  *	include/nbapi/voltos/pcap.h
  *
+ *	Packet Capture (PCAP) definitions
  */
 
 #ifndef _NBAPI_VOLTOS_PCAP_H

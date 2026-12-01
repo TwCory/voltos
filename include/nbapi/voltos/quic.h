@@ -3,26 +3,26 @@
 /*
  *	include/nbapi/voltos/quic.h
  *
- * 	QUIC Transport Layer Protocol
+ * 	QUIC transport-layer protocol
  */
 
 #ifndef _NBAPI_VOLTOS_QUIC_H
 #define _NBAPI_VOLTOS_QUIC_H
 
 enum {
-	QUIC_VERSION_T_
+	QUIC_VERSION_
 };
 
 enum {
-	QUIC_PARAMETER_T_
+	QUIC_PARAMETER_
 };
 
 enum {
-	QUIC_FRAME_TYPE_T_
+	QUIC_FRAME_TYPE_
 };
 
 enum {
-	QUIC_ERROR_CODE_T_
+	QUIC_ERROR_
 };
 
 struct quic_short_hdr {

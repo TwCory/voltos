@@ -17,10 +17,15 @@
 #define MVR_MAX_GROUPS_DEFAULT		1000
 
 enum {
-	MVR_PORT_TYPE_UNSPEC,
-	MVR_PORT_TYPE_Receiver,
-	MVR_PORT_TYPE_Source,
+	MVR_PORT_TYPE_UNSPEC		= 0,
+#define MVR_PORT_TYPE_UNSPEC		MVR_PORT_TYPE_UNSPEC
+	MVR_PORT_TYPE_Receiver		= 1,
+#define MVR_PORT_TYPE_Receiver		MVR_PORT_TYPE_Receiver
+	MVR_PORT_TYPE_Source		= 2,
+#define MVR_PORT_TYPE_Source		MVR_PORT_TYPE_Source
 	__MVR_PORT_TYPE_MAX__
 };
+
+#define MVR_PORT_TYPE_MAX		(__MVR_PORT_TYPE_MAX__ - 1)
 
 #endif /* _NBAPI_VOLTOS_MVR_H */

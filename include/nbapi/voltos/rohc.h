@@ -10,11 +10,11 @@
 #define _NBAPI_VOLTOS_ROHC_H
 
 enum {
-	ROHC_PROFILE_ID_T_
+	ROHC_PROFILE_ID_
 };
 
 enum {
-	ROHC_SUBOPTION_ID_T_
+	ROHC_SUBOPTION_ID_
 };
 
 #endif /* _NBAPI_VOLTOS_ROHC_H */

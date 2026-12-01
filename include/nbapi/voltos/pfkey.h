@@ -13,7 +13,7 @@
 #include <voltos/types.h>
 
 struct sockaddr_key {
-	__voltos_sa_family_t 		skey_family;
+	__kernel_sa_family_t 		skey_family;
 };
 
 #endif /* _NBAPI_VOLTOS_PFKEY_H */

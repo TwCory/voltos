@@ -7,7 +7,7 @@
  */
 
 #ifndef _NBAPI_VOLTOS_RSVP_H
-#define _NBAPI_VOLTOS_RSV
+#define _NBAPI_VOLTOS_RSVP_H
 
 #define RSVP_PROTOCOL			46
 #define RSVP_E2E_IGNORE_PROTOCOL	134

@@ -17,7 +17,7 @@ enum {
 };
 
 enum {
-	KINK_ERR_
+	KINK_ERROR_
 };
 
 #endif /* _NBAPI_VOLTOS_KINK_H */

@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/rtmp.h
  *
- * 	Routing Table Maintenance Protocol (RTMP)
+ * 	AppleTalk Routing Table Maintenance Protocol (RTMP)
  */
 
 #ifndef _NBAPI_VOLTOS_RTMP_H

@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/if_addrlabel.h
  *
- *	Interface Address Labels
+ *	Interface address labels
  */
 
 #ifndef _NBAPI_VOLTOS_IF_ADDRLABEL_H

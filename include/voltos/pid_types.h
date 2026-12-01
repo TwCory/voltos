@@ -13,6 +13,6 @@
 
 typedef struct {
 	pid_t value;
-} vs_pid_t;
+} kpid_t;
 
 #endif /* _VOLTOS_PID_TYPES_H */

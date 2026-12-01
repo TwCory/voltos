@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/if_bridge.h
  *
- *	Bridge Interface Definitions
+ *	Bridge interface definitions
  */
 
 #ifndef _NBAPI_VOLTOS_IF_BRIDGE_H

@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/rtelnet.h
  *
- *	Reverse Telnet
+ *	Reverse telnet service
  */
 
 #ifndef _NBAPI_VOLTOS_RTELNET_H

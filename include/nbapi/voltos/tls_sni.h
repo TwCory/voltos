@@ -3,6 +3,8 @@
 /*
  *	include/nbapi/voltos/tls_sni.h
  *
+ *	Transport Layer Security (TLS)
+ *	Server Name Indication (SNI)
  */
 
 #ifndef _NBAPI_VOLTOS_TLS_SNI_H

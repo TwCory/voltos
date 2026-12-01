@@ -9,4 +9,6 @@
 #ifndef _NBAPI_VOLTOS_VRRP_H
 #define _NBAPI_VOLTOS_VRRP_H
 
+#define VRRP_PROTOCOL		112
+
 #endif /* _NBAPI_VOLTOS_VRRP_H */

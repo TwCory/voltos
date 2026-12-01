@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/if_dsa.h
  *
- * 	Distributed Switch Architecture (DSA) Interfaces
+ * 	Distributed Switch Architecture (DSA) interfaces
  */
 
 #ifndef _NBAPI_VOLTOS_IF_DSA_H

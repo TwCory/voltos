@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/snmp-server.h
  *
- * 	SNMP Server Engine
+ * 	SNMP server engine
  */
 
 #ifndef _NBAPI_VOLTOS_SNMP_SERVER_H

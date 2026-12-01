@@ -10,11 +10,11 @@
 #define _NBAPI_VOLTOS_UDPSTP_H
 
 enum {
-	UDPSTP_PDU_ID_T_
+	UDPSTP_PDU_ID_
 };
 
 enum {
-	UDPSTP_VERSION_T_
+	UDPSTP_VERSION_
 };
 
 #endif /* _NBAPI_VOLTOS_UDPSTP_H */

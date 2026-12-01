@@ -8,6 +8,8 @@
 #ifndef _VOLTOS_REF_TRACKER_H
 #define _VOLTOS_REF_TRACKER_H
 
+struct ref_tracker;
+
 struct ref_tracker_dir {
 
 };

@@ -3,13 +3,13 @@
 /*
  *	include/nbapi/voltos/feature.h
  *
- * 	Feature Manager
+ * 	Feature manager
  */
 
 #ifndef _NBAPI_VOLTOS_FEATURE_H
 #define _NBAPI_VOLTOS_FEATURE_H
 
-enum feature_state {
+enum {
 	FEATURE_STATE_UNSPEC		= 0,
 	FEATURE_STATE_DISABLE		= 1,
 	FEATURE_STATE_ENABLE		= 2,

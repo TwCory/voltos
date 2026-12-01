@@ -8,8 +8,6 @@
 #ifndef _VOLTOS_MEMORY_H
 #define _VOLTOS_MEMORY_H
 
-#include <memory.h>
-
 struct memory_group {
 
 };

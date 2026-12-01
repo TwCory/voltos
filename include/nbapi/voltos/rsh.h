@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/rsh.h
  *
- *	Remote Shell (RSH) Service
+ *	Remote Shell (RSH) service
  */
 
 #ifndef _NBAPI_VOLTOS_RSH_H

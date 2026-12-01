@@ -3,6 +3,7 @@
 /*
  *	include/nbapi/voltos/wanphy.h
  *
+ *	WANPHY controller definitions
  */
 
 #ifndef _NBAPI_VOLTOS_WANPHY_H

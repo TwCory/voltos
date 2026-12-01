@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/tod_clock.h
  *
- *	Time-of-Day (TOD) Clock
+ *	Time-of-Day (ToD) Clock
  */
 
 #ifndef _NBAPI_VOLTOS_TOD_CLOCK_H

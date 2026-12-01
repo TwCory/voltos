@@ -8,10 +8,9 @@
 #ifndef _VOLTOS_UIO_H
 #define _VOLTOS_UIO_H
 
-#include <sys/uio.h>
 #include <nbapi/voltos/uio.h>
 
-struct vs_vec {
+struct kvec {
 
 };
 

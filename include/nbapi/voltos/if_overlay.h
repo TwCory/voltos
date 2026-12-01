@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/if_overlay.h
  *
- *	Overlay Interfaces
+ *	Overlay interfaces
  */
 
 #ifndef _NBAPI_VOLTOS_IF_OVERLAY_H

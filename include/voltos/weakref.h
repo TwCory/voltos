@@ -13,8 +13,8 @@
 
 #define WEAKREF_INIT(i)
 
-#ifndef __voltos_weakref
-#define __voltos_weakref
-#endif /* __voltos_weakref */
+#ifndef __weakref
+#define __weakref
+#endif /* __weakref */
 
 #endif /* _VOLTOS_WEAKREF_H */

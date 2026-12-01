@@ -3,6 +3,7 @@
 /*
  *	include/nbapi/voltos/paws.h
  *
+ *	Protocol Access to Whitespace (PAWs)
  */
 
 #ifndef _NBAPI_VOLTOS_PAWS_H

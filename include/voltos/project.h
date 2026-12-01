@@ -12,6 +12,6 @@ typedef unsigned int 		project_id_t;
 
 typedef struct {
 	project_id_t 		value;
-} vs_project_id_t;
+} kproject_id_t;
 
 #endif /* _VOLTOS_PROJECT_H */

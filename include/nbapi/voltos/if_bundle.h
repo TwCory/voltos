@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/if_bundle.h
  *
- *	Bundle Interfaces
+ *	Bundle interfaces
  */
 
 #ifndef _NBAPI_VOLTOS_IF_BUNDLE_H

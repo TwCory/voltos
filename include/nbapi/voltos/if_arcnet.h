@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/if_arcnet.h
  *
- * 	Attached Resource Computer Network (ARCnet) Interfaces
+ * 	Attached Resource Computer Network (ARCnet) interfaces
  */
 
 #ifndef _NBAPI_VOLTOS_IF_ARCNET_H

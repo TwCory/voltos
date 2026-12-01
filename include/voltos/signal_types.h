@@ -20,11 +20,11 @@ struct sigaction {
 
 };
 
-struct vs_sigaction {
+struct k_sigaction {
 
 };
 
-struct vs_signal {
+struct k_signal {
 
 };
 
