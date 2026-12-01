@@ -9,9 +9,9 @@
 #ifndef _VOLTOS_COW_H
 #define _VOLTOS_COW_H
 
-#ifndef __voltos_cow
-#define __voltos_cow
-#endif /* __voltos_cow */
+#ifndef __cow
+#define __cow
+#endif /* __cow */
 
 struct cow_head {
 

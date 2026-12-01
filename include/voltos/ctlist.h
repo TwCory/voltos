@@ -3,7 +3,7 @@
 /*
  *	include/voltos/ctlist.h
  *
- * 	Conc-Tree Linked Lists
+ * 	Conc-tree linked lists
  */
 
 #ifndef _VOLTOS_CTLIST_H

@@ -3,11 +3,13 @@
 /*
  *	include/voltos/journal.h
  *
- * 	Journaling File Systems
+ * 	Journaling file systems
  */
 
 #ifndef _VOLTOS_JOURNAL_H
 #define _VOLTOS_JOURNAL_H
+
+#include <voltos/spinlock.h>
 
 typedef unsigned int 			journal_tid_t;
 typedef struct journal_transaction 	journal_transaction_t;

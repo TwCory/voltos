@@ -8,7 +8,6 @@
 #ifndef _VOLTOS_AUXVEC_H
 #define _VOLTOS_AUXVEC_H
 
-#include <sys/auxv.h>
 #include <nbapi/voltos/auxvec.h>
 
 #define AT_VECTOR_BASE_SIZE	24

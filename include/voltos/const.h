@@ -3,7 +3,7 @@
 /*
  *	include/voltos/const.h
  *
- * 	Constant Handlers
+ * 	Constant handlers
  */
 
 #ifndef _VOLTOS_CONST_H

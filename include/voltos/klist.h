@@ -1,26 +1,26 @@
 // SPDX-License-Identifier: BSD-3-Clause
 
 /*
- *	include/voltos/vs_list.h
+ *	include/voltos/klist.h
  *
  * 	VoltOS System (VS)
  */
 
-#ifndef __VS_LIST_H__
-#define __VS_LIST_H__
+#ifndef __KLIST_H__
+#define __KLIST_H__
 
-struct vs_list_node;
+struct klist_node;
 
-struct vs_list {
-
-};
-
-struct vs_list_node {
+struct klist {
 
 };
 
-struct vs_list_iter {
+struct klist_node {
 
 };
 
-#endif /* __VS_LIST_H__ */
+struct klist_iter {
+
+};
+
+#endif /* __KLIST_H__ */

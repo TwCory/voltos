@@ -3,7 +3,7 @@
 /*
  *	include/voltos/kerberos.h
  *
- * 	Kerberos Authentication Protocol
+ * 	Kerberos authentication protocol
  */
 
 #ifndef _VOLTOS_KERBEROS_H

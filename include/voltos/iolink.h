@@ -8,4 +8,6 @@
 #ifndef _VOLTOS_IOLINK_H
 #define _VOLTOS_IOLINK_H
 
+#include <nbapi/voltos/iolink.h>
+
 #endif /* _VOLTOS_IOLINK_H */

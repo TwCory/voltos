@@ -1,16 +1,16 @@
 // SPDX-License-Identifier: BSD-3-Clause
 
 /*
- *	include/voltos/vs_exec_handover.h
+ *	include/voltos/kexec_handover.h
  *
  * 	VoltOS System (VS)
  */
 
-#ifndef __VS_EXEC_HANDOVER_H__
-#define __VS_EXEC_HANDOVER_H__
+#ifndef __KEXEC_HANDOVER_H__
+#define __KEXEC_HANDOVER_H__
 
-struct vs_eho_scratch {
+struct k_eho_scratch {
 
 };
 
-#endif /* __VS_EXEC_HANDOVER_H__ */
+#endif /* __KEXEC_HANDOVER_H__ */

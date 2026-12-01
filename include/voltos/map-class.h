@@ -13,7 +13,7 @@
 
 struct map_class {
 	const char 			name[MAP_CLASS_NAME_SIZE];
-	refcount_t 			ref_count;
+	refcount_t 			refcount;
 };
 
 #endif /* _VOLTOS_MAP_CLASS_H */

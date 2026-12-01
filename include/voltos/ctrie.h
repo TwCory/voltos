@@ -3,7 +3,7 @@
 /*
  *	include/voltos/ctrie.h
  *
- * 	CTries
+ * 	Concurrent tries
  */
 
 #ifndef _VOLTOS_CTRIE_H

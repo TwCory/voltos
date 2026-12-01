@@ -3,7 +3,7 @@
 /*
  *	include/voltos/difflist.h
  *
- * 	Difference Lists
+ * 	Difference lists
  */
 
 #ifndef _VOLTOS_DIFFLIST_H

@@ -1,13 +1,13 @@
 // SPDX-License-Identifier: BSD-3-Clause
 
 /*
- *	include/voltos/voltos-page-flags.h
+ *	include/voltos/kernel-page-flags.h
  *
  */
 
-#ifndef __VOLTOS_PAGE_FLAGS_H__
-#define __VOLTOS_PAGE_FLAGS_H__
+#ifndef __KERNEL_PAGE_FLAGS_H__
+#define __KERNEL_PAGE_FLAGS_H__
 
-#include <nbapi/voltos/voltos-page-flags.h>
+#include <nbapi/voltos/kernel-page-flags.h>
 
-#endif /* __VOLTOS_PAGE_FLAGS_H__ */
+#endif /* __KERNEL_PAGE_FLAGS_H__ */

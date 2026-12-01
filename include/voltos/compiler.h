@@ -126,9 +126,9 @@
 #define TYPEOF_UNQUAL(exp)
 #endif /* TYPEOF_UNQUAL */
 
-#ifndef VS_CFI_REFERENCE
-#define VS_CFI_REFERENCE(sym)
-#endif /* VS_CFI_REFERENCE */
+#ifndef KCFI_REFERENCE
+#define KCFI_REFERENCE(sym)
+#endif /* KCFI_REFERENCE */
 
 static inline void *offset_to_ptr(const int *off)
 {

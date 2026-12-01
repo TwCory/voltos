@@ -1,11 +1,11 @@
 // SPDX-License-Identifier: BSD-3-Clause
 
 /*
- *	include/voltos/voltos_levels.h
+ *	include/voltos/kernel_levels.h
  *
  */
 
-#ifndef __VOLTOS_LEVELS_H__
-#define __VOLTOS_LEVELS_H__
+#ifndef __KERNEL_LEVELS_H__
+#define __KERNEL_LEVELS_H__
 
-#endif /* __VOLTOS_LEVELS_H__ */
+#endif /* __KERNEL_LEVELS_H__ */

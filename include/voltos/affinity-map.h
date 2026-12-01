@@ -13,7 +13,7 @@
 
 struct affinity_map {
 	const char 			name[AFFINITY_MAP_NAME_SIZE];
-	refcount_t 			ref_count;
+	refcount_t 			refcount;
 };
 
 #endif /* _VOLTOS_AFFINITY_MAP_H */

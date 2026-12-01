@@ -1,12 +1,12 @@
 // SPDX-License-Identifier: BSD-3-Clause
 
 /*
- *	include/voltos/vs_memleak.h
+ *	include/voltos/kmemleak.h
  *
  * 	VoltOS System (VS)
  */
 
-#ifndef __VS_MEMLEAK_H__
-#define __VS_MEMLEAK_H__
+#ifndef __KMEMLEAK_H__
+#define __KMEMLEAK_H__
 
-#endif /* __VS_MEMLEAK_H__ */
+#endif /* __KMEMLEAK_H__ */

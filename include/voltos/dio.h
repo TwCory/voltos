@@ -17,7 +17,7 @@ struct dio_vec {
 };
 
 struct dio_device {
-	struct device 		device;
+
 };
 
 #endif /* _VOLTOS_DIO_H */

@@ -1,12 +1,12 @@
 // SPDX-License-Identifier: BSD-3-Clause
 
 /*
- *	include/voltos/voltos.h
+ *	include/voltos/kernel.h
  *
  */
 
-#ifndef __VOLTOS_H__
-#define __VOLTOS_H__
+#ifndef __KERNEL_H__
+#define __KERNEL_H__
 
 #include <voltos/align.h>
 #include <voltos/array_size.h>
@@ -45,4 +45,4 @@ enum system_state {
 	__SYSTEM_STATE_T_MAX__
 };
 
-#endif /* __VOLTOS_H__ */
+#endif /* __KERNEL_H__ */

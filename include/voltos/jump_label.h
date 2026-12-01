@@ -8,7 +8,6 @@
 #ifndef _VOLTOS_JUMP_LABEL_H
 #define _VOLTOS_JUMP_LABEL_H
 
-#include <setjmp.h>
 #include <voltos/atomic.h>
 #include <voltos/types.h>
 

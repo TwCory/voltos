@@ -3,7 +3,7 @@
 /*
  *	include/voltos/hashtable.h
  *
- * 	Hash Tables
+ * 	Hash tables
  */
 
 #ifndef _VOLTOS_HASHTABLE_H

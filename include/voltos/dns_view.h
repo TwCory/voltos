@@ -13,7 +13,7 @@
 
 struct dns_view {
 	const char 			name[DNS_VIEW_NAME_SIZE];
-	refcount_t 			ref_count;
+	refcount_t 			refcount;
 };
 
 #endif /* _VOLTOS_DNS_VIEW_H */

@@ -3,7 +3,7 @@
 /*
  *	include/voltos/ddns.h
  *
- * 	Dynamic DNS (DDNS) Client
+ * 	Dynamic DNS (DDNS) client
  */
 
 #ifndef _VOLTOS_DDNS_H

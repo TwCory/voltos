@@ -3,7 +3,7 @@
 /*
  *	include/voltos/heap.h
  *
- * 	Generic Heaps
+ * 	Generic heaps
  */
 
 #ifndef _VOLTOS_HEAP_H

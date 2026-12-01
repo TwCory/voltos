@@ -3,7 +3,7 @@
 /*
  *	include/voltos/hex.h
  *
- * 	Hexadecimal Character Handling
+ * 	Hexadecimal character handling
  */
 
 #ifndef _VOLTOS_HEX_H

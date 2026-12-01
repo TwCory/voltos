@@ -1,12 +1,12 @@
 // SPDX-License-Identifier: BSD-3-Clause
 
 /*
- *	include/voltos/vs_fence.h
+ *	include/voltos/kfence.h
  *
  * 	VoltOS System (VS)
  */
 
-#ifndef __VS_FENCE_H__
-#define __VS_FENCE_H__
+#ifndef __KFENCE_H__
+#define __KFENCE_H__
 
-#endif /* __VS_FENCE_H__ */
+#endif /* __KFENCE_H__ */

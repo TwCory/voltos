@@ -14,7 +14,7 @@
 struct ida_client {
 	const char 			*server_url;
 	enum ida_client_state 		state;
-	refcount_t 			ref_count;
+	refcount_t 			refcount;
 };
 
 #endif /* _VOLTOS_IDA_CLIENT_H */

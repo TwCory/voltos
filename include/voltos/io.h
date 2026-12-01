@@ -8,7 +8,6 @@
 #ifndef _VOLTOS_IO_H
 #define _VOLTOS_IO_H
 
-#include <sys/io.h>
 #include <nbapi/voltos/io.h>
 
 #endif /* _VOLTOS_IO_H */

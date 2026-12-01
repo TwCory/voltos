@@ -8,5 +8,6 @@
 #ifndef _VOLTOS_MODEMCAP_H
 #define _VOLTOS_MODEMCAP_H
 
+#include <nbapi/voltos/modemcap.h>
 
 #endif /* _VOLTOS_MODEMCAP_H */

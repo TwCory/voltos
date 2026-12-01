@@ -1,16 +1,16 @@
 // SPDX-License-Identifier: BSD-3-Clause
 
 /*
- *	include/voltos/vs_core.h
+ *	include/voltos/kcore.h
  *
  * 	VoltOS System (VS)
  */
 
-#ifndef __VS_CORE_H__
-#define __VS_CORE_H__
+#ifndef __KCORE_H__
+#define __KCORE_H__
 
-struct vs_core_list {
+struct kcore_list {
 
 };
 
-#endif /* __VS_CORE_H__ */
+#endif /* __KCORE_H__ */

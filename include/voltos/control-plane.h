@@ -3,7 +3,7 @@
 /*
  *	include/voltos/control-plane.h
  *
- * 	Network Control Plane Services
+ * 	Network control plane services
  */
 
 #ifndef _VOLTOS_CONTROL_PLANE_H

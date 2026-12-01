@@ -1,28 +1,28 @@
 // SPDX-License-Identifier: BSD-3-Clause
 
 /*
- *	include/voltos/vs_object.h
+ *	include/voltos/kobject.h
  *
  * 	VoltOS System (VS)
  */
 
-#ifndef __VS_OBJECT_H__
-#define __VS_OBJECT_H__
+#ifndef __KOBJECT_H__
+#define __KOBJECT_H__
 
-struct vs_object {
-
-};
-
-struct vs_object_type {
+struct kobject {
 
 };
 
-struct vs_object_attribute {
+struct kobject_type {
 
 };
 
-struct vs_set {
+struct kobject_attr {
 
 };
 
-#endif /* __VS_OBJECT_H__ */
+struct kset {
+
+};
+
+#endif /* __KOBJECT_H__ */

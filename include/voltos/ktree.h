@@ -1,16 +1,16 @@
 // SPDX-License-Identifier: BSD-3-Clause
 
 /*
- *	include/voltos/vs_tree.h
+ *	include/voltos/ktree.h
  *
  * 	VoltOS System (VS)
  */
 
-#ifndef __VS_TREE_H__
-#define __VS_TREE_H__
+#ifndef __KTREE_H__
+#define __KTREE_H__
 
-struct vs_tree {
+struct ktree {
 
 };
 
-#endif /* __VS_TREE_H__ */
+#endif /* __KTREE_H__ */

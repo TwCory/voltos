@@ -3,7 +3,7 @@
 /*
  *	include/voltos/dhashtable-types.h
  *
- * 	Distributed Hash Tables
+ * 	Distributed hash tables
  */
 
 #ifndef _VOLTOS_DHASHTABLE_TYPES_H

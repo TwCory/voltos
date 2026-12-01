@@ -1,14 +1,14 @@
 // SPDX-License-Identifier: BSD-3-Clause
 
 /*
- *	include/voltos/vs_time.h
+ *	include/voltos/ktime.h
  *
  * 	VoltOS System (VS)
  */
 
-#ifndef __VS_TIME_H__
-#define __VS_TIME_H__
+#ifndef __KTIME_H__
+#define __KTIME_H__
 
 #include <voltos/types.h>
 
-#endif /* __VS_TIME_H__ */
+#endif /* __KTIME_H__ */

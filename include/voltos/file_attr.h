@@ -9,7 +9,7 @@
 #ifndef _VOLTOS_FILE_ATTR_H
 #define _VOLTOS_FILE_ATTR_H
 
-struct file_attr {
+struct file_kattr {
 
 };
 

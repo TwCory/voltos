@@ -3,7 +3,7 @@
 /*
  *	include/voltos/idalloc.h
  *
- * 	General ID Allocator
+ * 	General-purpose ID allocator
  */
 
 #ifndef _VOLTOS_IDALLOC_H

@@ -8,6 +8,8 @@
 #ifndef _VOLTOS_FACILITY_H
 #define _VOLTOS_FACILITY_H
 
+#include <nbapi/voltos/facility.h>
+
 struct facility_alarm {
 
 };

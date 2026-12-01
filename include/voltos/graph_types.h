@@ -3,7 +3,7 @@
 /*
  *	include/voltos/graph_types.h
  *
- * 	Directed Graphs
+ * 	Directed graphs
  */
 
 #ifndef _VOLTOS_GRAPH_TYPES_H

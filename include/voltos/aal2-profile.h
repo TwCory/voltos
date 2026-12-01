@@ -14,7 +14,7 @@
 
 struct aal2_profile {
 	const char 			name[AAL2_PROFILE_NAME_SIZE];
-	refcount_t 			ref_count;
+	refcount_t 			refcount;
 };
 
 #endif /* _VOLTOS_AAL2_PROFILE_H */

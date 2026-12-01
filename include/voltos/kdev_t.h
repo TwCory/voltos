@@ -1,14 +1,14 @@
 // SPDX-License-Identifier: BSD-3-Clause
 
 /*
- *	include/voltos/vs_dev_t.h
+ *	include/voltos/kdev_t.h
  *
  * 	VoltOS System (VS)
  */
 
-#ifndef __VS_DEV_T_H__
-#define __VS_DEV_T_H__
+#ifndef __KDEV_T_H__
+#define __KDEV_T_H__
 
-#include <nbapi/voltos/vs_dev_t.h>
+#include <nbapi/voltos/kdev_t.h>
 
-#endif /* __VS_DEV_T_H__ */
+#endif /* __KDEV_T_H__ */

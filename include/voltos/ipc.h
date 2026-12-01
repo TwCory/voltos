@@ -8,12 +8,7 @@
 #ifndef _VOLTOS_IPC_H
 #define _VOLTOS_IPC_H
 
-#include <sys/ipc.h>
 #include <nbapi/voltos/ipc.h>
-
-struct voltos_ipc {
-
-};
 
 struct ipc_node {
 

@@ -3,6 +3,8 @@
 /*
  *	include/voltos/icmp_irdp.h
  *
+ *	Internet Control Message Protocol (ICMP)
+ *	Internet Router Discovery Protocol (IRDP)
  */
 
 #ifndef _VOLTOS_ICMP_IRDP_H

@@ -3,6 +3,7 @@
 /*
  *	include/voltos/iphc-profile.h
  *
+ *	TCP/IP Header Compression profiles
  */
 
 #ifndef _VOLTOS_IPHC_PROFILE_H
@@ -13,7 +14,7 @@
 
 struct iphc_profile {
 	const char 			name[IPHC_PROFILE_NAME_SIZE];
-	refcount_t 			ref_count;
+	refcount_t 			refcount;
 };
 
 #endif /* _VOLTOS_IPHC_PROFILE_H */

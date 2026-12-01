@@ -13,6 +13,6 @@
 
 typedef struct {
 	gid_t value;
-} vs_gid_t;
+} kgid_t;
 
 #endif /* _VOLTOS_GID_TYPES_H */

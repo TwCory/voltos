@@ -10,7 +10,7 @@
 
 #include <nbapi/voltos/module.h>
 
-struct module_vs_object {
+struct module_kobject {
 
 };
 

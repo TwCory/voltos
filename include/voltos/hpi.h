@@ -3,6 +3,7 @@
 /*
  *	include/voltos/hpi.h
  *
+ *	Half-precision integers
  */
 
 #ifndef _VOLTOS_HPI_H

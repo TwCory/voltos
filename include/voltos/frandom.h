@@ -3,7 +3,7 @@
 /*
  *	include/voltos/frandom.h
  *
- * 	Fast Random Number Generator
+ * 	Fast random number generator
  */
 
 #ifndef _VOLTOS_FRANDOM_H

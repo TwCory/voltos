@@ -8,4 +8,6 @@
 #ifndef _VOLTOS_LTE450_H
 #define _VOLTOS_LTE450_H
 
+#include <nbapi/voltos/lte450.h>
+
 #endif /* _VOLTOS_LTE450_H */

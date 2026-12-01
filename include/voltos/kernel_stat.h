@@ -1,19 +1,19 @@
 // SPDX-License-Identifier: BSD-3-Clause
 
 /*
- *	include/voltos/voltos_stat.h
+ *	include/voltos/kernel_stat.h
  *
  */
 
-#ifndef __VOLTOS_STAT_H__
-#define __VOLTOS_STAT_H__
+#ifndef __KERNEL_STAT_H__
+#define __KERNEL_STAT_H__
 
-struct voltos_cpustat {
-
-};
-
-struct voltos_stat {
+struct k_cpustat {
 
 };
 
-#endif /* __VOLTOS_STAT_H__ */
+struct k_stat {
+
+};
+
+#endif /* __KERNEL_STAT_H__ */

@@ -1,14 +1,14 @@
 // SPDX-License-Identifier: BSD-3-Clause
 
 /*
- *	include/voltos/vs_cmp.h
+ *	include/voltos/kcmp.h
  *
  * 	VoltOS System (VS)
  */
 
-#ifndef __VS_CMP_H__
-#define __VS_CMP_H__
+#ifndef __KCMP_H__
+#define __KCMP_H__
 
-#include <nbapi/voltos/vs_cmp.h>
+#include <nbapi/voltos/kcmp.h>
 
-#endif /* __VS_CMP_H__ */
+#endif /* __KCMP_H__ */

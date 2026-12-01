@@ -3,6 +3,7 @@
 /*
  *	include/voltos/if_addrlabel.h
  *
+ *	Interface address labels
  */
 
 #ifndef _VOLTOS_IF_ADDRLABEL_H

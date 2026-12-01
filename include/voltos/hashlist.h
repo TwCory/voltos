@@ -3,7 +3,7 @@
 /*
  *	include/voltos/hashlist.h
  *
- * 	Hash-Based Linked Lists
+ * 	Hash-based linked lists
  */
 
 #ifndef _VOLTOS_HASHLIST_H

@@ -8,7 +8,6 @@
 #ifndef _VOLTOS_COMPILER_TYPES_H
 #define _VOLTOS_COMPILER_TYPES_H
 
-#include <sys/cdefs.h>
 #include <voltos/compiler_attributes.h>
 #include <voltos/compiler-context-analysis.h>
 #include <voltos/compiler-demangle.h>
@@ -28,18 +27,18 @@
 #define BTF_TYPE_TAG(value)
 #endif /* BTF_TYPE_TAG */
 
-#define __voltos_system
-#define __voltos_user
-#define __voltos_io
-#define __voltos_percpu
-#define __voltos_rcu
-#define __voltos_cow
-#define __voltos_chk_user_ptr(x)
-#define __voltos_chk_io_ptr(x)
-#define __voltos_force
-#define __voltos_nocast
-#define __voltos_safe
-#define __voltos_private
+#define __kernel
+#define __user
+#define __io
+#define __percpu
+#define __rcu
+#define __cow
+#define __chk_user_ptr(x)
+#define __chk_io_ptr(x)
+#define __force
+#define __nocast
+#define __safe
+#define __private
 #define ACCESS_PRIVATE(p, member)
 #define __builtin_warning(x, y...)		(1)
 

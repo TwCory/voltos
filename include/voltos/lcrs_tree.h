@@ -3,7 +3,7 @@
 /*
  *	include/voltos/lcrs_tree.h
  *
- * 	Left-Child Right-Sibling Binary Trees
+ * 	Left-child right-sibling binary trees
  */
 
 #ifndef _VOLTOS_LCRS_TREE_H

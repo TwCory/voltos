@@ -3,7 +3,7 @@
 /*
  *	include/voltos/jhash.h
  *
- * 	Jenkins Hash Functions
+ * 	Jenkins hash functions
  */
 
 #ifndef _VOLTOS_JHASH_H

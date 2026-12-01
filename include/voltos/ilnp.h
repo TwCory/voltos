@@ -3,6 +3,7 @@
 /*
  *	include/voltos/ilnp.h
  *
+ *	Identifier-Locator Network Protocol (ILNP)
  */
 
 #ifndef _VOLTOS_ILNP_H

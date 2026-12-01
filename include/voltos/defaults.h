@@ -3,7 +3,7 @@
 /*
  *	include/voltos/defaults.h
  *
- * 	Default Configuration Setting Management
+ * 	Default configuration setting management
  */
 
 #ifndef _VOLTOS_DEFAULTS_H

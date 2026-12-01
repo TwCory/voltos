@@ -1,12 +1,12 @@
 // SPDX-License-Identifier: BSD-3-Clause
 
 /*
- *	include/voltos/vs_conf.h
+ *	include/voltos/kconf.h
  *
  * 	VoltOS System (VS)
  */
 
-#ifndef __VS_CONF_H__
-#define __VS_CONF_H__
+#ifndef __KCONF_H__
+#define __KCONF_H__
 
-#endif /* __VS_CONF_H__ */
+#endif /* __KCONF_H__ */

@@ -1,16 +1,16 @@
 // SPDX-License-Identifier: BSD-3-Clause
 
 /*
- *	include/voltos/vs_queue.h
+ *	include/voltos/kqueue.h
  *
  * 	VoltOS System (VS)
  */
 
-#ifndef __VS_QUEUE_H__
-#define __VS_QUEUE_H__
+#ifndef __KQUEUE_H__
+#define __KQUEUE_H__
 
-struct vs_queue {
+struct kqueue {
 
 };
 
-#endif /* __VS_QUEUE_H__ */
+#endif /* __KQUEUE_H__ */

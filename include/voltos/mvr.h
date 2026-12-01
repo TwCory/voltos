@@ -3,6 +3,7 @@
 /*
  *	include/voltos/mvr.h
  *
+ *	Multicast VLAN Registration (MVR)
  */
 
 #ifndef _VOLTOS_MVR_H

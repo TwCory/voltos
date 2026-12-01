@@ -13,7 +13,7 @@
 
 struct flow_sampler_map {
 	const char 			name[FLOW_SAMPLER_MAP_NAME_SIZE];
-	refcount_t 			ref_count;
+	refcount_t 			refcount;
 };
 
 #endif /* _VOLTOS_FLOW_SAMPLER_MAP_H */

@@ -3,6 +3,7 @@
 /*
  *	include/voltos/fmindex.h
  *
+ *	FM Index implementation
  */
 
 #ifndef _VOLTOS_FMINDEX_H

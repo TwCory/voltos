@@ -3,7 +3,7 @@
 /*
  *	include/voltos/ident.h
  *
- * 	Ident Protocol
+ * 	Ident protocol
  */
 
 #ifndef _VOLTOS_IDENT_H

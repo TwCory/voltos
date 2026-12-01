@@ -23,7 +23,7 @@ struct alloc_tag_counters {
 
 struct alloc_tag {
 	struct codetag 					ct;
-	struct alloc_tag_counters __voltos_percpu 	*counters;
+	struct alloc_tag_counters __percpu 		*counters;
 } __aligned(ALLOC_TAG_ALIGNMENT);
 
 struct alloc_tag_system_section {

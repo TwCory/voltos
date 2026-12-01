@@ -12,7 +12,7 @@
 #include <nbapi/voltos/dialer-list.h>
 
 struct dialer_list {
-	refcount_t ref_count;
+	refcount_t refcount;
 };
 
 #endif /* _VOLTOS_DIALER_LIST_H */

@@ -3,7 +3,7 @@
 /*
  *	include/voltos/dlr.h
  *
- * 	Device-Level Ring (DLR)
+ * 	Device-level ring (DLR)
  */
 
 #ifndef _VOLTOS_DLR_H

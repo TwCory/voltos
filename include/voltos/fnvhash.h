@@ -3,7 +3,7 @@
 /*
  *	include/voltos/fnvhash.h
  *
- * 	Fowler-Noll-Vo Hash Functions
+ * 	Fowler-Noll-Vo (FNV) hash functions
  */
 
 #ifndef _VOLTOS_FNVHASH_H

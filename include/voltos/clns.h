@@ -4,6 +4,7 @@
  *	include/voltos/clns.h
  *
  * 	Connection-Less Network Service (CLNS)
+ *	Connection-Less Network Protocol (CLNP)
  */
 
 #ifndef _VOLTOS_CLNS_H

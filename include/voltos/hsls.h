@@ -3,7 +3,7 @@
 /*
  *	include/voltos/hsls.h
  *
- * 	Hazy-Sighted Link State (HSLS)
+ * 	Hazy-Sighted Link State (HSLS) routing protocol
  */
 
 #ifndef _VOLTOS_HSLS_H

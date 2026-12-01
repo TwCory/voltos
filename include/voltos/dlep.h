@@ -3,6 +3,7 @@
 /*
  *	include/voltos/dlep.h
  *
+ *	Dynamic Link Exchange Protocol (DLEP)
  */
 
 #ifndef _VOLTOS_DLEP_H

@@ -3,7 +3,7 @@
 /*
  *	include/voltos/freelist.h
  *
- * 	Free Lists
+ * 	Free lists
  */
 
 #ifndef _VOLTOS_FREELIST_H

@@ -3,6 +3,8 @@
 /*
  *	include/voltos/dcelist.h
  *
+ *	Doubly-connected edge (DCE) lists
+ *	Half-edges
  */
 
 #ifndef _VOLTOS_DCELIST_H

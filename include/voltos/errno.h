@@ -8,7 +8,6 @@
 #ifndef _VOLTOS_ERRNO_H
 #define _VOLTOS_ERRNO_H
 
-#include <sys/errno.h>
 #include <nbapi/voltos/errno.h>
 
 #define ESECONDARY	1001

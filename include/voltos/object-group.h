@@ -13,7 +13,7 @@
 
 struct object_group {
 	const char 			name[OBJECT_GROUP_NAME_SIZE];
-	refcount_t 			ref_count;
+	refcount_t 			refcount;
 };
 
 #endif /* _VOLTOS_OBJECT_GROUP_H */

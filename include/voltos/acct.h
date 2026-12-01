@@ -3,7 +3,7 @@
 /*
  *	include/voltos/acct.h
  *
- * 	General Accounting
+ * 	Generic accounting
  */
 
 #ifndef _VOLTOS_ACCT_H

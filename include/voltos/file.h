@@ -8,8 +8,6 @@
 #ifndef _VOLTOS_FILE_H
 #define _VOLTOS_FILE_H
 
-struct file {
-	int fd;
-};
+struct file;
 
 #endif /* _VOLTOS_FILE_H */
