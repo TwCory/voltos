@@ -3,7 +3,7 @@
 /*
  *	include/voltos/ulist.h
  *
- * 	Unrolled Linked Lists
+ * 	Unrolled linked lists
  */
 
 #ifndef _VOLTOS_ULIST_H

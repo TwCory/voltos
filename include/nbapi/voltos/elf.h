@@ -8,7 +8,6 @@
 #ifndef _NBAPI_VOLTOS_ELF_H
 #define _NBAPI_VOLTOS_ELF_H
 
-#include <elf.h>
 #include <voltos/types.h>
 
 #endif /* _NBAPI_VOLTOS_ELF_H */

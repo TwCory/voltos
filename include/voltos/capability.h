@@ -13,6 +13,6 @@
 
 typedef struct {
 	u64 x;
-} voltos_cap_t;
+} kernel_cap_t;
 
 #endif /* _VOLTOS_CAPABILITY_H */

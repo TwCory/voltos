@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/macff.h
  *
- *	MAC Forced Forwarding
+ *	MAC forced forwarding
  */
 
 #ifndef _NBAPI_VOLTOS_MACFF_H

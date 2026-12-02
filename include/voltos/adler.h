@@ -3,7 +3,7 @@
 /*
  *	include/voltos/adler.h
  *
- * 	Adler-32 Checksum Functions
+ * 	Adler-32 checksum functions
  */
 
 #ifndef _VOLTOS_ADLER_H

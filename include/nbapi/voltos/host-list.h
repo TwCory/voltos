@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/host-list.h
  *
- * 	Host List
+ * 	Host lists
  */
 
 #ifndef _NBAPI_VOLTOS_HOST_LIST_H

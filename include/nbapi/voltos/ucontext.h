@@ -8,6 +8,5 @@
 #ifndef _NBAPI_VOLTOS_UCONTEXT_H
 #define _NBAPI_VOLTOS_UCONTEXT_H
 
-#include <ucontext.h>
 
 #endif /* _NBAPI_VOLTOS_UCONTEXT_H */

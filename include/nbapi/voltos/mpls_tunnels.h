@@ -8,4 +8,8 @@
 #ifndef _NBAPI_VOLTOS_MPLS_TUNNELS_H
 #define _NBAPI_VOLTOS_MPLS_TUNNELS_H
 
+enum {
+	MPLS_TUNNEL_P_
+};
+
 #endif /* _NBAPI_VOLTOS_MPLS_TUNNELS_H */

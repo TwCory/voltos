@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/hsls.h
  *
- * 	Hazy-Sighted Link State (HSLS) Routing Protocol
+ * 	Hazy-Sighted Link State (HSLS) routing protocol
  */
 
 #ifndef _NBAPI_VOLTOS_HSLS_H

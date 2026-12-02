@@ -12,13 +12,19 @@
 #include <voltos/socket.h>
 #include <voltos/types.h>
 
-struct mctp_addr {
+typedef __u8 				mctp_eid_t;
 
+struct mctp_addr {
+	mctp_eid_t 			s_addr;
 };
 
 struct sockaddr_mctp {
 	__kernel_sa_family_t 		smctp_family;
 	struct mctp_addr 		smctp_addr;
+};
+
+struct sockaddr_mctp_ext {
+
 };
 
 #endif /* _NBAPI_VOLTOS_MCTP_H */

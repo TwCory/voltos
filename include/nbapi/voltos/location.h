@@ -8,6 +8,8 @@
 #ifndef _NBAPI_VOLTOS_LOCATION_H
 #define _NBAPI_VOLTOS_LOCATION_H
 
+#define GEOLOCATION_ID_NAME_SIZE		(215)
+
 enum location_type {
 	LOCATION_TYPE_UNSPEC			= 0,
 	LOCATION_TYPE_CIVIC			= 1,

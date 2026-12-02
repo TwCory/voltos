@@ -3,7 +3,7 @@
 /*
  *	include/voltos/xxhash.h
  *
- * 	xxHash Functions
+ * 	xxHash functions
  */
 
 #ifndef _VOLTOS_XXHASH_H

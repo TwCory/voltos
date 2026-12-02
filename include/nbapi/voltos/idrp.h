@@ -9,5 +9,6 @@
 #ifndef _NBAPI_VOLTOS_IDRP_H
 #define _NBAPI_VOLTOS_IDRP_H
 
+#define IDRP_PROTOCOL		0
 
 #endif /* _NBAPI_VOLTOS_IDRP_H */

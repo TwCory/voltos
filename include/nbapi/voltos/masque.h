@@ -14,7 +14,7 @@ enum {
 };
 
 enum {
-	MASQUE_HTTP_CAPSULE_T_
+	MASQUE_HTTP_CAPSULE_TYPE_
 };
 
 #endif /* _NBAPI_VOLTOS_MASQUE_H */

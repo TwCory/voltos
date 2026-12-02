@@ -3,7 +3,7 @@
 /*
  *	include/voltos/yellow.h
  *
- * 	Yellow Alarms
+ * 	Yellow alarms
  */
 
 #ifndef _VOLTOS_YELLOW_H
@@ -14,7 +14,7 @@
 
 struct yellow_alarm {
 	const char 				name[YELLOW_ALARM_NAME_SIZE];
-	refcount_t 				ref_count;
+	refcount_t 				refcount;
 };
 
 #endif /* _VOLTOS_YELLOW_H */

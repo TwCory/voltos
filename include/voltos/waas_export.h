@@ -14,7 +14,7 @@
 
 struct waas_export {
 	const char 				name[WAAS_EXPORT_NAME_SIZE];
-	refcount_t 				ref_count;
+	refcount_t 				refcount;
 };
 
 #endif /* _VOLTOS_WAAS_EXPORT_H */

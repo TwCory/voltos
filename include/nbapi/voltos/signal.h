@@ -8,6 +8,5 @@
 #ifndef _NBAPI_VOLTOS_SIGNAL_H
 #define _NBAPI_VOLTOS_SIGNAL_H
 
-#include <signal.h>
 
 #endif /* _NBAPI_VOLTOS_SIGNAL_H */

@@ -4,7 +4,7 @@
  *	include/nbapi/voltos/ieee8021x.h
  *
  * 	IEEE 802.1x
- * 	Port-Based Network Access Control
+ * 	Port-based Network Access Control standard definitions
  */
 
 #ifndef _NBAPI_VOLTOS_IEEE8021X_H

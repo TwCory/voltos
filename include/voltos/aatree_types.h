@@ -3,7 +3,7 @@
 /*
  *	include/voltos/aatree_types.h
  *
- * 	AA Trees
+ * 	AA trees
  */
 
 #ifndef _VOLTOS_AATREE_TYPES_H

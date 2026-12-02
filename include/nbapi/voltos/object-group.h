@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/object-group.h
  *
- * 	Object Group
+ * 	Object group
  */
 
 #ifndef _NBAPI_VOLTOS_OBJECT_GROUP_H

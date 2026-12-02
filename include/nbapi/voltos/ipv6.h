@@ -28,8 +28,8 @@ struct ipv6_hdr {
 	__u8					next_header;
 	__u8					hop_limit;
 	__a_union(/* no tag */, addrs, /* no attrs */,
-		struct in6_addr			src;
-		struct in6_addr			dst;
+		struct in6_addr				src;
+		struct in6_addr				dst;
 	);
 };
 

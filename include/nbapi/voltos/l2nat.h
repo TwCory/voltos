@@ -9,4 +9,18 @@
 #ifndef _NBAPI_VOLTOS_L2NAT_H
 #define _NBAPI_VOLTOS_L2NAT_H
 
+#define L2NAT_INSTANCE_NAME_SIZE	(80)
+
+enum {
+	L2NAT_FIXUP_MODE_
+};
+
+enum {
+	L2NAT_FIXUP_P_
+};
+
+enum {
+	L2NAT_PERMIT_MODE_
+};
+
 #endif /* _NBAPI_VOLTOS_L2NAT_H */

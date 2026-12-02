@@ -9,5 +9,24 @@
 #ifndef _NBAPI_VOLTOS_HSR_H
 #define _NBAPI_VOLTOS_HSR_H
 
+enum {
+	HSR_LAYER_
+};
+
+enum {
+	HSR_NODE_TYPE_
+};
+
+enum {
+	HSR_REDBOX_MODE_
+};
+
+enum {
+	HSR_STATE_
+};
+
+enum {
+	HSR_STATUS_
+};
 
 #endif /* _NBAPI_VOLTOS_HSR_H */

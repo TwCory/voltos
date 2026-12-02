@@ -3,7 +3,7 @@
 /*
  *	include/voltos/bihash.h
  *
- * 	Bounded-Index Extensible Hash
+ * 	Bounded-index extensible hashing
  */
 
 #ifndef _VOLTOS_BIHASH_H

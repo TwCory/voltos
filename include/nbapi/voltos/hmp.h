@@ -9,5 +9,6 @@
 #ifndef _NBAPI_VOLTOS_HMP_H
 #define _NBAPI_VOLTOS_HMP_H
 
+#define HMP_PROTOCOL	0
 
 #endif /* _NBAPI_VOLTOS_HMP_H */

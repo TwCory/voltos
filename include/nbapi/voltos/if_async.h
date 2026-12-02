@@ -10,9 +10,11 @@
 #define _NBAPI_VOLTOS_IF_ASYNC_H
 
 enum {
-	ASYNC_P_UNSPEC,
-	ASYNC_P_CSLIP,
-	ASYNC_P_SLIP,
+	ASYNC_P_NONE			= 0,
+	ASYNC_P_CSLIP			= 1,
+	ASYNC_P_SDLC			= 2,
+	ASYNC_P_SLIP			= 3,
+	ASYNC_P_SMDS			= 4,
 	__ASYNC_P_MAX__
 };
 

@@ -3,7 +3,7 @@
 /*
  *	include/voltos/xorlist.h
  *
- * 	XOR Linked Lists
+ * 	XOR-based linked lists
  */
 
 #ifndef _VOLTOS_XORLIST_H

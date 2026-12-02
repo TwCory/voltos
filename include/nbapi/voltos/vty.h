@@ -12,7 +12,7 @@
 #define VTY_ID_MIN			0
 #define VTY_ID_MAX			15
 
-enum vty_transport_mode {
+enum {
 	VTY_TRANSPORT_MODE_UNSPEC	= 0,
 	VTY_TRANSPORT_MODE_RLOGIN	= 1,
 	VTY_TRANSPORT_MODE_SSH		= 2,

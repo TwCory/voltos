@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/diameter.h
  *
- * 	Diameter AAA Protocol
+ * 	Diameter AAA protocol
  */
 
 #ifndef _NBAPI_VOLTOS_DIAMETER_H

@@ -43,11 +43,12 @@ enum {
 };
 
 enum {
-	IP6_ROUTE_F_Anycast,
-	IP6_ROUTE_F_Default,
-	IP6_ROUTE_F_Multicast,
-	IP6_ROUTE_F_Replicated,
-	IP6_ROUTE_F_Unicast,
+	IP6_ROUTE_FLAG_ANYCAST		= (1 << 0),
+	IP6_ROUTE_FLAG_DEFAULT		= (1 << 1),
+	IP6_ROUTE_FLAG_MULTICAST	= (1 << 2),
+	IP6_ROUTE_FLAG_PFR		= (1 << 3),
+	IP6_ROUTE_FLAG_REPLICATED	= (1 << 4),
+	IP6_ROUTE_FLAG_UNICAST		= (1 << 5),
 };
 
 #endif /* _NBAPI_VOLTOS_IP6_ROUTE_H */

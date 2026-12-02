@@ -14,7 +14,7 @@
 
 struct vpdn_template {
 	const char 				name[VPDN_TEMPLATE_NAME_SIZE];
-	refcount_t 				ref_count;
+	refcount_t 				refcount;
 };
 
 #endif /* _VOLTOS_VPDN_TEMPLATE_H */

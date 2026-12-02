@@ -16,4 +16,8 @@ struct sockaddr_llc {
 	__kernel_sa_family_t 		sllc_family;
 };
 
+enum {
+	LLC_SOCKOPT_
+};
+
 #endif /* _NBAPI_VOLTOS_LLC_H */

@@ -3,7 +3,7 @@
 /*
  *	include/voltos/hash.h
  *
- * 	General Hash Functions
+ * 	General hash functions
  */
 
 #ifndef _VOLTOS_HASH_H

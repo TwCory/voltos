@@ -18,7 +18,7 @@ enum {
 };
 
 enum {
-	NTS_ERR_
+	NTS_ERROR_
 };
 
 enum {

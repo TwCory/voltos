@@ -13,7 +13,7 @@
 
 struct vlan_filter {
 	const char 				name[VLAN_FILTER_NAME_SIZE];
-	refcount_t 				ref_count;
+	refcount_t 				refcount;
 };
 
 #endif /* _VOLTOS_VLAN_FILTER_H */

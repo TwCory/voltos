@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/gsmp.h
  *
- * 	General Switch Management Protocol (GSMP)
+ * 	Generic Switch Management Protocol (GSMP)
  */
 
 #ifndef _NBAPI_VOLTOS_GSMP_H

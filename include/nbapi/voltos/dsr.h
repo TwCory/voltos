@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/dsr.h
  *
- * 	Dynamic Source Routing (DSR) Protocol
+ * 	Dynamic Source Routing (DSR) protocol
  */
 
 #ifndef _NBAPI_VOLTOS_DSR_H

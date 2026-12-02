@@ -14,7 +14,7 @@
 
 struct vpdn_group {
 	const char 				name[VPDN_GROUP_NAME_SIZE];
-	refcount_t 				ref_count;
+	refcount_t 				refcount;
 };
 
 #endif /* _VOLTOS_VPDN_GROUP_H */

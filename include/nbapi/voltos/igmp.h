@@ -11,6 +11,8 @@
 
 #include <voltos/types.h>
 
+#define IGMP_PROTOCOL			2
+
 struct igmp_hdr {
 	__u8 				type;
 	__u8 				code;

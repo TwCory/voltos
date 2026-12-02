@@ -13,7 +13,7 @@
 
 struct vlan_group {
 	const char 				name[VLAN_GROUP_NAME_SIZE];
-	refcount_t 				ref_count;
+	refcount_t 				refcount;
 };
 
 #endif /* _VOLTOS_VLAN_GROUP_H */

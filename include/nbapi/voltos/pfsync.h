@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/pfsync.h
  *
- * 	Packet Filter Sync (PfSync) Protocol
+ * 	Packet Filter Sync (PfSync) protocol
  */
 
 #ifndef _NBAPI_VOLTOS_PFSYNC_H

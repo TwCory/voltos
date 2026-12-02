@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/if_pos.h
  *
- *	Packet over SONET/SDH (POS) Interfaces
+ *	Packet over SONET/SDH (POS) interfaces
  */
 
 #ifndef _NBAPI_VOLTOS_IF_POS_H

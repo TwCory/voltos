@@ -9,6 +9,8 @@
 #ifndef _NBAPI_VOLTOS_CARP_H
 #define _NBAPI_VOLTOS_CARP_H
 
+#define CARP_PROTOCOL	112
+
 struct carp_hdr {
 
 };

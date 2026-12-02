@@ -3,7 +3,7 @@
 /*
  *	include/voltos/chat-script.h
  *
- * 	Modem Chat Script
+ * 	Cable modem chat script
  */
 
 #ifndef _VOLTOS_CHAT_SCRIPT_H

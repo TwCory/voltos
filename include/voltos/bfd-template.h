@@ -3,7 +3,7 @@
 /*
  *	include/voltos/bfd-template.h
  *
- * 	Bidirectional Forwarding Detection (BFD) Template
+ * 	Bidirectional Forwarding Detection (BFD) templates
  */
 
 #ifndef _VOLTOS_BFD_TEMPLATE_H
@@ -14,7 +14,6 @@
 
 struct bfd_template {
 	const char 			name[BFD_TEMPLATE_NAME_SIZE];
-	enum bfd_template_type		type;
 	refcount_t 			refcount;
 };
 

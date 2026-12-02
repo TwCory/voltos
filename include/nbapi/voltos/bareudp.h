@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/bareudp.h
  *
- * 	Bare UDP Tunnels
+ * 	Bare UDP tunnels
  */
 
 #ifndef _NBAPI_VOLTOS_BAREUDP_H

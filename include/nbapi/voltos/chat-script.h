@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/chat-script.h
  *
- * 	Modem Chat Script
+ * 	Cable modem chat script
  */
 
 #ifndef _NBAPI_VOLTOS_CHAT_SCRIPT_H

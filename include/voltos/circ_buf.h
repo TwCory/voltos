@@ -3,7 +3,7 @@
 /*
  *	include/voltos/circ_buf.h
  *
- * 	Circular Buffers
+ * 	Circular buffers
  */
 
 #ifndef _VOLTOS_CIRC_BUF_H

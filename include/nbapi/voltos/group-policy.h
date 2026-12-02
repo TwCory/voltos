@@ -3,12 +3,57 @@
 /*
  *	include/nbapi/voltos/group-policy.h
  *
- * 	Group Policy
+ * 	Group policy definitions
  */
 
 #ifndef _NBAPI_VOLTOS_GROUP_POLICY_H
 #define _NBAPI_VOLTOS_GROUP_POLICY_H
 
-#define GROUP_POLICY_NAME_SIZE		(32)
+#define GP_SERVER_PROFILE_NAME_SIZE			(225)
+#define GP_SERVER_TRUSTPOINT_NAME_SIZE			(128)
+
+#define GP_SERVER_ADDRESS_IPV4_MAX			(8)
+#define GP_SERVER_ADDRESS_IPV6_MAX			(8)
+
+#define GP_SERVER_PORT_MIN				443
+#define GP_SERVER_PORT_MAX				65535
+
+#define GP_SERVER_RETRANSMIT_MIN			0
+#define GP_SERVER_RETRANSMIT_MAX			5
+
+#define GP_SERVER_TIMEOUT_MIN				1
+#define GP_SERVER_TIMEOUT_MAX				60
+
+#define GP_TRAFFIC_STEERING_DEVICE_ID_NAME_SIZE		(32)
+
+#define GP_TRAFFIC_STEERING_SGT_MIN			2
+#define GP_TRAFFIC_STEERING_SGT_MAX			65520
+
+#define GP_TRAFFIC_STEERING_DGT_MIN			2
+#define GP_TRAFFIC_STEERING_DGT_MAX			65520
+
+enum {
+	GP_CONTENT_TYPE_
+};
+
+enum {
+	GP_PROVISION_STATUS_
+};
+
+enum {
+	GP_SELECT_ORDER_
+};
+
+enum {
+	GP_SERVER_TYPE_
+};
+
+enum {
+	GP_SOURCE_
+};
+
+enum {
+	GP_TRAFFIC_STEERING_TRANSPORT_
+};
 
 #endif /* _NBAPI_VOLTOS_GROUP_POLICY_H */

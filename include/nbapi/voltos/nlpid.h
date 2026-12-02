@@ -3,6 +3,7 @@
 /*
  *	include/nbapi/voltos/nlpid.h
  *
+ *	Network-Layer Protocol ID (NLPID) definitions
  */
 
 #ifndef _NBAPI_VOLTOS_NLPID_H

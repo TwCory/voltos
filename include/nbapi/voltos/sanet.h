@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/sanet.h
  *
- * 	Session-Aware Networking (SANET)
+ * 	Session-aware networking (SANET)
  */
 
 #ifndef _NBAPI_VOLTOS_SANET_H

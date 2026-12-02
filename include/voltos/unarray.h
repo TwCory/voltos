@@ -3,7 +3,7 @@
 /*
  *	include/voltos/unarray.h
  *
- * 	Uninitialized Arrays
+ * 	Uninitialized arrays
  */
 
 #ifndef _VOLTOS_UNARRAY_H

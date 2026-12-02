@@ -14,7 +14,7 @@
 
 struct virtual_profile {
 	const char 				name[VIRTUAL_PROFILE_NAME_SIZE];
-	refcount_t 				ref_count;
+	refcount_t 				refcount;
 };
 
 #endif /* _VOLTOS_VIRTUAL_PROFILE_H */

@@ -3,6 +3,7 @@
 /*
  *	include/nbapi/voltos/vdsp.h
  *
+ *	Virtual Digital Signal Processing (vDSP)
  */
 
 #ifndef _NBAPI_VOLTOS_VDSP_H

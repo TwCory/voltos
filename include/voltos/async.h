@@ -3,7 +3,7 @@
 /*
  *	include/voltos/async.h
  *
- * 	Asynchronous Function Execution
+ * 	Asynchronous function execution
  */
 
 #ifndef _VOLTOS_ASYNC_H

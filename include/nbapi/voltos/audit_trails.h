@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/audit_trails.h
  *
- * 	Audit Trails
+ * 	Audit trails
  */
 
 #ifndef _NBAPI_VOLTOS_AUDIT_TRAILS_H

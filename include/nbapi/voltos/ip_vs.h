@@ -3,6 +3,8 @@
 /*
  *	include/nbapi/voltos/ip_vs.h
  *
+ *	Internet Protocol (IP)
+ *	Virtual Server
  */
 
 #ifndef _NBAPI_VOLTOS_IP_VS_H

@@ -3,7 +3,7 @@
 /*
  *	include/voltos/callback.h
  *
- * 	General Callbacks
+ * 	General-usage callbacks
  */
 
 #ifndef _VOLTOS_CALLBACK_H

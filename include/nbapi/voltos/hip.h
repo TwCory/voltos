@@ -9,5 +9,6 @@
 #ifndef _NBAPI_VOLTOS_HIP_H
 #define _NBAPI_VOLTOS_HIP_H
 
+#define HIP_PROTOCOL	0
 
 #endif /* _NBAPI_VOLTOS_HIP_H */

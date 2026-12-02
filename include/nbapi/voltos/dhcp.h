@@ -25,7 +25,7 @@ enum {
 };
 
 enum {
-	DHCP_MSG_T_
+	DHCP_MSG_TYPE_
 };
 
 struct dhcp_msg {

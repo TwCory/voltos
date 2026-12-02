@@ -9,6 +9,8 @@
 #ifndef _NBAPI_VOLTOS_ATM_H
 #define _NBAPI_VOLTOS_ATM_H
 
+#include <nbapi/voltos/atm_api.h>
+
 #define ATM_CELL_SIZE			(53)
 #define ATM_PAYLOAD_SIZE		(48)
 

@@ -9,10 +9,6 @@
 #ifndef _VOLTOS_ABQLOCK_TYPES_H
 #define _VOLTOS_ABQLOCK_TYPES_H
 
-#include <voltos/spinlock.h>
-
-typedef struct abqlock {
-	raw_spinlock_t lock;
-} abqlock_t;
+typedef struct abqlock abqlock_t;
 
 #endif /* _VOLTOS_ABQLOCK_TYPES_H */

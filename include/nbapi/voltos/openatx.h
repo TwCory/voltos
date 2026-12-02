@@ -9,5 +9,9 @@
 #ifndef _NBAPI_VOLTOS_OPENATX_H
 #define _NBAPI_VOLTOS_OPENATX_H
 
+struct open_method {
+
+};
+
 
 #endif /* _NBAPI_VOLTOS_OPENATX_H */

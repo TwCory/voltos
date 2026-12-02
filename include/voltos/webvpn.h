@@ -3,7 +3,7 @@
 /*
  *	include/voltos/webvpn.h
  *
- * 	Web VPN
+ * 	Web VPN feature
  */
 
 #ifndef _VOLTOS_WEBVPN_H

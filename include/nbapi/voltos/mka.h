@@ -9,4 +9,6 @@
 #ifndef _NBAPI_VOLTOS_MKA_H
 #define _NBAPI_VOLTOS_MKA_H
 
+#define MKA_POLICY_NAME_SIZE		(16)
+
 #endif /* _NBAPI_VOLTOS_MKA_H */

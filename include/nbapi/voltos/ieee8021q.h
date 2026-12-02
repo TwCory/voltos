@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/ieee8021q.h
  *
- * 	IEEE 802.1Q
+ * 	IEEE 802.1Q standard definitions
  */
 
 #ifndef _NBAPI_VOLTOS_IEEE8021Q_H

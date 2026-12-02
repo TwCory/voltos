@@ -9,6 +9,18 @@
 #ifndef _NBAPI_VOLTOS_EIGRP_H
 #define _NBAPI_VOLTOS_EIGRP_H
 
-#define EIGRP_PROTOCOL	88
+#define EIGRP_PROTOCOL			88
+
+enum {
+	EIGRP_AFI_
+};
+
+enum {
+	EIGRP_AUTH_TYPE_
+};
+
+enum {
+	EIGRP_ORIGIN_TYPE_
+};
 
 #endif /* _NBAPI_VOLTOS_EIGRP_H */

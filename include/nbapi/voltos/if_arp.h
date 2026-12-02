@@ -14,62 +14,62 @@
 #define ARP_ETHERTYPE			0x0806
 
 enum {
-	ARP_OP_T_UNSPEC			= 0,
-#define ARP_OP_UNSPEC			ARP_OP_T_UNSPEC
-	ARP_OP_T_REQUEST		= 1,
-#define ARP_OP_REQUEST			ARP_OP_T_REQUEST
-	ARP_OP_T_REPLY			= 2,
-#define ARP_OP_REPLY			ARP_OP_T_REPLY
-	ARP_OP_T_Request_Reverse	= 3,
-#define ARP_OP_Request_Reverse		ARP_OP_T_Request_Reverse
-	ARP_OP_T_Reply_Reverse		= 4,
-#define ARP_OP_Reply_Reverse		ARP_OP_T_Reply_Reverse
-	ARP_OP_T_DRARP_Request		= 5,
-#define ARP_OP_DRARP_Request		ARP_OP_T_DRARP_Request
-	ARP_OP_T_DRARP_Reply		= 6,
-#define ARP_OP_DRARP_Reply		ARP_OP_T_DRARP_Reply
-	ARP_OP_T_DRARP_Error		= 7,
-#define ARP_OP_DRARP_Error		ARP_OP_T_DRARP_Error
-	ARP_OP_T_InARP_Request		= 8,
-#define ARP_OP_InARP_Request		ARP_OP_T_InARP_Request
-	ARP_OP_T_InARP_Reply		= 9,
-#define ARP_OP_InARP_Reply		ARP_OP_T_InARP_Reply
-	ARP_OP_T_NAK			= 10,
-#define ARP_OP_NAK			ARP_OP_T_NAK
-	ARP_OP_T_MARS_Request		= 11,
-#define ARP_OP_MARS_Request		ARP_OP_T_MARS_Request
-	ARP_OP_T_MARS_Multi		= 12,
-#define ARP_OP_MARS_Multi		ARP_OP_T_MARS_Multi
-	ARP_OP_T_MARS_MServ		= 13,
-#define ARP_OP_MARS_MServ		ARP_OP_T_MARS_MServ
-	ARP_OP_T_MARS_Join		= 14,
-#define ARP_OP_MARS_Join		ARP_OP_T_MARS_Join
-	ARP_OP_T_MARS_Leave		= 15,
-#define ARP_OP_MARS_Leave		ARP_OP_T_MARS_Leave
-	ARP_OP_T_MARS_NAK		= 16,
-#define ARP_OP_MARS_NAK			ARP_OP_T_MARS_NAK
-	ARP_OP_T_MARS_Unserv		= 17,
-#define ARP_OP_MARS_Unserv		ARP_OP_T_MARS_Unserv
-	ARP_OP_T_MARS_SJoin		= 18,
-#define ARP_OP_MARS_SJoin		ARP_OP_T_MARS_SJoin
-	ARP_OP_T_MARS_SLeave		= 19,
-#define ARP_OP_MARS_SLeave		ARP_OP_T_MARS_SLeave
-	ARP_OP_T_MARS_Grouplist_Request	= 20,
-#define ARP_OP_MARS_Grouplist_Request	ARP_OP_T_MARS_Grouplist_Request
-	ARP_OP_T_MARS_Grouplist_Reply	= 21,
-#define ARP_OP_MARS_Grouplist_Reply	ARP_OP_T_MARS_Grouplist_Reply
-	ARP_OP_T_MARS_Redirect_Map	= 22,
-#define ARP_OP_MARS_Redirect_Map	ARP_OP_T_MARS_Redirect_Map
-	ARP_OP_T_MAPOS_UNARP		= 23,
-#define ARP_OP_MAPOS_UNARP		ARP_OP_T_MAPOS_UNARP
-	ARP_OP_T_OP_EXP1		= 24,
-#define ARP_OP_EXP1			ARP_OP_T_OP_EXP1
-	ARP_OP_T_OP_EXP2		= 25,
-#define ARP_OP_EXP2			ARP_OP_T_OP_EXP2
-	__ARP_OP_T_MAX__
+	ARP_OP_UNSPEC			= 0,
+#define ARP_OP_UNSPEC			ARP_OP_UNSPEC
+	ARP_OP_REQUEST			= 1,
+#define ARP_OP_REQUEST			ARP_OP_REQUEST
+	ARP_OP_REPLY			= 2,
+#define ARP_OP_REPLY			ARP_OP_REPLY
+	ARP_OP_Request_Reverse		= 3,
+#define ARP_OP_Request_Reverse		ARP_OP_Request_Reverse
+	ARP_OP_Reply_Reverse		= 4,
+#define ARP_OP_Reply_Reverse		ARP_OP_Reply_Reverse
+	ARP_OP_DRARP_Request		= 5,
+#define ARP_OP_DRARP_Request		ARP_OP_DRARP_Request
+	ARP_OP_DRARP_Reply		= 6,
+#define ARP_OP_DRARP_Reply		ARP_OP_DRARP_Reply
+	ARP_OP_DRARP_Error		= 7,
+#define ARP_OP_DRARP_Error		ARP_OP_DRARP_Error
+	ARP_OP_InARP_Request		= 8,
+#define ARP_OP_InARP_Request		ARP_OP_InARP_Request
+	ARP_OP_InARP_Reply		= 9,
+#define ARP_OP_InARP_Reply		ARP_OP_InARP_Reply
+	ARP_OP_NAK			= 10,
+#define ARP_OP_NAK			ARP_OP_NAK
+	ARP_OP_MARS_Request		= 11,
+#define ARP_OP_MARS_Request		ARP_OP_MARS_Request
+	ARP_OP_MARS_Multi		= 12,
+#define ARP_OP_MARS_Multi		ARP_OP_MARS_Multi
+	ARP_OP_MARS_MServ		= 13,
+#define ARP_OP_MARS_MServ		ARP_OP_MARS_MServ
+	ARP_OP_MARS_Join		= 14,
+#define ARP_OP_MARS_Join		ARP_OP_MARS_Join
+	ARP_OP_MARS_Leave		= 15,
+#define ARP_OP_MARS_Leave		ARP_OP_MARS_Leave
+	ARP_OP_MARS_NAK			= 16,
+#define ARP_OP_MARS_NAK			ARP_OP_MARS_NAK
+	ARP_OP_MARS_Unserv		= 17,
+#define ARP_OP_MARS_Unserv		ARP_OP_MARS_Unserv
+	ARP_OP_MARS_SJoin		= 18,
+#define ARP_OP_MARS_SJoin		ARP_OP_MARS_SJoin
+	ARP_OP_MARS_SLeave		= 19,
+#define ARP_OP_MARS_SLeave		ARP_OP_MARS_SLeave
+	ARP_OP_MARS_Grouplist_Request	= 20,
+#define ARP_OP_MARS_Grouplist_Request	ARP_OP_MARS_Grouplist_Request
+	ARP_OP_MARS_Grouplist_Reply	= 21,
+#define ARP_OP_MARS_Grouplist_Reply	ARP_OP_MARS_Grouplist_Reply
+	ARP_OP_MARS_Redirect_Map	= 22,
+#define ARP_OP_MARS_Redirect_Map	ARP_OP_MARS_Redirect_Map
+	ARP_OP_MAPOS_UNARP		= 23,
+#define ARP_OP_MAPOS_UNARP		ARP_OP_MAPOS_UNARP
+	ARP_OP_EXP1			= 24,
+#define ARP_OP_EXP1			ARP_OP_EXP1
+	ARP_OP_EXP2			= 25,
+#define ARP_OP_EXP2			ARP_OP_EXP2
+	__ARP_OP_MAX__
 };
 
-#define ARP_OP_MAX			(__ARP_OP_T_MAX__ - 1)
+#define ARP_OP_MAX			(__ARP_OP_MAX__ - 1)
 
 enum {
 	ARP_HRD_UNSPEC			= 0,
@@ -158,6 +158,39 @@ enum {
 };
 
 #define ARP_HRD_MAX			(__ARP_HRD_MAX__ - 1)
+
+enum {
+	ARP_MODE_UNSPEC			= 0,
+#define ARP_MODE_UNSPEC			ARP_MODE_UNSPEC
+	ARP_MODE_Dynamic		= 1,
+#define ARP_MODE_Dynamic		ARP_MODE_Dynamic
+	ARP_MODE_Incomplete		= 2,
+#define ARP_MODE_Incomplete		ARP_MODE_Incomplete
+	ARP_MODE_Interface		= 3,
+#define ARP_MODE_Interface		ARP_MODE_Interface
+	ARP_MODE_Static			= 4,
+#define ARP_MODE_Static			ARP_MODE_Static
+	ARP_MODE_Alias			= 5,
+#define ARP_MODE_Alias			ARP_MODE_Alias
+	ARP_MODE_App_Simple		= 6,
+#define ARP_MODE_App_Simple		ARP_MODE_App_Simple
+	ARP_MODE_App_Timer		= 7,
+#define ARP_MODE_App_Timer		ARP_MODE_App_Timer
+	__ARP_MODE_MAX__
+};
+
+#define ARP_MODE_MAX			(__ARP_MODE_MAX__ - 1)
+
+enum {
+	ARP_TYPE_UNSPEC			= 0,
+	ARP_TYPE_ARPA			= 1,
+	ARP_TYPE_SAP			= 2,
+	ARP_TYPE_SMDS			= 3,
+	ARP_TYPE_SNAP			= 4,
+	ARP_TYPE_SRP_A			= 5,
+	ARP_TYPE_SRP_B			= 6,
+	__ARP_TYPE_MAX__
+};
 
 struct arp_hdr {
 	__net16				arp_htype;

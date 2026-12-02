@@ -13,7 +13,7 @@
 
 struct x25_profile {
 	const char 				name[X25_PROFILE_NAME_SIZE];
-	refcount_t 				ref_count;
+	refcount_t 				refcount;
 };
 
 #endif /* _VOLTOS_X25_PROFILE_H */

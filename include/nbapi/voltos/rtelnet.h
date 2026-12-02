@@ -9,5 +9,6 @@
 #ifndef _NBAPI_VOLTOS_RTELNET_H
 #define _NBAPI_VOLTOS_RTELNET_H
 
+#define RTELNET_PORT	0
 
 #endif /* _NBAPI_VOLTOS_RTELNET_H */

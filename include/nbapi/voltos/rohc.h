@@ -9,6 +9,8 @@
 #ifndef _NBAPI_VOLTOS_ROHC_H
 #define _NBAPI_VOLTOS_ROHC_H
 
+#define ROHC_PROTOCOL	0
+
 enum {
 	ROHC_PROFILE_ID_
 };

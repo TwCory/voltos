@@ -12,7 +12,7 @@
 
 enum awrr_queue_type {
 	AWRR_QUEUE_TYPE_UNSPEC			= 0,
-	AWRR_QUEUE_TYPE_DSCP_MAP		= 1,
+	AWRR_QUEUE_TYPE_DSCP_Map		= 1,
 	__AWRR_QUEUE_TYPE_MAX__
 };
 

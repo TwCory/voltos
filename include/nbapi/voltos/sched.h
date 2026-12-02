@@ -9,6 +9,10 @@
 #ifndef _NBAPI_VOLTOS_SCHED_H
 #define _NBAPI_VOLTOS_SCHED_H
 
+enum {
+	CLONE_FLAG_
+};
+
 struct clone_args {
 
 };
