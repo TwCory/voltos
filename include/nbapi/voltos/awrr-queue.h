@@ -10,7 +10,7 @@
 
 #define AWRR_QUEUE_NAME_SIZE			(32)
 
-enum awrr_queue_type {
+enum {
 	AWRR_QUEUE_TYPE_UNSPEC			= 0,
 	AWRR_QUEUE_TYPE_DSCP_Map		= 1,
 	__AWRR_QUEUE_TYPE_MAX__

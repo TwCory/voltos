@@ -12,4 +12,12 @@
 #define SYSLOG_RELIABLE_PORT			601
 #define SYSLOG_TLS_PORT				6514
 
+enum {
+	SYSLOG_FACILITY_
+};
+
+enum {
+	SYSLOG_LEVEL_
+};
+
 #endif /* _NBAPI_VOLTOS_SYSLOG_H */

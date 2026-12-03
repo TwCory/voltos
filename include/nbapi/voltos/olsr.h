@@ -27,4 +27,8 @@ enum {
 
 #define OLSR_MSG_TYPE_MAX			(__OLSR_MSG_TYPE_MAX__ - 1)
 
+enum {
+	OLSR_AFI_
+};
+
 #endif /* _NBAPI_VOLTOS_OLSR_H */

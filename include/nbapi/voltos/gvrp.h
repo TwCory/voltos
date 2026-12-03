@@ -9,5 +9,6 @@
 #ifndef _NBAPI_VOLTOS_GVRP_H
 #define _NBAPI_VOLTOS_GVRP_H
 
+#define GVRP_ETHERTYPE		0x0000
 
 #endif /* _NBAPI_VOLTOS_GVRP_H */

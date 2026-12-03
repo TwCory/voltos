@@ -12,7 +12,7 @@
 #define NTP_PORT	123
 
 enum {
-	NTP_REFERENCE_ID_
+	NTP_REF_ID_
 };
 
 enum {

@@ -63,4 +63,8 @@
 #define __count_with_ptr(x)
 #endif /* __count_with_ptr */
 
+#ifndef __kernel_nonstring
+#define __kernel_nonstring
+#endif /* __kernel_nonstring */
+
 #endif /* _NBAPI_VOLTOS_STDDEF_H */

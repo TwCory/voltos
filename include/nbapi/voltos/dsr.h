@@ -11,4 +11,8 @@
 
 #define DSR_PROTOCOL	48
 
+enum {
+	DSR_AFI_
+};
+
 #endif /* _NBAPI_VOLTOS_DSR_H */

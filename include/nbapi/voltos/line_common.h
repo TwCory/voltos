@@ -9,7 +9,7 @@
 #ifndef _NBAPI_VOLTOS_LINE_COMMON_H
 #define _NBAPI_VOLTOS_LINE_COMMON_H
 
-enum line_state {
+enum {
 	LINE_STATE_UNSPEC	= 0,
 	LINE_STATE_FREE		= 1,
 	LINE_STATE_BUSY		= 2,

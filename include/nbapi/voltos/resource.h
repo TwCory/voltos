@@ -8,15 +8,15 @@
 #ifndef _NBAPI_VOLTOS_RESOURCE_H
 #define _NBAPI_VOLTOS_RESOURCE_H
 
-struct __voltos_rusage {
+struct __rusage {
 
 };
 
-struct __voltos_rlimit {
+struct __rlimit {
 
 };
 
-struct __voltos_rlimit64 {
+struct __rlimit64 {
 
 };
 

@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/fou.h
  *
- * 	Foo-over-UDP (FOU) Tunnels
+ * 	Foo-over-UDP (FoU) Tunnels
  */
 
 #ifndef _NBAPI_VOLTOS_FOU_H

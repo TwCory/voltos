@@ -3,6 +3,7 @@
 /*
  *	include/nbapi/voltos/vfc.h
  *
+ *	Voice Feature Card (VFC)
  */
 
 #ifndef _NBAPI_VOLTOS_VFC_H

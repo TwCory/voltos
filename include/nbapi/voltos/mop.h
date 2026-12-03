@@ -20,7 +20,7 @@
 #define MOP_RETRIES_MAX				24
 #define MOP_RETRIES_DEFAULT			8
 
-enum mop_device_type {
+enum {
 	MOP_DEVICE_TYPE_UNSPEC			= 0,
 	MOP_DEVICE_TYPE_CISCO			= 1,
 	MOP_DEVICE_TYPE_DS200			= 2,

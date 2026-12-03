@@ -9,8 +9,8 @@
 #define _NBAPI_VOLTOS_UIO_H
 
 struct iovec {
-	void 			__user	*iovec_base;
-	__kernel_size_t 		iovec_length;
+	void 			__user	*base;
+	__kernel_size_t 		length;
 };
 
 #endif /* _NBAPI_VOLTOS_UIO_H */

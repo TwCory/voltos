@@ -71,4 +71,9 @@ typedef struct {
 
 typedef void 				(*__kernel_sighandler_t)(int);
 
+typedef unsigned char 			__kernel_nibble_t;
+typedef unsigned char 			__kernel_byte_t;
+typedef unsigned char 			__kernel_octet_t;
+typedef unsigned short 			__kernel_hextet_t;
+
 #endif /* _NBAPI_VOLTOS_POSIX_TYPES_H */

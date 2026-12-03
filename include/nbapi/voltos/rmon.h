@@ -9,4 +9,6 @@
 #ifndef _NBAPI_VOLTOS_RMON_H
 #define _NBAPI_VOLTOS_RMON_H
 
+#define RMON_PORT	0
+
 #endif /* _NBAPI_VOLTOS_RMON_H */

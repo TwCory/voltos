@@ -9,4 +9,8 @@
 #ifndef _NBAPI_VOLTOS_ZHLS_H
 #define _NBAPI_VOLTOS_ZHLS_H
 
+enum {
+	ZHLS_AFI_
+};
+
 #endif /* _NBAPI_VOLTOS_ZHLS_H */

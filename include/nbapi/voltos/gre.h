@@ -12,4 +12,12 @@
 #define GRE_ETHERTYPE			0xB7EA
 #define GRE_PROTOCOL			47
 
+enum {
+	GRE_TYPE_
+};
+
+enum {
+	GRE_VERSION_
+};
+
 #endif /* _NBAPI_VOLTOS_GRE_H */

@@ -11,4 +11,8 @@
 
 #define PNNI_PROTOCOL		102
 
+enum {
+	PNNI_AFI_
+};
+
 #endif /* _NBAPI_VOLTOS_PNNI_H */

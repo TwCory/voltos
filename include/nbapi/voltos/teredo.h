@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/teredo.h
  *
- *	Teredo Tunneling Protocol
+ *	Teredo tunneling protocol
  */
 
 #ifndef _NBAPI_VOLTOS_TEREDO_H

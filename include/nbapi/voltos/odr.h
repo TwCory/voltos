@@ -9,4 +9,8 @@
 #ifndef _NBAPI_VOLTOS_ODR_H
 #define _NBAPI_VOLTOS_ODR_H
 
+enum {
+	ODR_AFI_
+};
+
 #endif /* _NBAPI_VOLTOS_ODR_H */

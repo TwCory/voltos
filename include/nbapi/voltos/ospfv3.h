@@ -12,4 +12,8 @@
 #define OSPFV3_PROTOCOL		89
 #define OSPFV3_VERSION		3
 
+enum {
+	OSPFV3_AFI_
+};
+
 #endif /* _NBAPI_VOLTOS_OSPFV3_H */

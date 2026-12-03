@@ -12,5 +12,8 @@
 #define BGP_PORT		179
 #define BGP_VERSION		4
 
+enum {
+	BGP_AFI_
+};
 
 #endif /* _NBAPI_VOLTOS_BGP_H */

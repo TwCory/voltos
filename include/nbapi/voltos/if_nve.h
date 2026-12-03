@@ -13,11 +13,19 @@
 #define NVE_ID_MAX		65535U
 
 enum {
+	NVE_MULTICAST_
+};
+
+enum {
 	NVE_P_
 };
 
 enum {
-	NVE_MULTICAST_
+	NVE_STATE_
+};
+
+enum {
+	NVE_VNI_STATE_
 };
 
 #endif /* _NBAPI_VOLTOS_IF_NVE_H */

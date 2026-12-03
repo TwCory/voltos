@@ -8,6 +8,6 @@
 #ifndef _NBAPI_VOLTOS_IL_H
 #define _NBAPI_VOLTOS_IL_H
 
-#define IL_PROTOCOL
+#define IL_PROTOCOL	0
 
 #endif /* _NBAPI_VOLTOS_IL_H */

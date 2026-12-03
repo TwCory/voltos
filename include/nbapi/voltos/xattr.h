@@ -8,7 +8,7 @@
 #ifndef _NBAPI_VOLTOS_XATTR_H
 #define _NBAPI_VOLTOS_XATTR_H
 
-struct __voltos_xattr_args {
+struct xattr_args {
 
 };
 

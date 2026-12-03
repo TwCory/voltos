@@ -9,10 +9,10 @@
 #ifndef _NBAPI_VOLTOS_IF_BRIDGE_H
 #define _NBAPI_VOLTOS_IF_BRIDGE_H
 
-enum bridge_mac_type {
+enum {
 	BRIDGE_MAC_TYPE_UNSPEC			= 0,
-	BRIDGE_MAC_TYPE_STATIC			= 1,
-	BRIDGE_MAC_TYPE_DYNAMIC			= 2,
+	BRIDGE_MAC_TYPE_Static			= 1,
+	BRIDGE_MAC_TYPE_Dynamic			= 2,
 	__BRIDGE_MAC_TYPE_MAX__
 };
 

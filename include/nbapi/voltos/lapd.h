@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/lapd.h
  *
- * 	Link Access Procedure, D-Channel (LAPD)
+ * 	Link Access Procedure, D-channel (LAPD)
  */
 
 #ifndef _NBAPI_VOLTOS_LAPD_H

@@ -8,12 +8,10 @@
 #ifndef _NBAPI_VOLTOS_EVENTPOLL_H
 #define _NBAPI_VOLTOS_EVENTPOLL_H
 
-#define EPOLL_PACKED
-
 struct epoll_event {
 	__poll_t 		events;
 	__u64 			data;
-} EPOLL_PACKED;
+};
 
 struct epoll_params {
 	__u32 			busy_poll_usecs;

@@ -10,7 +10,7 @@
 #define _NBAPI_VOLTOS_RIFT_H
 
 enum {
-	RIFTCommonAddressFamilyType
+	RIFTCommonAddressFamilyType_
 };
 
 #endif /* _NBAPI_VOLTOS_RIFT_H */

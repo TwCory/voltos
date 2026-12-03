@@ -21,4 +21,8 @@ enum {
 	__IPX_ROUTE_P_MAX__
 };
 
+enum {
+	IPX_ROUTE_FLAG_DEFAULT	= (1 << 0),
+};
+
 #endif /* _NBAPI_VOLTOS_IPX_ROUTE_H */

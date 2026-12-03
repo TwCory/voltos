@@ -9,4 +9,8 @@
 #ifndef _NBAPI_VOLTOS_LINE_EVENTS_H
 #define _NBAPI_VOLTOS_LINE_EVENTS_H
 
+enum {
+	LINE_EVENT_TYPE_
+};
+
 #endif /* _NBAPI_VOLTOS_LINE_EVENTS_H */

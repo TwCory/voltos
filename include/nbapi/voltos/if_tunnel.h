@@ -12,7 +12,7 @@
 #define TUNNEL_ID_MIN				0
 #define TUNNEL_ID_MAX				2147483647
 
-typedef unsigned int 				__kernel_tunnel_key_t;
+typedef unsigned int 				__tunnel_key_t;
 
 enum {
 	TUNNEL_DOMAIN_MODE_UNSPEC		= 0,

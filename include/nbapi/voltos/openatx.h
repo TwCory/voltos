@@ -10,7 +10,7 @@
 #define _NBAPI_VOLTOS_OPENATX_H
 
 struct open_method {
-
+	__u32 flags;
 };
 
 

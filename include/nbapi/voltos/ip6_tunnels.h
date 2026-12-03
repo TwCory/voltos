@@ -1,12 +1,12 @@
 // SPDX-License-Identifier: BSD-3-Clause
 
 /*
- *	include/nbapi/voltos/ip6_tunnel.h
+ *	include/nbapi/voltos/ip6_tunnels.h
  *
  */
 
-#ifndef _NBAPI_VOLTOS_IP6_TUNNEL_H
-#define _NBAPI_VOLTOS_IP6_TUNNEL_H
+#ifndef _NBAPI_VOLTOS_IP6_TUNNELS_H
+#define _NBAPI_VOLTOS_IP6_TUNNELS_H
 
 enum {
 	IP6_TUNNEL_P_6in4,
@@ -37,4 +37,4 @@ enum {
 	__IP6_TUNNEL_P_MAX__
 };
 
-#endif /* _NBAPI_VOLTOS_IP6_TUNNEL_H */
+#endif /* _NBAPI_VOLTOS_IP6_TUNNELS_H */

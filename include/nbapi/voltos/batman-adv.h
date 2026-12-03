@@ -9,4 +9,8 @@
 #ifndef _NBAPI_VOLTOS_BATMAN_ADV_H
 #define _NBAPI_VOLTOS_BATMAN_ADV_H
 
+enum {
+	BATADV_AFI_
+};
+
 #endif /* _NBAPI_VOLTOS_BATMAN_ADV_H */

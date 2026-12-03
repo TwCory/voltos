@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/udt.h
  *
- * 	UDP-based Data Transfer Protocol (UDT)
+ * 	UDP-based Data Transfer protocol (UDT)
  */
 
 #ifndef _NBAPI_VOLTOS_UDT_H

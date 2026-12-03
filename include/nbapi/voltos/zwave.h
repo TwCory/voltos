@@ -9,5 +9,6 @@
 #ifndef _NBAPI_VOLTOS_ZWAVE_H
 #define _NBAPI_VOLTOS_ZWAVE_H
 
+#define ZWAVE_PORT	0
 
 #endif /* _NBAPI_VOLTOS_ZWAVE_H */

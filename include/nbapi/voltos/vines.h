@@ -17,8 +17,8 @@
 #define VINES_ECHO_ETHERTYPE			0x0BAF
 
 struct vines_addr {
-	__net32 				s_addr;
-	__net16 				s_subnet;
+	__net32 				s_node;
+	__net16 				s_net;
 };
 
 struct sockaddr_vines {

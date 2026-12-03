@@ -8,4 +8,8 @@
 #ifndef _NBAPI_VOLTOS_NEBULA_H
 #define _NBAPI_VOLTOS_NEBULA_H
 
+enum {
+	NEBULA_NODE_TYPE_
+};
+
 #endif /* _NBAPI_VOLTOS_NEBULA_H */

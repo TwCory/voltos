@@ -9,7 +9,7 @@
 #ifndef _NBAPI_VOLTOS_LINE_H
 #define _NBAPI_VOLTOS_LINE_H
 
-enum line_type {
+enum {
 	LINE_TYPE_UNSPEC	= 0,
 	LINE_TYPE_AUX		= 1,
 	LINE_TYPE_CONSOLE	= 2,

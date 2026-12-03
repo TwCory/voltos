@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/ghn.h
  *
- * 	Gigabit Home Networking (G.hn)
+ * 	Gigabit home networking (G.hn) standard
  */
 
 #ifndef _NBAPI_VOLTOS_GHN_H

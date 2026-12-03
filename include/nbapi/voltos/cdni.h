@@ -10,15 +10,15 @@
 #define _NBAPI_VOLTOS_CDNI_H
 
 enum {
-	CDNI_PAYLOAD_T_
+	CDNI_PAYLOAD_
 };
 
 enum {
-	CDNI_CIT_TRIGGER_T_
+	CDNI_CIT_TRIGGER_
 };
 
 enum {
-	CDNI_CIT_ERROR_T_
+	CDNI_CIT_ERROR_
 };
 
 #endif /* _NBAPI_VOLTOS_CDNI_H */

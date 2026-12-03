@@ -12,4 +12,8 @@
 #define ISIS_ETHERTYPE			0x22F4
 #define ISIS_PROTOCOL			124
 
+enum {
+	ISIS_AFI_
+};
+
 #endif /* _NBAPI_VOLTOS_ISIS_H */

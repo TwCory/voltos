@@ -11,4 +11,8 @@
 
 #define SDRP_PROTOCOL		42
 
+enum {
+	SDRP_AFI_
+};
+
 #endif /* _NBAPI_VOLTOS_SDRP_H */

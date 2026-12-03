@@ -98,6 +98,10 @@ enum {
 #define BABEL_HELLO_FLAG_Unicast		BABEL_HELLO_FLAG_Unicast
 };
 
+enum {
+	BABEL_AFI_
+};
+
 struct babel_hdr {
 	__u8 					magic;
 	__u8 					version;

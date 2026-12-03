@@ -9,4 +9,8 @@
 #ifndef _NBAPI_VOLTOS_LISP_H
 #define _NBAPI_VOLTOS_LISP_H
 
+enum {
+	LISP_AFI_
+};
+
 #endif /* _NBAPI_VOLTOS_LISP_H */

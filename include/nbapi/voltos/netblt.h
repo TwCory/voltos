@@ -8,6 +8,6 @@
 #ifndef _NBAPI_VOLTOS_NETBLT_H
 #define _NBAPI_VOLTOS_NETBLT_H
 
-#define NETBLT_PROTOCOL
+#define NETBLT_PROTOCOL		0
 
 #endif /* _NBAPI_VOLTOS_NETBLT_H */

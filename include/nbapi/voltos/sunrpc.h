@@ -8,5 +8,8 @@
 #ifndef _NBAPI_VOLTOS_SUNRPC_H
 #define _NBAPI_VOLTOS_SUNRPC_H
 
+enum {
+	SUNRPC_ID_
+};
 
 #endif /* _NBAPI_VOLTOS_SUNRPC_H */
