@@ -10,7 +10,10 @@
 #define _NBAPI_VOLTOS_ODR_H
 
 enum {
-	ODR_AFI_
+	ODR_AFI_UNSPEC,
+	ODR_AFI_IPv4_Unicast,
+	ODR_AFI_IPv6_Unicast,
+	__ODR_AFI_MAX__
 };
 
 #endif /* _NBAPI_VOLTOS_ODR_H */

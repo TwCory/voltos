@@ -9,6 +9,10 @@
 #ifndef _NBAPI_VOLTOS_ICMPV6_H
 #define _NBAPI_VOLTOS_ICMPV6_H
 
+enum {
+	ICMPV6_MSG_TYPE_
+};
+
 struct icmpv6_hdr {
 	__u8 type;
 	__u8 code;

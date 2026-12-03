@@ -9,6 +9,14 @@
 #ifndef _NBAPI_VOLTOS_ICMP_H
 #define _NBAPI_VOLTOS_ICMP_H
 
+enum {
+	ICMP_MSG_TYPE_
+};
+
+enum {
+	ICMP_EOC_CLASS_
+};
+
 struct icmp_hdr {
 	__u8 type;
 	__u8 code;

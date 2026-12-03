@@ -28,7 +28,10 @@ enum {
 #define OLSR_MSG_TYPE_MAX			(__OLSR_MSG_TYPE_MAX__ - 1)
 
 enum {
-	OLSR_AFI_
+	OLSR_AFI_UNSPEC,
+	OLSR_AFI_IPv4_Unicast,
+	OLSR_AFI_IPv6_Unicast,
+	__OLSR_AFI_MAX__
 };
 
 #endif /* _NBAPI_VOLTOS_OLSR_H */

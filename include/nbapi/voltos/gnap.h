@@ -3,6 +3,7 @@
 /*
  *	include/nbapi/voltos/gnap.h
  *
+ *	Grant Negotiation and Authorization Protocol (GNAP)
  */
 
 #ifndef _NBAPI_VOLTOS_GNAP_H
