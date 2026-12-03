@@ -9,7 +9,7 @@
 #ifndef _NBAPI_VOLTOS_ALIAS_H
 #define _NBAPI_VOLTOS_ALIAS_H
 
-enum alias_type {
+enum {
 	ALIAS_TYPE_UNSPEC	= 0,
 	ALIAS_TYPE_COMMAND	= 1,
 	ALIAS_TYPE_ADDRESS	= 2,

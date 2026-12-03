@@ -3,6 +3,7 @@
 /*
  *	include/nbapi/voltos/nslp.h
  *
+ *	NSIS Signaling Layer Protocol (NSLP)
  */
 
 #ifndef _NBAPI_VOLTOS_NSLP_H

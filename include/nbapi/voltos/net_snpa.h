@@ -9,4 +9,8 @@
 #ifndef _NBAPI_VOLTOS_NET_SNPA_H
 #define _NBAPI_VOLTOS_NET_SNPA_H
 
+enum {
+	SNPA_TYPE_
+};
+
 #endif /* _NBAPI_VOLTOS_NET_SNPA_H */

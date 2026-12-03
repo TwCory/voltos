@@ -8,4 +8,8 @@
 #ifndef _NBAPI_VOLTOS_TIMERFD_H
 #define _NBAPI_VOLTOS_TIMERFD_H
 
+enum {
+	TFD_
+};
+
 #endif /* _NBAPI_VOLTOS_TIMERFD_H */

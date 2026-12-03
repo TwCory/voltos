@@ -3,7 +3,8 @@
 /*
  *	include/nbapi/voltos/atm_acr.h
  *
- * 	Asynchronous Transfer Mode (ATM) Access Circuit Redundancy (ACR)
+ * 	Asynchronous Transfer Mode (ATM)
+ *	Access Circuit Redundancy (ACR)
  */
 
 #ifndef _NBAPI_VOLTOS_ATM_ACR_H
