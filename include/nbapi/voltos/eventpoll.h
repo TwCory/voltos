@@ -17,7 +17,6 @@ struct epoll_params {
 	__u32 			busy_poll_usecs;
 	__u16 			busy_poll_budget;
 	__u8 			prefer_busy_poll;
-
 	__u8 			__pad;
 };
 

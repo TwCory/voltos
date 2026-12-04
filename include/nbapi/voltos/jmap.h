@@ -10,15 +10,15 @@
 #define _NBAPI_VOLTOS_JMAP_H
 
 enum {
-	JMAP_CAPABILITY_T_
+	JMAP_CAPABILITY_
 };
 
 enum {
-	JMAP_ERROR_T_
+	JMAP_ERROR_
 };
 
 enum {
-	JMAP_DATA_TYPE_T_
+	JMAP_DATA_TYPE_
 };
 
 #endif /* _NBAPI_VOLTOS_JMAP_H */

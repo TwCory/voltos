@@ -9,4 +9,8 @@
 #ifndef _NBAPI_VOLTOS_HW_MONITOR_H
 #define _NBAPI_VOLTOS_HW_MONITOR_H
 
+enum {
+	HWM_STATE_
+};
+
 #endif /* _NBAPI_VOLTOS_HW_MONITOR_H */

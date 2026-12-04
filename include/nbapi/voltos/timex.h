@@ -12,11 +12,11 @@ struct timex {
 
 };
 
-struct __voltos_timex_timeval {
+struct __kernel_timex_timeval {
 
 };
 
-struct __voltos_timex {
+struct __kernel_timex {
 
 };
 

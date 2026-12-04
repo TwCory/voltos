@@ -8,4 +8,8 @@
 #ifndef _NBAPI_VOLTOS_METADATA_H
 #define _NBAPI_VOLTOS_METADATA_H
 
+enum {
+	METADATA_TYPE_
+};
+
 #endif /* _NBAPI_VOLTOS_METADATA_H */

@@ -10,14 +10,14 @@
 #define _NBAPI_VOLTOS_LACP_H
 
 enum {
-	LACP_PORT_STATE_UNSPEC,
-	LACP_PORT_STATE_Bundle,
-	LACP_PORT_STATE_Suspended,
-	LACP_PORT_STATE_Hot_Standby,
-	LACP_PORT_STATE_Individual,
-	LACP_PORT_STATE_Independent,
-	LACP_PORT_STATE_Down,
-	LACP_PORT_STATE_Unknown,
+	LACP_PORT_STATE_UNSPEC			= 0,
+	LACP_PORT_STATE_Bundle			= 1,
+	LACP_PORT_STATE_Suspended		= 2,
+	LACP_PORT_STATE_Hot_Standby		= 3,
+	LACP_PORT_STATE_Individual		= 4,
+	LACP_PORT_STATE_Independent		= 5,
+	LACP_PORT_STATE_Down			= 6,
+	LACP_PORT_STATE_Unknown			= 7,
 	__LACP_PORT_STATE_MAX__
 };
 

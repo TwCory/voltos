@@ -13,7 +13,10 @@
 #define ISIS_PROTOCOL			124
 
 enum {
-	ISIS_AFI_
+	ISIS_AFI_UNSPEC			= 0,
+	ISIS_AFI_IPv4_Unicast		= 1,
+	ISIS_AFI_IPv6_Unicast		= 2,
+	__ISIS_AFI_MAX__
 };
 
 #endif /* _NBAPI_VOLTOS_ISIS_H */

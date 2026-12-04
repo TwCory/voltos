@@ -9,14 +9,12 @@
 #ifndef _NBAPI_VOLTOS_HW_MODULE_H
 #define _NBAPI_VOLTOS_HW_MODULE_H
 
-enum hw_module_type {
-	HW_MODULE_TYPE_UNSPEC			= 0,
-	HW_MODULE_TYPE_BAY			= 1,
-	HW_MODULE_TYPE_SLOT			= 2,
-	HW_MODULE_TYPE_SUBSLOT			= 3,
-	__HW_MODULE_TYPE_MAX__
+enum {
+	HWM_TYPE_
 };
 
-#define HW_MODULE_TYPE_MAX			(__HW_MODULE_TYPE_MAX__ - 1)
+enum {
+	HWM_FLAG_PROGRAMMABLE = (1 << 0),
+};
 
 #endif /* _NBAPI_VOLTOS_HW_MODULE_H */

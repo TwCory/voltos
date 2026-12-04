@@ -8,6 +8,9 @@
 #ifndef _NBAPI_VOLTOS_A_OUT_H
 #define _NBAPI_VOLTOS_A_OUT_H
 
-#include <asm/a.out.h>
+/* Machine Types */
+enum {
+	MT_
+};
 
 #endif /* _NBAPI_VOLTOS_A_OUT_H */

@@ -3,13 +3,18 @@
 /*
  *	include/nbapi/voltos/nebula.h
  *
+ *	Nebula overlay networking
  */
 
 #ifndef _NBAPI_VOLTOS_NEBULA_H
 #define _NBAPI_VOLTOS_NEBULA_H
 
 enum {
-	NEBULA_NODE_TYPE_
+	NEBULA_NODE_TYPE_UNSPEC			= 0,
+	NEBULA_NODE_TYPE_Lighthouse		= 1,
+	NEBULA_NODE_TYPE_PKI			= 2,
+	NEBULA_NODE_TYPE_Other			= 3,
+	__NEBULA_NODE_TYPE_MAX__
 };
 
 #endif /* _NBAPI_VOLTOS_NEBULA_H */

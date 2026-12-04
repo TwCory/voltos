@@ -33,7 +33,9 @@
 #define GP_TRAFFIC_STEERING_DGT_MAX			65520
 
 enum {
-	GP_CONTENT_TYPE_
+	GP_CONTENT_TYPE_UNSPEC				= 0,
+	GP_CONTENT_TYPE_JSON				= 1,
+	__GP_CONTENT_TYPE_MAX__
 };
 
 enum {
@@ -41,11 +43,15 @@ enum {
 };
 
 enum {
-	GP_SELECT_ORDER_
+	GP_SELECT_ORDER_UNSPEC				= 0,
+	GP_SELECT_ORDER_Random				= 1,
+	__GP_SELECT_ORDER_MAX__
 };
 
 enum {
-	GP_SERVER_TYPE_
+	GP_SERVER_TYPE_UNSPEC				= 0,
+	GP_SERVER_TYPE_D_NAC				= 1,
+	__GP_SERVER_TYPE_MAX__
 };
 
 enum {

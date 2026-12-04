@@ -3,6 +3,7 @@
 /*
  *	include/nbapi/voltos/flac.h
  *
+ *	Free Lossless Audio Codec (FLAC)
  */
 
 #ifndef _NBAPI_VOLTOS_FLAC_H

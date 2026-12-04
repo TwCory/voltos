@@ -14,6 +14,8 @@
 
 struct sockaddr_tipc {
 	__kernel_sa_family_t 			stipc_family;
+	__u32					stipc_ref;
+	__u32					stipc_node;
 };
 
 #endif /* _NBAPI_VOLTOS_TIPC_H */

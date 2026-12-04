@@ -10,9 +10,10 @@
 #define _NBAPI_VOLTOS_PFR_H
 
 enum {
-	PFR_ROLE_UNSPEC,
-	PFR_ROLE_Border,
-	PFR_ROLE_Master,
+	PFR_ROLE_UNSPEC		= 0,
+	PFR_ROLE_Border		= 1,
+	PFR_ROLE_Master		= 2,
+	PFR_ROLE_Proxy		= 3,
 	__PFR_ROLE_MAX__
 };
 

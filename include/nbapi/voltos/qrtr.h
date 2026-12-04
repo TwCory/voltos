@@ -14,6 +14,8 @@
 
 struct sockaddr_qrtr {
 	__kernel_sa_family_t 		sqrtr_family;
+	__u32				sqrtr_node;
+	__u32				sqrtr_port;
 };
 
 #endif /* _NBAPI_VOLTOS_QRTR_H */

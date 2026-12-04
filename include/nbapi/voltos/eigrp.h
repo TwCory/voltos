@@ -16,6 +16,10 @@ enum {
 };
 
 enum {
+	EIGRP_SFI_
+};
+
+enum {
 	EIGRP_AUTH_TYPE_
 };
 

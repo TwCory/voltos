@@ -9,9 +9,9 @@
 #define _NBAPI_VOLTOS_GNSS_H
 
 enum {
-	GNSS_TYPE_UNSPEC,
-	GNSS_TYPE_GPS,
-	GNSS_TYPE_Galileo,
+	GNSS_TYPE_UNSPEC		= 0,
+	GNSS_TYPE_GPS			= 1,
+	GNSS_TYPE_Galileo		= 2,
 	__GNSS_TYPE_MAX__
 };
 

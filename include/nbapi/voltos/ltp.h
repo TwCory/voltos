@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/ltp.h
  *
- *	Licklider Transport Protocol (LTP)
+ *	Licklider Transmission Protocol (LTP)
  */
 
 #ifndef _NBAPI_VOLTOS_LTP_H

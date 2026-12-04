@@ -8,7 +8,7 @@
 #ifndef _NBAPI_VOLTOS_RANDOM_H
 #define _NBAPI_VOLTOS_RANDOM_H
 
-struct random_pool_info {
+struct rnd_pool_ctx {
 
 };
 

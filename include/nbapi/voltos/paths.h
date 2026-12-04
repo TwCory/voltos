@@ -8,5 +8,6 @@
 #ifndef _NBAPI_VOLTOS_PATHS_H
 #define _NBAPI_VOLTOS_PATHS_H
 
+#define PATH_MAX	(100)
 
 #endif /* _NBAPI_VOLTOS_PATHS_H */

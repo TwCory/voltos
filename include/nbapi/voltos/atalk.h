@@ -14,6 +14,15 @@
 
 #define ATALK_ETHERTYPE			0x809B
 
+#define ATADDR_ANYNET			(__u16)0
+#define ATADDR_ANYNODE			(__u8)0
+#define ATADDR_ANYPORT			(__u8)0
+#define ATADDR_BROADCAST		(__u8)255
+
+#define ATPORT_MIN			1
+#define ATPORT_MAX			254
+#define ATPORT_RESERVED			128
+
 struct at_addr {
 	__net16 			s_net;
 	__u8 				s_node;

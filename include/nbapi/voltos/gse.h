@@ -9,4 +9,8 @@
 #ifndef _NBAPI_VOLTOS_GSE_H
 #define _NBAPI_VOLTOS_GSE_H
 
+struct gse_unroll_hdr {
+
+};
+
 #endif /* _NBAPI_VOLTOS_GSE_H */

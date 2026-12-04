@@ -3,6 +3,7 @@
 /*
  *	include/nbapi/voltos/sgcp.h
  *
+ *	Simple Gateway Control Protocol (SGCP)
  */
 
 #ifndef _NBAPI_VOLTOS_SGCP_H

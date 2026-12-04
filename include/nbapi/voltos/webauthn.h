@@ -9,5 +9,12 @@
 #ifndef _NBAPI_VOLTOS_WEBAUTHN_H
 #define _NBAPI_VOLTOS_WEBAUTHN_H
 
+enum {
+	WEBAUTHN_ASF_ID_
+};
+
+enum {
+	WEBAUTH_EXT_ID_
+};
 
 #endif /* _NBAPI_VOLTOS_WEBAUTHN_H */

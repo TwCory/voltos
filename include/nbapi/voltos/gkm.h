@@ -3,6 +3,7 @@
 /*
  *	include/nbapi/voltos/gkm.h
  *
+ *	Group Key Management (GKM)
  */
 
 #ifndef _NBAPI_VOLTOS_GKM_H

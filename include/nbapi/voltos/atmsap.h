@@ -8,4 +8,16 @@
 #ifndef _NBAPI_VOLTOS_ATMSAP_H
 #define _NBAPI_VOLTOS_ATMSAP_H
 
+enum {
+	ATM_L2PID_
+};
+
+enum {
+	ATM_L3PID_
+};
+
+enum {
+	ATM_HLPID_
+};
+
 #endif /* _NBAPI_VOLTOS_ATMSAP_H */

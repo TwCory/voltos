@@ -9,4 +9,8 @@
 #ifndef _NBAPI_VOLTOS_RTNETLINK_H
 #define _NBAPI_VOLTOS_RTNETLINK_H
 
+enum {
+	RTNL_MSG_TYPE_
+};
+
 #endif /* _NBAPI_VOLTOS_RTNETLINK_H */

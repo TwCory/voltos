@@ -8,6 +8,6 @@
 #ifndef _NBAPI_VOLTOS_LIMITS_H
 #define _NBAPI_VOLTOS_LIMITS_H
 
-
+#define PATH_MAX	4096
 
 #endif /* _NBAPI_VOLTOS_LIMITS_H */

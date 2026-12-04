@@ -10,7 +10,10 @@
 #define _NBAPI_VOLTOS_BATMAN_ADV_H
 
 enum {
-	BATADV_AFI_
+	BATADV_AFI_UNSPEC		= 0,
+	BATADV_AFI_IPv4_Unicast		= 1,
+	BATADV_AFI_IPv6_Unicast		= 2,
+	__BATADV_AFI_MAX__
 };
 
 #endif /* _NBAPI_VOLTOS_BATMAN_ADV_H */

@@ -3,6 +3,7 @@
 /*
  *	include/nbapi/voltos/casa.h
  *
+ *	Casa forwarding agent definitions
  */
 
 #ifndef _NBAPI_VOLTOS_CASA_H

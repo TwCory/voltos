@@ -11,4 +11,12 @@
 
 #define PSEUDOWIRE_CLASS_NAME_SIZE	(32)
 
+enum {
+	L2VPN_SERVICE_TYPE_
+};
+
+enum {
+	L2VPN_AC_CIRCUIT_TYPE_
+};
+
 #endif /* _NBAPI_VOLTOS_L2VPN_H */

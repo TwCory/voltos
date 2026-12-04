@@ -8,11 +8,12 @@
 #ifndef _NBAPI_VOLTOS_MMAN_H
 #define _NBAPI_VOLTOS_MMAN_H
 
-struct __voltos_cachestat_range {
-
+struct cachestat_range {
+	__u64 offset;
+	__u64 length;
 };
 
-struct __voltos_cachestat {
+struct cachestat {
 
 };
 

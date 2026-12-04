@@ -8,6 +8,5 @@
 #ifndef _NBAPI_VOLTOS_SYSEXITS_H
 #define _NBAPI_VOLTOS_SYSEXITS_H
 
-#include <sysexits.h>
 
 #endif /* _NBAPI_VOLTOS_SYSEXITS_H */

@@ -12,4 +12,7 @@
 #define LDAP_PORT			389
 #define LDAP_SECURE_PORT		636
 
+#define LDAP_ATTRIBUTE_MAP_NAME_SIZE	(32)
+#define LDAP_SERVER_NAME_SIZE		(32)
+
 #endif /* _NBAPI_VOLTOS_LDAP_H */

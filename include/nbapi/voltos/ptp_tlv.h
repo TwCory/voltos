@@ -8,5 +8,8 @@
 #ifndef _NBAPI_VOLTOS_PTP_TLV_H
 #define _NBAPI_VOLTOS_PTP_TLV_H
 
+enum {
+	PTP_TLV_
+};
 
 #endif /* _NBAPI_VOLTOS_PTP_TLV_H */

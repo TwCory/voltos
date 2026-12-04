@@ -13,4 +13,11 @@
 #define TACACS_PORT					49
 #define TACACS_DS_PORT					65
 
+enum {
+	TACACS_VERSION_UNSPEC				= 0,
+	TACACS_VERSION_Classic				= 1,
+	TACACS_VERSION_Plus				= 2,
+	__TACACS_VERSION_MAX__
+};
+
 #endif /* _NBAPI_VOLTOS_TACACS_H */

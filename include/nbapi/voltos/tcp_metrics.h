@@ -8,5 +8,8 @@
 #ifndef _NBAPI_VOLTOS_TCP_METRICS _H
 #define _NBAPI_VOLTOS_TCP_METRICS _H
 
+enum {
+	TCP_METRIC_TYPE_
+};
 
 #endif /* _NBAPI_VOLTOS_TCP_METRICS _H */

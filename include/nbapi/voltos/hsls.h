@@ -10,9 +10,9 @@
 #define _NBAPI_VOLTOS_HSLS_H
 
 enum {
-	HSLS_AFI_UNSPEC,
-	HSLS_AFI_IPv4_Unicast,
-	HSLS_AFI_IPv6_Unicast,
+	HSLS_AFI_UNSPEC			= 0,
+	HSLS_AFI_IPv4_Unicast		= 1,
+	HSLS_AFI_IPv6_Unicast		= 2,
 	__HSLS_AFI_MAX__
 };
 

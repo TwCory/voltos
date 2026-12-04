@@ -13,4 +13,8 @@
 #define VNC_HTTP_PORT		5800
 #define VNC_RFB_PORT		5900
 
+enum {
+	VNC_URI_
+};
+
 #endif /* _NBAPI_VOLTOS_VNC_H */

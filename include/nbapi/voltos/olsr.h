@@ -28,9 +28,9 @@ enum {
 #define OLSR_MSG_TYPE_MAX			(__OLSR_MSG_TYPE_MAX__ - 1)
 
 enum {
-	OLSR_AFI_UNSPEC,
-	OLSR_AFI_IPv4_Unicast,
-	OLSR_AFI_IPv6_Unicast,
+	OLSR_AFI_UNSPEC				= 0,
+	OLSR_AFI_IPv4_Unicast			= 1,
+	OLSR_AFI_IPv6_Unicast			= 2,
 	__OLSR_AFI_MAX__
 };
 

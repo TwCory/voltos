@@ -14,10 +14,10 @@
 #define CSDB_MAX_SESSION_DEFAULT	1000
 
 enum {
-	CSDB_P_UNSPEC,
-	CSDB_P_ICMP,
-	CSDB_P_TCP,
-	CSDB_P_UDP,
+	CSDB_P_UNSPEC			= 0,
+	CSDB_P_ICMP			= 1,
+	CSDB_P_TCP			= 2,
+	CSDB_P_UDP			= 3,
 	__CSDB_P_MAX__
 };
 

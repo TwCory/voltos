@@ -21,4 +21,9 @@ struct __kernel_sockaddr_storage {
 	};
 };
 
+#define SOCK_TXBUF_LOCK				(1)
+#define SOCK_RXBUF_LOCK				(2)
+
+#define SOCK_BUF_LOCK_MASK			(SOCK_TXBUF_LOCK | SOCK_RXBUF_LOCK)
+
 #endif /* _NBAPI_VOLTOS_SOCKET_H */

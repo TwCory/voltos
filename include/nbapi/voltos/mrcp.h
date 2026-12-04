@@ -3,6 +3,7 @@
 /*
  *	include/nbapi/voltos/mrcp.h
  *
+ *	Media Resource Control Protocol (MRCP)
  */
 
 #ifndef _NBAPI_VOLTOS_MRCP_H

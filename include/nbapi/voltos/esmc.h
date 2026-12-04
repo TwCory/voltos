@@ -9,7 +9,7 @@
 #ifndef _NBAPI_VOLTOS_ESMC_H
 #define _NBAPI_VOLTOS_ESMC_H
 
-enum esmc_transmit_type {
+enum {
 	ESMC_TRANSMIT_TYPE_UNSPEC		= 0,
 	ESMC_TRANSMIT_TYPE_SYNCHRONOUS		= 1,
 	ESMC_TRANSMIT_TYPE_ASYNCHRONOUS		= 2,
@@ -18,7 +18,7 @@ enum esmc_transmit_type {
 
 #define ESMC_TRANSMIT_TYPE_MAX			(__ESMC_TRANSMIT_TYPE_MAX__ - 1)
 
-enum esmc_port_state {
+enum {
 	ESMC_PORT_STATE_UNSPEC			= 0,
 	ESMC_PORT_STATE_DOWN			= 1,
 	ESMC_PORT_STATE_UP			= 2,

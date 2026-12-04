@@ -10,9 +10,9 @@
 #define _NBAPI_VOLTOS_IRIG_H
 
 enum {
-	IRIG_MODE_UNSPEC,
-	IRIG_MODE_Analog,
-	IRIG_MODE_Digital,
+	IRIG_MODE_UNSPEC	= 0,
+	IRIG_MODE_Analog	= 1,
+	IRIG_MODE_Digital	= 2,
 	__IRIG_MODE_MAX__
 };
 

@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/tn3270.h
  *
- * 	Telnet 3270 (Tn3270)
+ * 	Telnet 3270 (TN3270)
  */
 
 #ifndef _NBAPI_VOLTOS_TN3270_H
