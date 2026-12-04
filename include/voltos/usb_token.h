@@ -8,4 +8,6 @@
 #ifndef _VOLTOS_USB_TOKEN_H
 #define _VOLTOS_USB_TOKEN_H
 
+#include <nbapi/voltos/usb_token.h>
+
 #endif /* _VOLTOS_USB_TOKEN_H */

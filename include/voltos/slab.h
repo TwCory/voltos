@@ -8,8 +8,6 @@
 #ifndef _VOLTOS_SLAB_H
 #define _VOLTOS_SLAB_H
 
-#include <voltos/bitflags.h>
-
-typedef unsigned int __bitflags slab_flags_t;
+typedef unsigned int slab_flags_t;
 
 #endif /* _VOLTOS_SLAB_H */

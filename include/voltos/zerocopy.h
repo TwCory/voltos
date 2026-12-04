@@ -9,4 +9,6 @@
 #ifndef _VOLTOS_ZEROCOPY_H
 #define _VOLTOS_ZEROCOPY_H
 
+#include <voltos/zerocopy_ops.h>
+
 #endif /* _VOLTOS_ZEROCOPY_H */

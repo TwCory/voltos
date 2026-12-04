@@ -3,7 +3,7 @@
 /*
  *	include/voltos/zipper.h
  *
- * 	Zipper Linked Lists
+ * 	Zipper linked lists
  */
 
 #ifndef _VOLTOS_ZIPPER_H

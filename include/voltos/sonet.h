@@ -8,5 +8,6 @@
 #ifndef _VOLTOS_SONET_H
 #define _VOLTOS_SONET_H
 
+#include <nbapi/voltos/sonet.h>
 
 #endif /* _VOLTOS_SONET_H */

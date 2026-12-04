@@ -8,7 +8,6 @@
 #ifndef _VOLTOS_WAIT_H
 #define _VOLTOS_WAIT_H
 
-#include <sys/wait.h>
 #include <nbapi/voltos/wait.h>
 
 struct wait_queue_entry {

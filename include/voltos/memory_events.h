@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: BSD-3-Clause
 
 /*
- *	include/voltos/memory-events.h
+ *	include/voltos/memory_events.h
  *
  */
 

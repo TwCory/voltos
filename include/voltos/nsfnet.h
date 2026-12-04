@@ -8,4 +8,6 @@
 #ifndef _VOLTOS_NSFNET_H
 #define _VOLTOS_NSFNET_H
 
+#include <nbapi/voltos/nsfnet.h>
+
 #endif /* _VOLTOS_NSFNET_H */
