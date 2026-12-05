@@ -9,4 +9,12 @@
 #ifndef _NBAPI_VOLTOS_DSSC_H
 #define _NBAPI_VOLTOS_DSSC_H
 
+enum {
+	DSSC_PARAM_
+};
+
+enum {
+	DSSC_CRYPTO_ALGO_
+};
+
 #endif /* _NBAPI_VOLTOS_DSSC_H */

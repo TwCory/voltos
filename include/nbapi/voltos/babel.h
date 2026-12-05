@@ -99,8 +99,16 @@ enum {
 };
 
 enum {
-	BABEL_AFI_
+	BABEL_AFI_UNSPEC			= 0,
+#define BABEL_AFI_UNSPEC			BABEL_AFI_UNSPEC
+	BABEL_AFI_IPV4_UNICAST			= 1,
+#define BABEL_AFI_IPV4_UNICAST			BABEL_AFI_IPV4_UNICAST
+	BABEL_AFI_IPV6_UNICAST			= 2,
+#define BABEL_AFI_IPV6_UNICAST			BABEL_AFI_IPV6_UNICAST
+	__BABEL_AFI_MAX__
 };
+
+#define BABEL_AFI_MAX				(__BABEL_AFI_MAX__ - 1)
 
 struct babel_hdr {
 	__u8 					magic;

@@ -8,4 +8,6 @@
 #ifndef _NBAPI_VOLTOS_SYSMACROS_H
 #define _NBAPI_VOLTOS_SYSMACROS_H
 
+#define __SYSMACROS_TEMPLATE(rtype, name, proto)
+
 #endif /* _NBAPI_VOLTOS_SYSMACROS_H */

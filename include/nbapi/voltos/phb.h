@@ -9,5 +9,8 @@
 #ifndef _NBAPI_VOLTOS_PHB_H
 #define _NBAPI_VOLTOS_PHB_H
 
+enum {
+	PHB_IDC_
+};
 
 #endif /* _NBAPI_VOLTOS_PHB_H */

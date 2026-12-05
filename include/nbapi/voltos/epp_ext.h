@@ -9,5 +9,8 @@
 #ifndef _NBAPI_VOLTOS_EPP_EXT_H
 #define _NBAPI_VOLTOS_EPP_EXT_H
 
+enum {
+	EPP_EXTENSION_
+};
 
 #endif /* _NBAPI_VOLTOS_EPP_EXT_H */

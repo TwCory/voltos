@@ -14,11 +14,11 @@
 typedef unsigned int					__kernel_vrf_id_t;
 
 enum {
-	VRF_AFI_UNSPEC 					= 0,
-	VRF_AFI_IPv4_Multicast 				= 1,
-	VRF_AFI_IPv4_Unicast 				= 2,
-	VRF_AFI_IPv6_Multicast 				= 3,
-	VRF_AFI_IPv6_Unicast 				= 4,
+	VRF_AFI_UNSPEC,
+	VRF_AFI_IPV4_MULTICAST,
+	VRF_AFI_IPV4_UNICAST,
+	VRF_AFI_IPV6_MULTICAST,
+	VRF_AFI_IPV6_UNICAST,
 	__VRF_AFI_MAX__
 };
 

@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/affinity-map.h
  *
- * 	Affinity Map
+ * 	Affinity Map definitions
  */
 
 #ifndef _NBAPI_VOLTOS_AFFINITY_MAP_H

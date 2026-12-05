@@ -9,4 +9,8 @@
 #ifndef _VOLTOS_ALU_H
 #define _VOLTOS_ALU_H
 
+struct alu {
+
+};
+
 #endif /* _VOLTOS_ALU_H */

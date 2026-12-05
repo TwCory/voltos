@@ -11,8 +11,8 @@
 enum {
 	TFD_TIMER_ABSTIME		= (1 << 0),
 	TFD_TIMER_CANCEL_ON_SET		= (1 << 1),
-	TFD_CLOEXEC			= ,
-	TFD_NONBLOCK			= ,
+	TFD_CLOEXEC			= (1 << 2),
+	TFD_NONBLOCK			= (1 << 3),
 };
 
 #endif /* _NBAPI_VOLTOS_TIMERFD_H */

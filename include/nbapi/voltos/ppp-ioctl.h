@@ -9,4 +9,8 @@
 #ifndef _NBAPI_VOLTOS_PPP_IOCTL_H
 #define _NBAPI_VOLTOS_PPP_IOCTL_H
 
+enum {
+	PPP_IOCTL_
+};
+
 #endif /* _NBAPI_VOLTOS_PPP_IOCTL_H */

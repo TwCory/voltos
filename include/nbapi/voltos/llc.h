@@ -17,7 +17,7 @@ struct sockaddr_llc {
 };
 
 enum {
-	LLC_SOCKOPT_
+	LLC_SO_
 };
 
 #endif /* _NBAPI_VOLTOS_LLC_H */

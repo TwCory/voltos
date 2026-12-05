@@ -11,4 +11,8 @@
 
 #define PIM_PROTOCOL		103
 
+enum {
+	PIM_MSG_TYPE_
+};
+
 #endif /* _NBAPI_VOLTOS_PIM_H */

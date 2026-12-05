@@ -9,5 +9,8 @@
 #ifndef _NBAPI_VOLTOS_MIH_H
 #define _NBAPI_VOLTOS_MIH_H
 
+enum {
+	MIH_MAPPING_
+};
 
 #endif /* _NBAPI_VOLTOS_MIH_H */

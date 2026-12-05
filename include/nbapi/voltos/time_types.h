@@ -8,15 +8,15 @@
 #ifndef _NBAPI_VOLTOS_TIME_TYPES_H
 #define _NBAPI_VOLTOS_TIME_TYPES_H
 
-struct __voltos_timespec {
+struct __kernel_timespec {
 
 };
 
-struct __voltos_itimerspec {
+struct __kernel_itimerspec {
 
 };
 
-struct __voltos_sock_timeval {
+struct __kernel_sock_timeval {
 
 };
 

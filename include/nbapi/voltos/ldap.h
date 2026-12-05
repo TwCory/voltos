@@ -15,4 +15,28 @@
 #define LDAP_ATTRIBUTE_MAP_NAME_SIZE	(32)
 #define LDAP_SERVER_NAME_SIZE		(32)
 
+enum {
+	LDAP_MSG_TYPE_
+};
+
+enum {
+	LDAP_RC_
+};
+
+enum {
+	LDAP_BA_METHOD_
+};
+
+enum {
+	LDAP_SS_
+};
+
+enum {
+	LDAP_FC_
+};
+
+enum {
+	LDAP_MR_OP_
+};
+
 #endif /* _NBAPI_VOLTOS_LDAP_H */

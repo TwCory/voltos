@@ -80,4 +80,6 @@ typedef __u32	__bitwise		__csum32;
 #define __aligned_net64			__net64		__attribute__ ((aligned(8)))
 #define __aligned_host64		__host64	__attribute__ ((aligned(8)))
 
+typedef unsigned __bitwise		__poll_t;
+
 #endif /* _NBAPI_VOLTOS_TYPES_H */

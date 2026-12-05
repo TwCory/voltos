@@ -10,7 +10,31 @@
 #define _NBAPI_VOLTOS_LISP_H
 
 enum {
-	LISP_AFI_
+	LISP_ACT_
+};
+
+enum {
+	LISP_ALGO_ID_
+};
+
+enum {
+	LISP_CCS_
+};
+
+enum {
+	LCAF_TYPE_
+};
+
+enum {
+	LISP_PKT_TYPE_
+};
+
+enum {
+	LISP_SEMT_SUBTYPE_
+};
+
+enum {
+	LISP_GPE_NP_
 };
 
 #endif /* _NBAPI_VOLTOS_LISP_H */

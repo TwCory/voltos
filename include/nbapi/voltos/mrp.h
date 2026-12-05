@@ -9,5 +9,6 @@
 #ifndef _NBAPI_VOLTOS_MRP_H
 #define _NBAPI_VOLTOS_MRP_H
 
+#define MRP_ETHRTYPE	0x0000
 
 #endif /* _NBAPI_VOLTOS_MRP_H */

@@ -3,6 +3,7 @@
 /*
  *	include/nbapi/voltos/rolie.h
  *
+ *	Resource-Oriented Lightweight Information Exchange (ROLIE)
  */
 
 #ifndef _NBAPI_VOLTOS_ROLIE_H

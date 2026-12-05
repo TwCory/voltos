@@ -8,6 +8,4 @@
 #ifndef _NBAPI_VOLTOS_POLL_H
 #define _NBAPI_VOLTOS_POLL_H
 
-typedef int __poll_t;
-
 #endif /* _NBAPI_VOLTOS_POLL_H */

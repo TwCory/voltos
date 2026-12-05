@@ -8,5 +8,8 @@
 #ifndef _VOLTOS_KBP_H
 #define _VOLTOS_KBP_H
 
+struct kbp {
+
+};
 
 #endif /* _VOLTOS_KBP_H */

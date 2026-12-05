@@ -3,7 +3,9 @@
 /*
  *	include/voltos/kqueue.h
  *
- * 	VoltOS System (VS)
+ * 	A Linux Kfifo-like implementation but more
+ *	generic to support other queuing methods,
+ *	including Round Robin, FIFO, LIFO, etc...
  */
 
 #ifndef __KQUEUE_H__

@@ -9,5 +9,8 @@
 #ifndef _NBAPI_VOLTOS_LGR_H
 #define _NBAPI_VOLTOS_LGR_H
 
+enum {
+	LGR_DISPOSITION_
+};
 
 #endif /* _NBAPI_VOLTOS_LGR_H */

@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/alias.h
  *
- * 	Generic Alias Definitions
+ * 	Generic alias definitions
  */
 
 #ifndef _NBAPI_VOLTOS_ALIAS_H
@@ -11,8 +11,11 @@
 
 enum {
 	ALIAS_TYPE_UNSPEC	= 0,
+#define ALIAS_TYPE_UNSPEC	ALIAS_TYPE_UNSPEC
 	ALIAS_TYPE_COMMAND	= 1,
+#define ALIAS_TYPE_COMMAND	ALIAS_TYPE_COMMAND
 	ALIAS_TYPE_ADDRESS	= 2,
+#define ALIAS_TYPE_ADDRESS	ALIAS_TYPE_ADDRESS
 	__ALIAS_TYPE_MAX__
 };
 

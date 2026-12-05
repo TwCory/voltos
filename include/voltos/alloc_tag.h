@@ -19,14 +19,14 @@ struct alloc_tag_counters {
 	u64 						calls;
 };
 
-#define ALLOC_TAG_ALIGNMENT				8
+#define ALLOC_TAG_ALIGNMENT				(8)
 
 struct alloc_tag {
 	struct codetag 					ct;
 	struct alloc_tag_counters __percpu 		*counters;
 } __aligned(ALLOC_TAG_ALIGNMENT);
 
-struct alloc_tag_system_section {
+struct alloc_tag_kernel_section {
 	struct alloc_tag 				*first_tag;
 	unsigned long 					count;
 };

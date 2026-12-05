@@ -15,13 +15,73 @@
 
 enum {
 	TRILL_NICKNAME_UNSPEC				= 0x0000,
-	TRILL_NICKNAME_Any_RBridge			= 0xFFC0,
+	TRILL_NICKNAME_ANY_RBRIDGE			= 0xFFC0,
 	TRILL_NICKNAME_OOMF				= 0xFFC1,
 	__TRILL_NICKNAME_MAX__
 };
 
 enum {
-	TRILL_ETHERTYPE_
+	TRILL_TYPE_
+};
+
+enum {
+	TRILL_EXT_HDR_FLAG_
+};
+
+enum {
+	RBC_PROTOCOL_
+};
+
+enum {
+	TRILL_FLUSH_TLV_
+};
+
+enum {
+	EXT_RBC_PAYLOAD_TYPE_
+};
+
+enum {
+	EXT_RBC_SECURITY_TYPE_
+};
+
+enum {
+	RBC_HDR_FLAG_
+};
+
+enum {
+	RBC_ERROR_
+};
+
+enum {
+	TRILL_VER_SUBTLV_CAP_FLAG_
+};
+
+enum {
+	PORT_TRILL_VER_SUBTLV_CAP_FLAG_
+};
+
+enum {
+	TRILL_NR_FLAG_
+};
+
+enum {
+	INTERESTED_VLANS_FLAG_
+};
+
+enum {
+	INTERESTED_LABELS_FLAG_
+};
+
+enum {
+	TRILL_OAM_RETURN_
+};
+
+enum {
+	TRILL_PD_QUERY_TYPE_
+};
+
+enum {
+	TRILL_PD_ERROR_
 };
 
 #endif /* _NBAPI_VOLTOS_TRILL_H */

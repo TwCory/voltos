@@ -3,6 +3,7 @@
 /*
  *	include/nbapi/voltos/perc.h
  *
+ *	Privacy Enhanced RTP Conferencing (PERC)
  */
 
 #ifndef _NBAPI_VOLTOS_PERC_H

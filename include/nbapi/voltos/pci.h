@@ -8,5 +8,8 @@
 #ifndef _NBAPI_VOLTOS_PCI_H
 #define _NBAPI_VOLTOS_PCI_H
 
+enum {
+	PCI_HOTPLUG_
+};
 
 #endif /* _NBAPI_VOLTOS_PCI_H */

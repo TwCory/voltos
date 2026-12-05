@@ -20,8 +20,4 @@ struct itimerval {
 
 };
 
-struct timezone {
-
-};
-
 #endif /* _NBAPI_VOLTOS_TIME_H */

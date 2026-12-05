@@ -11,4 +11,12 @@
 
 #define COAP_PORT	5083
 
+enum {
+	COAP_EAP_CIPHER_SUITE_
+};
+
+enum {
+	COAP_EAP_INFO_ELEMENT_
+};
+
 #endif /* _NBAPI_VOLTOS_COAP_H */

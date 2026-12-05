@@ -10,7 +10,9 @@
 #define _NBAPI_VOLTOS_HW_MODULE_H
 
 enum {
-	HWM_TYPE_
+	HWM_TYPE_BAY,
+	HWM_TYPE_SLOT,
+	HWM_TYPE_SUBSLOT,
 };
 
 enum {

@@ -18,16 +18,16 @@
 
 enum {
 	MRD_AF_UNSPEC			= 0,
-	MRD_AF_IPv4			= 1,
-	MRD_AF_IPv6			= 2,
+	MRD_AF_IPV4			= 1,
+	MRD_AF_IPV6			= 2,
 	__MRD_AF_MAX__
 };
 
 enum {
 	MRD_MSG_TYPE_UNSPEC		= 0,
-	MRD_MSG_TYPE_Advertisement	= 1,
-	MRD_MSG_TYPE_Solicitation	= 2,
-	MRD_MSG_TYPE_Termination	= 3,
+	MRD_MSG_TYPE_ADVERTISEMENT	= 1,
+	MRD_MSG_TYPE_SOLICITATION	= 2,
+	MRD_MSG_TYPE_TERMINATION	= 3,
 	__MRD_MSG_TYPE_MAX__
 };
 

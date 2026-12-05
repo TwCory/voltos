@@ -9,4 +9,8 @@
 #ifndef _NBAPI_VOLTOS_IODEF_H
 #define _NBAPI_VOLTOS_IODEF_H
 
+enum {
+	IODEF_SCI_
+};
+
 #endif /* _NBAPI_VOLTOS_IODEF_H */

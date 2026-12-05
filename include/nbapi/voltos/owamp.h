@@ -11,4 +11,12 @@
 
 #define OWAMP_CONTROL_PORT	861
 
+enum {
+	OWAMP_CCN_
+};
+
+enum {
+	OWAMP_MODE_
+};
+
 #endif /* _NBAPI_VOLTOS_OWAMP_H */

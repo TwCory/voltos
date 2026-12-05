@@ -11,8 +11,8 @@
 
 enum {
 	ODR_AFI_UNSPEC			= 0,
-	ODR_AFI_IPv4_Unicast		= 1,
-	ODR_AFI_IPv6_Unicast		= 2,
+	ODR_AFI_IPV4_UNICAST		= 1,
+	ODR_AFI_IPV6_UNICAST		= 2,
 	__ODR_AFI_MAX__
 };
 

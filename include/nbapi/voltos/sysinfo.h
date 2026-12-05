@@ -8,7 +8,7 @@
 #ifndef _NBAPI_VOLTOS_SYSINFO_H
 #define _NBAPI_VOLTOS_SYSINFO_H
 
-struct __voltos_sysinfo {
+struct sysinfo {
 
 };
 

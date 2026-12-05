@@ -9,4 +9,8 @@
 #ifndef _NBAPI_VOLTOS_CMNS_H
 #define _NBAPI_VOLTOS_CMNS_H
 
+#define CMNS_MTU_MIN		1
+#define CMNS_MTU_MAX		10
+#define CMNS_MTU_DEFAULT	1
+
 #endif /* _NBAPI_VOLTOS_CMNS_H */

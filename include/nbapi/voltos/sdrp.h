@@ -12,7 +12,9 @@
 #define SDRP_PROTOCOL		42
 
 enum {
-	SDRP_AFI_
+	SDRP_AFI_UNSPEC = 0,
+	SDRP_AFI_IPV4_UNICAST = 1,
+	__SDRP_AFI_MAX__
 };
 
 #endif /* _NBAPI_VOLTOS_SDRP_H */

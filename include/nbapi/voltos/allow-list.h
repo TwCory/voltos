@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/allow-list.h
  *
- * 	Allow List
+ * 	Allow list definitions
  */
 
 #ifndef _NBAPI_VOLTOS_ALLOW_LIST_H

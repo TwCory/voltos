@@ -10,7 +10,10 @@
 #define _NBAPI_VOLTOS_OMP_H
 
 enum {
-	OMP_AFI_
+	OMP_AFI_UNSPEC			= 0,
+	OMP_AFI_IPV4_UNICAST		= 1,
+	OMP_AFI_IPV6_UNICAST		= 2,
+	__OMP_AFI_MAX__
 };
 
 #endif /* _NBAPI_VOLTOS_OMP_H */

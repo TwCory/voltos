@@ -16,4 +16,8 @@ struct sockaddr_rds {
 	__kernel_sa_family_t 		srds_family;
 };
 
+enum {
+	RDS_SO_
+};
+
 #endif /* _NBAPI_VOLTOS_RDS_H */

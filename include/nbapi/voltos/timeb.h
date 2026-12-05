@@ -8,4 +8,8 @@
 #ifndef _NBAPI_VOLTOS_TIMEB_H
 #define _NBAPI_VOLTOS_TIMEB_H
 
+struct timeb {
+
+};
+
 #endif /* _NBAPI_VOLTOS_TIMEB_H */

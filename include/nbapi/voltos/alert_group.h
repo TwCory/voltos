@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/alert_group.h
  *
- * 	Alert Group
+ * 	Alert group definitions
  */
 
 #ifndef _NBAPI_VOLTOS_ALERT_GROUP_H

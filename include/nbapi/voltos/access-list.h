@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/access-list.h
  *
- * 	Access Control List (ACL) Definitions
+ * 	Access Control List (ACL) definitions
  */
 
 #ifndef _NBAPI_VOLTOS_ACCESS_LIST_H

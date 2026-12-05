@@ -9,4 +9,8 @@
 #ifndef _NBAPI_VOLTOS_RSERPOOL_H
 #define _NBAPI_VOLTOS_RSERPOOL_H
 
+enum {
+	RSERPOOL_ERROR_
+};
+
 #endif /* _NBAPI_VOLTOS_RSERPOOL_H */

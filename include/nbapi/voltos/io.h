@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/io.h
  *
- * 	General I/O
+ * 	General I/O definitions
  */
 
 #ifndef _NBAPI_VOLTOS_IO_H

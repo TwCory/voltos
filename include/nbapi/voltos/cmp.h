@@ -11,4 +11,8 @@
 
 #define CMP_PORT	829
 
+enum {
+	CMP_URI_SEGMENT_
+};
+
 #endif /* _NBAPI_VOLTOS_CMP_H */

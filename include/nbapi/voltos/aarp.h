@@ -23,4 +23,14 @@
 #define AARP_TIMEOUT_MAX			100
 #define AARP_TIMEOUT_DEFAULT			10
 
+enum {
+	AARP_OP_UNSPEC				= 0,
+#define AARP_OP_UNSPEC				AARP_OP_UNSPEC
+	AARP_OP_Probe				= 1,
+#define AARP_OP_Probe				AARP_OP_Probe
+	__AARP_OP_MAX__
+};
+
+#define AARP_OP_MAX				(__AARP_OP_MAX__ - 1)
+
 #endif /* _NBAPI_VOLTOS_AARP_H */

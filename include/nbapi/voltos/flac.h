@@ -9,5 +9,8 @@
 #ifndef _NBAPI_VOLTOS_FLAC_H
 #define _NBAPI_VOLTOS_FLAC_H
 
+enum {
+	FLAC_AMDB_ID_
+};
 
 #endif /* _NBAPI_VOLTOS_FLAC_H */

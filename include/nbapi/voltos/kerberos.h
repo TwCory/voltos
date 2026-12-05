@@ -20,4 +20,48 @@
 #define KERBEROS_SLAVE_PROP_PORT			754
 #define KERBEROS_UPDATE_PORT				760
 
+enum {
+	KERBEROS_CRYPTO_TYPE_
+};
+
+enum {
+	KERBEROS_CHKSUM_TYPE_
+};
+
+enum {
+	KERBEROS_TCP_EXT_
+};
+
+enum {
+	KERBEROS_PA_TD_
+};
+
+enum {
+	FAST_ARMOR_TYPE_
+};
+
+enum {
+	FAST_OPTION_
+};
+
+enum {
+	KERBEROS_KPN_
+};
+
+enum {
+	KERBEROS_KRN_
+};
+
+enum {
+	KERBEROS_MT_TYPE_
+};
+
+enum {
+	KERBEROS_SF_TYPE_
+};
+
+enum {
+	KERBEROS_SPAKE_GRP_
+};
+
 #endif /* _NBAPI_VOLTOS_KERBEROS_H */

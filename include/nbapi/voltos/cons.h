@@ -10,5 +10,8 @@
 #ifndef _NBAPI_VOLTOS_CONS_H
 #define _NBAPI_VOLTOS_CONS_H
 
+#define CONS_MTU_MIN		1
+#define CONS_MTU_MAX		10
+#define CONS_MTU_DEFAULT	1
 
 #endif /* _NBAPI_VOLTOS_CONS_H */

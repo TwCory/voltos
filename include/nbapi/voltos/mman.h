@@ -14,7 +14,10 @@ struct cachestat_range {
 };
 
 struct cachestat {
-
+	__u64 nr_cache;
+	__u64 nr_writeback;
+	__u64 nr_evicted;
+	__u64 nr_evicted_recently;
 };
 
 #endif /* _NBAPI_VOLTOS_MMAN_H */

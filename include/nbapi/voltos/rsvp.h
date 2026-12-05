@@ -12,4 +12,8 @@
 #define RSVP_PROTOCOL			46
 #define RSVP_E2E_IGNORE_PROTOCOL	134
 
+enum {
+	RSVP_MSG_TYPE_
+};
+
 #endif /* _NBAPI_VOLTOS_RSVP_H */

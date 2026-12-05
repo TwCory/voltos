@@ -9,4 +9,8 @@
 #ifndef _NBAPI_VOLTOS_NVO3_H
 #define _NBAPI_VOLTOS_NVO3_H
 
+enum {
+	GENEVE_OPT_CLASS_
+};
+
 #endif /* _NBAPI_VOLTOS_NVO3_H */

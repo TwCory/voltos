@@ -9,4 +9,8 @@
 #ifndef _NBAPI_VOLTOS_COPS_H
 #define _NBAPI_VOLTOS_COPS_H
 
+enum {
+	COPS_CLIENT_TYPE_
+};
+
 #endif /* _NBAPI_VOLTOS_COPS_H */

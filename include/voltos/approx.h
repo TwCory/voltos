@@ -3,7 +3,7 @@
 /*
  *	include/voltos/approx.h
  *
- * 	Rational approximation
+ * 	Rational approximation functions
  */
 
 #ifndef _VOLTOS_APPROX_H

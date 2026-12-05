@@ -22,7 +22,7 @@
 typedef unsigned char 					__dialer_watch_list_id_t;
 typedef unsigned char 					__dialer_pool_id_t;
 
-enum dialer_type {
+enum {
 	DIALER_TYPE_UNSPEC				= 0,
 	DIALER_TYPE_ISDN				= 1,
 	DIALER_TYPE_IN_BAND				= 2,
@@ -32,7 +32,7 @@ enum dialer_type {
 
 #define DIALER_TYPE_MAX					(__DIALER_TYPE_MAX__ - 1)
 
-enum dialer_call_status {
+enum {
 	DIALER_CALL_STATUS_UNSPEC			= 0,
 	DIALER_CALL_STATUS_SUCCESS			= 1,
 	DIALER_CALL_STATUS_FAILURE			= 2,

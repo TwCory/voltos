@@ -9,7 +9,8 @@
 #ifndef _NBAPI_VOLTOS_LWAPP_H
 #define _NBAPI_VOLTOS_LWAPP_H
 
-#define LWAPP_PORT			0
+#define LWAPP_DATA_PORT			12222
+#define LWAPP_CONTROL_PORT		12223
 
 enum {
 	LWAPP_MODE_UNSPEC		= 0,

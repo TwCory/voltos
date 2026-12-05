@@ -12,7 +12,15 @@
 #define VFI_NAME_SIZE			(32)
 
 enum {
-	VFI_STATE_
+	VFI_STATE_DOWN,
+	VFI_STATE_UP,
+	__VFI_STATE_MAX__
+};
+
+enum {
+	VFI_TYPE_UNSPEC,
+	VFI_TYPE_MULTIPOINT,
+	__VFI_TYPE_MAX__
 };
 
 #endif /* _NBAPI_VOLTOS_VFI_H */

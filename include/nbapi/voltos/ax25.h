@@ -32,4 +32,28 @@ struct full_sockaddr_ax25 {
 	struct ax25_addr	fsax25_digipeater[AX25_DIGIS_MAX];
 };
 
+struct ax25_routes {
+
+};
+
+struct ax25_ioctl {
+
+};
+
+struct ax25_context {
+
+};
+
+struct ax25_forward {
+
+};
+
+struct ax25_route_opt {
+
+};
+
+struct ax25_bpqaddr {
+
+};
+
 #endif /* _NBAPI_VOLTOS_AX25_H */

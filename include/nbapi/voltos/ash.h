@@ -21,4 +21,16 @@ struct sockaddr_ash {
 	unsigned char 			sash_prefix[ASH_PREFIX_LEN];
 };
 
+enum {
+	ASH_CHANNEL_ANY			= 0,
+#define ASH_CHANNEL_ANY			ASH_CHANNEL_ANY
+	ASH_CHANNEL_CONTROL		= 1,
+#define ASH_CHANNEL_CONTROL		ASH_CHANNEL_CONTROL
+	ASH_CHANNEL_REALTIME		= 2,
+#define ASH_CHANNEL_REALTIME		ASH_CHANNEL_REALTIME
+	__ASH_CHANNEL_MAX__
+};
+
+#define ASH_CHANNEL_MAX			(__ASH_CHANNEL_MAX__ - 1)
+
 #endif /* _NBAPI_VOLTOS_ASH_H */

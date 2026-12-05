@@ -13,4 +13,8 @@
 #define RADIUS_ACCT_PORT	1813
 #define RADIUS_COA_PORT		3799
 
+enum {
+	RADIUS_PKT_TYPE_
+};
+
 #endif /* _NBAPI_VOLTOS_RADIUS_H */

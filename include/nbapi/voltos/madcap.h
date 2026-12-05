@@ -10,4 +10,8 @@
 
 #define MADCAP_PORT	2535
 
+enum {
+	MADCAP_MSG_TYPE_
+};
+
 #endif /* _NBAPI_VOLTOS_MADCAP_H */

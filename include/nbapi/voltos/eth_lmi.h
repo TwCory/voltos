@@ -10,9 +10,9 @@
 #define _NBAPI_VOLTOS_ETH_LMI_H
 
 enum {
-	LMI_STATE_Inactive		= 0,
-	LMI_STATE_Active		= 1,
-	LMI_STATE_Partially_Active	= 2,
+	LMI_STATE_INACTIVE			= 0,
+	LMI_STATE_ACTIVE			= 1,
+	LMI_STATE_PARTIALLY_ACTIVE		= 2,
 	__LMI_STATE_MAX__
 };
 

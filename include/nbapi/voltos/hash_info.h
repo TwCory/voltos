@@ -36,4 +36,6 @@ enum {
 	__HASH_ALGO_MAX__
 };
 
+#define HASH_ALGO_MAX			(__HASH_ALGO_MAX__ - 1)
+
 #endif /* _NBAPI_VOLTOS_HASH_INFO_H */

@@ -12,6 +12,9 @@
 #include <voltos/socket.h>
 #include <voltos/types.h>
 
+#define IPX_TYPE			1
+#define IPX_MTU				576
+
 #define IPX_NODE_LEN			(6)
 
 struct sockaddr_ipx {
@@ -22,5 +25,8 @@ struct sockaddr_ipx {
 	__u8 				sipx_type;
 	unsigned char 			sipx_zero;
 };
+
+#define sipx_special			sipx_port
+#define sipx_action			sipx_zero
 
 #endif /* _NBAPI_VOLTOS_IPX_H */

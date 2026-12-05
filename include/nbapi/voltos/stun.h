@@ -13,4 +13,24 @@
 #define STUN_BD_TLS_PORT			5349
 #define STUN_TLS_PORT				5349
 
+enum {
+	STUN_METHOD_
+};
+
+enum {
+	STUN_ATTRIBUTE_
+};
+
+enum {
+	STUN_ERROR_
+};
+
+enum {
+	STUN_SECURITY_FEATURE_
+};
+
+enum {
+	STUN_PASSWORD_ALGO_
+};
+
 #endif /* _NBAPI_VOLTOS_STUN_H */

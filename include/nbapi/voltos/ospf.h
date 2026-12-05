@@ -9,7 +9,10 @@
 #ifndef _NBAPI_VOLTOS_OSPF_H
 #define _NBAPI_VOLTOS_OSPF_H
 
-#define OSPF_PROTOCOL		89
-#define OSPF_VERSION		2
+enum {
+	OSPF_AFI_UNSPEC = 0,
+	OSPF_AFI_IPV4_UNICAST = 1,
+	__OSPF_AFI_MAX__
+};
 
 #endif /* _NBAPI_VOLTOS_OSPF_H */

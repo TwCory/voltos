@@ -21,4 +21,6 @@ enum {
 	__WRR_QUEUE_TYPE_MAX__
 };
 
+#define WRR_QUEUE_TYPE_MAX			(__WRR_QUEUE_TYPE_MAX__ - 1)
+
 #endif /* _NBAPI_VOLTOS_WRR_QUEUE_H */

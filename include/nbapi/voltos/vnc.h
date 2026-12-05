@@ -14,7 +14,15 @@
 #define VNC_RFB_PORT		5900
 
 enum {
-	VNC_URI_
+	VNC_URI_CC_TYPE_
+};
+
+enum {
+	VNC_URI_ID_HASH_ALGO_
+};
+
+enum {
+	VNC_URI_PARAM_
 };
 
 #endif /* _NBAPI_VOLTOS_VNC_H */
