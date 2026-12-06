@@ -10,4 +10,8 @@
 
 #include <nbapi/voltos/vasi.h>
 
+struct vasi_pair {
+
+};
+
 #endif /* _VOLTOS_VASI_H */

@@ -8,5 +8,6 @@
 #ifndef _VOLTOS_VSNPRINTF_H
 #define _VOLTOS_VSNPRINTF_H
 
+#define __vsnprintf()
 
 #endif /* _VOLTOS_VSNPRINTF_H */

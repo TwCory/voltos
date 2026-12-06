@@ -11,8 +11,12 @@
 
 enum {
 	WHIP_URN_UNSPEC		= 0,
+#define WHIP_URN_UNSPEC		WHIP_URN_UNSPEC
 	WHIP_URN_EXT		= 1,
+#define WHIP_URN_EXT		WHIP_URN_EXT
 	__WHIP_URN_MAX__
 };
+
+#define WHIP_URN_MAX		(__WHIP_URN_MAX__ - 1)
 
 #endif /* _NBAPI_VOLTOS_WHIP_H */

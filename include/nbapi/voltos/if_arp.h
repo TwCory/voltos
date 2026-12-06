@@ -183,14 +183,23 @@ enum {
 
 enum {
 	ARP_TYPE_UNSPEC			= 0,
+#define ARP_TYPE_UNSPEC			ARP_TYPE_UNSPEC
 	ARP_TYPE_ARPA			= 1,
+#define ARP_TYPE_ARPA			ARP_TYPE_ARPA
 	ARP_TYPE_SAP			= 2,
+#define ARP_TYPE_SAP			ARP_TYPE_SAP
 	ARP_TYPE_SMDS			= 3,
+#define ARP_TYPE_SMDS			ARP_TYPE_SMDS
 	ARP_TYPE_SNAP			= 4,
+#define ARP_TYPE_SNAP			ARP_TYPE_SNAP
 	ARP_TYPE_SRP_A			= 5,
+#define ARP_TYPE_SRP_A			ARP_TYPE_SRP_A
 	ARP_TYPE_SRP_B			= 6,
+#define ARP_TYPE_SRP_B			ARP_TYPE_SRP_B
 	__ARP_TYPE_MAX__
 };
+
+#define ARP_TYPE_MAX			(__ARP_TYPE_MAX__ - 1)
 
 struct arp_hdr {
 	__net16				arp_htype;

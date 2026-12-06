@@ -23,6 +23,7 @@ enum {
 
 enum {
 	IPX_ROUTE_FLAG_DEFAULT		= (1 << 0),
+#define IPX_ROUTE_FLAG_DEFAULT		IPX_ROUTE_FLAG_DEFAULT
 };
 
 #endif /* _NBAPI_VOLTOS_IPX_ROUTE_H */

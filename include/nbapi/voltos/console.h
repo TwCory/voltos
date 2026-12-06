@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/console.h
  *
- * 	Console Device
+ * 	Console device
  */
 
 #ifndef _NBAPI_VOLTOS_CONSOLE_H
