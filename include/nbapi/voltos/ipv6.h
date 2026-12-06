@@ -33,4 +33,18 @@ struct ipv6_hdr {
 	);
 };
 
+enum {
+	HOP_LIMIT,
+	MULTICAST_ROUTING,
+	SOURCE_ROUTE,
+	UNICAST_ROUTING,
+};
+
+enum {
+	ENABLE,
+	HOP_LIMIT,
+	MTU,
+	UNNUMBERED,
+};
+
 #endif /* _NBAPI_VOLTOS_IPV6_H */

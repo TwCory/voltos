@@ -29,4 +29,12 @@ struct sockaddr_ipx {
 #define sipx_special			sipx_port
 #define sipx_action			sipx_zero
 
+enum {
+	ROUTING,
+};
+
+enum {
+
+};
+
 #endif /* _NBAPI_VOLTOS_IPX_H */

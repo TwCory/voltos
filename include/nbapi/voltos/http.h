@@ -15,4 +15,9 @@
 #define HTTP_ALT_PORT			8080
 #define HTTP_SECURE_ALT_PORT		8443
 
+enum {
+	SECURE_SERVER,
+	SERVER,
+};
+
 #endif /* _NBAPI_VOLTOS_HTTP_H */

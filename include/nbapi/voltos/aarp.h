@@ -33,4 +33,10 @@ enum {
 
 #define AARP_OP_MAX				(__AARP_OP_MAX__ - 1)
 
+enum {
+	INTERVAL,
+	RETRANSMIT_COUNT,
+	TIMEOUT,
+};
+
 #endif /* _NBAPI_VOLTOS_AARP_H */

@@ -41,4 +41,14 @@ struct at_netrange {
 	__net16 			nr_lastnet;
 };
 
+enum {
+	ROUTING
+};
+
+enum {
+	CHECKSUM
+	PROXY_NBP
+	ROUTE_CACHE
+};
+
 #endif /* _NBAPI_VOLTOS_ATALK_H */
