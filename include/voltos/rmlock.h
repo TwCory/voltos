@@ -9,4 +9,6 @@
 #ifndef _VOLTOS_RMLOCK_H
 #define _VOLTOS_RMLOCK_H
 
+#include <voltos/rmlock_types.h>
+
 #endif /* _VOLTOS_RMLOCK_H */

@@ -5,8 +5,8 @@
  *
  */
 
-#ifndef _VOLTOS_ATOMIC_ATOMIC_LONG_H
-#define _VOLTOS_ATOMIC_ATOMIC_LONG_H
+#ifndef _VOLTOS_ATOMIC_LONG_H
+#define _VOLTOS_ATOMIC_LONG_H
 
 #include <voltos/atomic/types.h>
 
@@ -26,4 +26,4 @@ typedef _Atomic unsigned long long	atomic_ullong_t;
 
 #define ATOMIC_ULLONG_INIT(i)		{ (i) }
 
-#endif /* _VOLTOS_ATOMIC_ATOMIC_LONG_H */
+#endif /* _VOLTOS_ATOMIC_LONG_H */

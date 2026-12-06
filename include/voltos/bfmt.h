@@ -3,6 +3,7 @@
 /*
  *	include/voltos/bfmt.h
  *
+ *	Binary formatting helpers
  */
 
 #ifndef _VOLTOS_BFMT_H

@@ -5,7 +5,7 @@
  *
  */
 
-#ifndef _VOLTOS_SCHED_CLOCK_H
-#define _VOLTOS_SCHED_CLOCK_H
+#ifndef __VOLTOS_SCHED_CLOCK_H
+#define __VOLTOS_SCHED_CLOCK_H
 
-#endif /* _VOLTOS_SCHED_CLOCK_H */
+#endif /* __VOLTOS_SCHED_CLOCK_H */
