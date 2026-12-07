@@ -84,4 +84,8 @@ enum {
 	TRILL_PD_ERROR_
 };
 
+struct trill_hdr {
+
+};
+
 #endif /* _NBAPI_VOLTOS_TRILL_H */

@@ -34,4 +34,20 @@ enum {
 	__OLSR_AFI_MAX__
 };
 
+struct olsr_hello_pkt {
+
+};
+
+struct olsr_tc_pkt {
+
+};
+
+struct olsr_mid_pkt {
+
+};
+
+struct olsr_hna_pkt {
+
+};
+
 #endif /* _NBAPI_VOLTOS_OLSR_H */

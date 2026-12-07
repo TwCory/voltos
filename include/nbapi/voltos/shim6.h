@@ -91,4 +91,23 @@ enum {
 
 #define SHIM6_VERIFY_METHOD_MAX					(__SHIM6_VERIFY_METHOD_MAX__ - 1)
 
+struct shim6_payload_ext_hdr {
+	__u64						next_hdr:8,
+							zero:8,
+							p_bit:1,
+							rc_tag:47;
+};
+
+struct shim6_ctrl_msg_hdr {
+	__u8 					next_hdr;
+	__u8 					hdr_ext_len;
+	__u16 						p_bit:1,
+							type:7,
+							type_spec:7,
+							s_bit:1;
+	__csum16				chksum;
+	unsigned char				type_spec_data[];
+};
+
+
 #endif /* _NBAPI_VOLTOS_SHIM6_H */

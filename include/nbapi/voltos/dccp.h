@@ -11,6 +11,9 @@
 
 #define DCCP_PROTOCOL		33
 
+#define DCCP_X0_HDR_LEN		(12)
+#define DCCP_X1_HDR_LEN		(16)
+
 enum {
 	DCCP_PKT_TYPE_
 };
@@ -54,5 +57,11 @@ enum {
 enum {
 	DCCP_MP_KEY_TYPE_
 };
+
+struct dccp_hdr {
+	__net16 src_port;
+	__net16 dst_port;
+};
+
 
 #endif /* _NBAPI_VOLTOS_DCCP_H */

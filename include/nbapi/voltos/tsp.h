@@ -28,8 +28,8 @@ enum {
 #define TSP_TUNNEL_TYPE_MAX		(__TSP_TUNNEL_TYPE_MAX__ - 1)
 
 struct tsp_hdr {
-	__net32				seqno;
-	__net32				tstamp;
+	__u32				sequence_number;
+	__u32				timestamp;
 };
 
 #endif /* _NBAPI_VOLTOS_TSP_H */

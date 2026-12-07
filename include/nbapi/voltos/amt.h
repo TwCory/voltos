@@ -21,4 +21,8 @@ enum {
 
 #define AMT_MODE_MAX		(__AMT_MODE_MAX__ - 1)
 
+struct amt_hdr {
+
+} __attribute__ ((packed));
+
 #endif /* _NBAPI_VOLTOS_AMT_H */

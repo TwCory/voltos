@@ -149,4 +149,11 @@ enum {
 
 #define FTP_CMD_MAX				(__FTP_CMD_MAX__ - 1)
 
+enum {
+	PASSIVE
+	PASSWORD
+	SOURCE_INTERFACE
+	USERNAME
+};
+
 #endif /* _NBAPI_VOLTOS_FTP_H */

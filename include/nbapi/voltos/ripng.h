@@ -48,7 +48,7 @@ struct ripng_rte {
 	__u8				metric;
 };
 
-struct ripng_msg {
+struct ripng_pkt {
 	__u8				command;
 	__u8				version;
 	unsigned short			pad0;

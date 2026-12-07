@@ -96,7 +96,7 @@ struct rip_rte {
 	__u32					metric;
 };
 
-struct rip_msg {
+struct rip_pkt {
 	__u8					command;
 	__u8					version;
 	unsigned char				pad0;

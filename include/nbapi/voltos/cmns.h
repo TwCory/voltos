@@ -13,8 +13,8 @@
 #define CMNS_MTU_MAX		10
 #define CMNS_MTU_DEFAULT	1
 
-enum {
-	ENABLE,
+struct cmns_hdr {
+
 };
 
 #endif /* _NBAPI_VOLTOS_CMNS_H */

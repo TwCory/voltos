@@ -16,7 +16,7 @@ enum {
 	DHCPV6_OPTION_
 };
 
-struct dhcpv6_msg {
+struct dhcpv6_pkt {
 
 };
 

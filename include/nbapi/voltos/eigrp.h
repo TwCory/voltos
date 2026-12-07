@@ -45,4 +45,15 @@ enum {
 	EIGRP_ORIGIN_TYPE_
 };
 
+struct eigrp_hdr {
+	__u8 version;
+	__u8 opcode;
+	__csum16 checksum;
+	__u32 flags;
+	__u32 seqno;
+	__u32 ackno;
+	__u16 vrid;
+	__u16 asn;
+};
+
 #endif /* _NBAPI_VOLTOS_EIGRP_H */

@@ -17,13 +17,6 @@
 #define MRD_SOLICITATION_MAX		3
 
 enum {
-	MRD_AF_UNSPEC			= 0,
-	MRD_AF_IPV4			= 1,
-	MRD_AF_IPV6			= 2,
-	__MRD_AF_MAX__
-};
-
-enum {
 	MRD_MSG_TYPE_UNSPEC		= 0,
 	MRD_MSG_TYPE_ADVERTISEMENT	= 1,
 	MRD_MSG_TYPE_SOLICITATION	= 2,
@@ -31,7 +24,7 @@ enum {
 	__MRD_MSG_TYPE_MAX__
 };
 
-struct mrd_advertise_msg {
+struct mrd_advertise_pkt {
 	__u8 				type;
 	__u8 				ad_interval;
 	__csum16 			checksum;
@@ -39,13 +32,13 @@ struct mrd_advertise_msg {
 	__net16 			robustness_variable;
 };
 
-struct mrd_solicit_msg {
+struct mrd_solicit_pkt {
 	__u8 				type;
 	__u8 				reserved;
 	__csum16 			checksum;
 };
 
-struct mrd_terminate_msg {
+struct mrd_terminate_pkt {
 	__u8 				type;
 	__u8 				reserved;
 	__csum16 			checksum;

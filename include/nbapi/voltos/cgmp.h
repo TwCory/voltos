@@ -9,4 +9,8 @@
 #ifndef _NBAPI_VOLTOS_CGMP_H
 #define _NBAPI_VOLTOS_CGMP_H
 
+struct cgmp_hdr {
+
+};
+
 #endif /* _NBAPI_VOLTOS_CGMP_H */

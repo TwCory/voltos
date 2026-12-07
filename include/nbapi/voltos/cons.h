@@ -14,4 +14,8 @@
 #define CONS_MTU_MAX		10
 #define CONS_MTU_DEFAULT	1
 
+struct cons_hdr {
+
+};
+
 #endif /* _NBAPI_VOLTOS_CONS_H */

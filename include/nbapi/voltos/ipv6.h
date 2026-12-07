@@ -16,7 +16,7 @@
 #define IPV6_HOP_LIMIT_MAX			255
 #define IPV6_HOP_LIMIT_DEFAULT			64
 
-#define IPV6_MTU_MIN				576
+#define IPV6_MTU_MIN				1280
 #define IPV6_MTU_MAX				9200
 #define IPV6_MTU_DEFAULT			1500
 
@@ -33,18 +33,39 @@ struct ipv6_hdr {
 	);
 };
 
-enum {
-	HOP_LIMIT,
-	MULTICAST_ROUTING,
-	SOURCE_ROUTE,
-	UNICAST_ROUTING,
+struct ipv6_route_hdr {
+	__u8 					next_header;
+	__u8 					header_length;
+	__u8 					type;
+	__u8 					segments_left;
 };
 
-enum {
-	ENABLE,
-	HOP_LIMIT,
-	MTU,
-	UNNUMBERED,
+struct ipv6_hopopt_hdr {
+	__u8 					next_header;
+	__u8 					header_length;
+};
+
+struct ipv6_dstopt_hdr {
+	__u8 					next_header;
+	__u8 					header_length;
+};
+
+struct ipv6_route_type0_hdr {
+	struct ipv6_route_hdr			header;
+	__u32					reserved;
+	struct in6_addr				address[];
+};
+
+struct ipv6_route_type2_hdr {
+	struct ipv6_route_hdr			header;
+	__u32					reserved;
+	struct in6_addr				address;
+};
+
+struct ipv6_dstopt_hao {
+	__u8 					type;
+	__u8 					length;
+	struct in6_addr 			address;
 };
 
 #endif /* _NBAPI_VOLTOS_IPV6_H */

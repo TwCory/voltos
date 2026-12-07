@@ -81,4 +81,8 @@ enum {
 
 #define UDLD_PORT_LEVEL_MAX					(__UDLD_PORT_LEVEL_MAX__ - 1)
 
+struct udld_hdr {
+
+};
+
 #endif /* _NBAPI_VOLTOS_UDLD_H */

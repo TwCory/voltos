@@ -15,6 +15,10 @@
 #define MPLS_ETHERTYPE			0x8847
 #define MPLS_UA_ETHERTYPE		0x8848
 
+struct mpls_hdr {
+
+};
+
 struct sockaddr_mpls {
 	__kernel_sa_family_t 		smpls_family;
 };

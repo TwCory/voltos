@@ -11,4 +11,8 @@
 
 #define RARP_ETHERTYPE		0x8035
 
+enum {
+	SERVER,
+};
+
 #endif /* _NBAPI_VOLTOS_RARP_H */

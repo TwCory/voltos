@@ -38,21 +38,21 @@ struct ipv4_hdr {
 	);
 };
 
-enum {
-	CLASSLESS,
-	HOST_ROUTING,
-	MULTICAST_ROUTING,
-	ROUTING,
-	SOURCE_ROUTE,
-	SUBNET_ZERO,
+struct ipv4_auth_hdr {
+	__u8 				next_header;
+	__u8 				header_length;
+	__net16 			reserved;
+	__net32 			spi;
+	__net32 			sequence_number;
+	unsigned char			ah_data[];
 };
 
-enum {
-	DIRECTED_BROADCAST,
-	MTU,
-	NETWORK_BROADCAST,
-	PROXY_ARP,
-	UNNUMBERED,
+struct ipv4_esp_hdr {
+	__net32 			spi;
+	__net32 			sequence_number;
+	unsigned char			esp_data[];
 };
+
+
 
 #endif /* _NBAPI_VOLTOS_IP_H */

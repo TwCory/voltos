@@ -61,4 +61,8 @@ enum {
 
 #define AHCP_OPTION_MAX				(__AHCP_OPTION_MAX__ - 1)
 
+struct ahcp_pkt {
+
+};
+
 #endif /* _NBAPI_VOLTOS_AHCP_H */

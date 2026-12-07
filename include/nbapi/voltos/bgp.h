@@ -56,4 +56,30 @@ enum {
 
 #define BGP_AFI_MAX				(__BGP_AFI_MAX__ - 1)
 
+struct bgp_msg_hdr {
+	unsigned char				marker[16];
+	__u16 					length;
+	__u8 					type;
+};
+
+struct bgp_open_pkt {
+	struct bgp_msg_hdr			header;
+};
+
+struct bgp_update_pkt {
+	struct bgp_msg_hdr			header;
+};
+
+struct bgp_notification_pkt {
+	struct bgp_msg_hdr			header;
+};
+
+struct bgp_keepalive_pkt {
+	struct bgp_msg_hdr			header;
+};
+
+struct bgp_route_refresh_pkt {
+	struct bgp_msg_hdr			header;
+};
+
 #endif /* _NBAPI_VOLTOS_BGP_H */

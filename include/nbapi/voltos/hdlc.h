@@ -16,11 +16,16 @@
 #define HDLC_MRU_MAX		4000
 
 struct hdlc_hdr {
-
+	__u8			address;
+	__u8 			control;
+	unsigned char		payload[];
 };
 
 struct chdlc_hdr {
-
+	__u8			address;
+	__u8			control;
+	__net16			protocol;
+	unsigned char		payload[];
 };
 
 #endif /* _NBAPI_VOLTOS_HDLC_H */

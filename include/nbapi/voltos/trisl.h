@@ -9,5 +9,8 @@
 #ifndef _NBAPI_VOLTOS_TRISL_H
 #define _NBAPI_VOLTOS_TRISL_H
 
+struct trisl_hdr {
+
+};
 
 #endif /* _NBAPI_VOLTOS_TRISL_H */

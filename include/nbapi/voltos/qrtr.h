@@ -18,4 +18,8 @@ struct sockaddr_qrtr {
 	__u32				sqrtr_port;
 };
 
+struct qrtr_control_pkt {
+
+};
+
 #endif /* _NBAPI_VOLTOS_QRTR_H */

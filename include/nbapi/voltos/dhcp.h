@@ -28,7 +28,7 @@ enum {
 	DHCP_MSG_TYPE_
 };
 
-struct dhcp_msg {
+struct dhcp_pkt {
 
 };
 

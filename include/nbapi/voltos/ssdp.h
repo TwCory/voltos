@@ -11,8 +11,11 @@
 
 #define SSDP_PORT	1900
 
-struct ssdp_hdr {
-
+enum {
+	SSDP_NTS_TYPE_UNSPEC = 0,
+	SSDP_NTS_TYPE_ALIVE = 1,
+	SSDP_NTS_TYPE_BYEBYE = 2,
+	__SSDP_NTS_TYPE_MAX__
 };
 
 #endif /* _NBAPI_VOLTOS_SSDP_H */

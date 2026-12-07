@@ -11,4 +11,8 @@
 
 #define IPFIX_PORT	4739
 
+struct ipfix_msg_hdr {
+
+};
+
 #endif /* _NBAPI_VOLTOS_IPFIX_H */

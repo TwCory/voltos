@@ -37,7 +37,7 @@ enum {
 
 #define AODV_EXT_TYPE_MAX		(__AODV_EXT_TYPE_MAX__ - 1)
 
-struct aodv_rreq_msg {
+struct aodv_rreq_pkt {
 	__u8 				type;
 	__u16					j_bit:1,
 						r_bit:1,
@@ -53,7 +53,7 @@ struct aodv_rreq_msg {
 	__net32				src_seqno;
 };
 
-struct aodv_rrep_msg {
+struct aodv_rrep_pkt {
 	__u8				type;
 	__u16					r_bit:1,
 						a_bit:1,
@@ -66,7 +66,7 @@ struct aodv_rrep_msg {
 	__net32				lifetime;
 };
 
-struct aodv_rerr_msg {
+struct aodv_rerr_pkt {
 	__u8				type;
 	__u16					n_bit:1,
 						reserved:15;
@@ -77,7 +77,7 @@ struct aodv_rerr_msg {
 	} unreachable;
 };
 
-struct aodv_rrep_ack_msg {
+struct aodv_rrep_ack_pkt {
 	__u8 				type;
 	__u8 				reserved;
 };

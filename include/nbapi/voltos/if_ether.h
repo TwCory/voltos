@@ -13,6 +13,8 @@
 #define ETH_FCS_LEN				(4)
 #define ETH_HDR_LEN				(14)
 #define ETH_TYPE_LEN				(2)
+#define ETH_DATA_LEN				(1500)
+#define ETH_FRAME_LEN				(1514)
 
 #define ETH_MTU_MIN				68U
 #define ETH_MTU_MAX				65535U

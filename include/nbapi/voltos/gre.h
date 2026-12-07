@@ -20,4 +20,17 @@ enum {
 	GRE_VERSION_
 };
 
+struct gre_base_hdr {
+	__net16 			flags;
+	__net16 			protocol;
+} __attribute__ ((packed));
+
+struct gre_full_hdr {
+	struct gre_base_hdr 		fixed_header;
+	__csum16 			checksum;
+	__net16				reserved0;
+	__net32				key;
+	__net32				sequence;
+} __attribute__ ((packed));
+
 #endif /* _NBAPI_VOLTOS_GRE_H */

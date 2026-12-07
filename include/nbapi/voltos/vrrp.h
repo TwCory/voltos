@@ -11,4 +11,12 @@
 
 #define VRRP_PROTOCOL		112
 
+struct vrrpv2_hdr {
+
+};
+
+struct vrrpv3_hdr {
+
+};
+
 #endif /* _NBAPI_VOLTOS_VRRP_H */
