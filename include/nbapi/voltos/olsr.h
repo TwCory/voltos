@@ -29,10 +29,15 @@ enum {
 
 enum {
 	OLSR_AFI_UNSPEC				= 0,
+#define OLSR_AFI_UNSPEC				OLSR_AFI_UNSPEC
 	OLSR_AFI_IPV4_UNICAST			= 1,
+#define OLSR_AFI_IPV4_UNICAST			OLSR_AFI_IPV4_UNICAST
 	OLSR_AFI_IPV6_UNICAST			= 2,
+#define OLSR_AFI_IPV6_UNICAST			OLSR_AFI_IPV6_UNICAST
 	__OLSR_AFI_MAX__
 };
+
+#define OLSR_AFI_MAX				(__OLSR_AFI_MAX__ - 1)
 
 struct olsr_hello_pkt {
 
