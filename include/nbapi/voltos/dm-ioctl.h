@@ -9,7 +9,10 @@
 #define _NBAPI_VOLTOS_DM_IOCTL_H
 
 enum {
-	DM_IOCTL_
+	DM_IOCTL_,
+	__DM_IOCTL_MAX__
 };
+
+#define DM_IOCTL_MAX		(__DM_IOCTL_MAX__ - 1)
 
 #endif /* _NBAPI_VOLTOS_DM_IOCTL_H */

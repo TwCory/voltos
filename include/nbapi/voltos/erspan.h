@@ -9,4 +9,8 @@
 #ifndef _NBAPI_VOLTOS_ERSPAN_H
 #define _NBAPI_VOLTOS_ERSPAN_H
 
+struct erspan_md2_hdr {
+
+};
+
 #endif /* _NBAPI_VOLTOS_ERSPAN_H */

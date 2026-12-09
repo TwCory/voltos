@@ -40,48 +40,48 @@ enum {
 #define AODV_EXT_TYPE_MAX		(__AODV_EXT_TYPE_MAX__ - 1)
 
 struct aodv_rreq_pkt {
-	__u8 				type;
-	__u16					j_bit:1,
-						r_bit:1,
-						g_bit:1,
-						d_bit:1,
-						u_bit:1,
-						reserved:11;
-	__u8				hop_count;
-	__net32				rreq_id;
-	struct in_addr			dst_ipaddr;
-	__net32				dst_seqno;
-	struct in_addr			src_ipaddr;
-	__net32				src_seqno;
+	__u8 type;
+	__u16	j_bit:1,
+		r_bit:1,
+		g_bit:1,
+		d_bit:1,
+		u_bit:1,
+		reserved:11;
+	__u8 hop_count;
+	__net32 rreq_id;
+	struct in_addr dst_addr;
+	__net32 dst_seqno;
+	struct in_addr src_addr;
+	__net32 src_seqno;
 };
 
 struct aodv_rrep_pkt {
-	__u8				type;
-	__u16					r_bit:1,
-						a_bit:1,
-						reserved:8,
-						prefix_size:6;
-	__u8				hop_count;
-	struct in_addr			dst_ipaddr;
-	__net32				dst_seqno;
-	struct in_addr			src_ipaddr;
-	__net32				lifetime;
+	__u8 type;
+	__u16	r_bit:1,
+		a_bit:1,
+		reserved:8,
+		prefix_size:6;
+	__u8 hop_count;
+	struct in_addr dst_addr;
+	__net32 dst_seqno;
+	struct in_addr src_addr;
+	__net32 lifetime;
 };
 
 struct aodv_rerr_pkt {
-	__u8				type;
-	__u16					n_bit:1,
-						reserved:15;
-	__u8				dst_count;
+	__u8 type;
+	__u16	n_bit:1,
+		reserved:15;
+	__u8 dst_count;
 	struct {
-		struct in_addr		dst_ipaddr;
-		__net32			dst_seqno;
+		struct in_addr dst_addr;
+		__net32 dst_seqno;
 	} unreachable;
 };
 
 struct aodv_rrep_ack_pkt {
-	__u8 				type;
-	__u8 				reserved;
+	__u8 type;
+	__u8 reserved;
 };
 
 #endif /* _NBAPI_VOLTOS_AODV_H */

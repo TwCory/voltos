@@ -202,11 +202,11 @@ enum {
 #define ARP_TYPE_MAX			(__ARP_TYPE_MAX__ - 1)
 
 struct arp_hdr {
-	__net16				arp_htype;
-	__net16				arp_ptype;
-	unsigned char			arp_hlen;
-	unsigned char			arp_plen;
-	__net16				arp_op;
+	__net16 arp_htype;
+	__net16	arp_ptype;
+	unsigned char arp_hlen;
+	unsigned char arp_plen;
+	__net16 arp_op;
 };
 
 #endif /* _NBAPI_VOLTOS_IF_ARP_H */

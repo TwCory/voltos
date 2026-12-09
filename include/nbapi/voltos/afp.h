@@ -44,16 +44,16 @@ enum {
 #define DSI_CMD_MAX			(__DSI_CMD_MAX__ - 1)
 
 struct dsi_hdr {
-	__u8 				flags;
-	__u8 				command;
-	__u16 				request_id;
+	__u8 flags;
+	__u8 command;
+	__u16 request_id;
 	union {
-		__u32 			error_code;
-		__u32 			enclosed_data_offset;
+		__u32 error_code;
+		__u32 enclosed_data_offset;
 	};
-	__u32 				total_data_length;
-	__u32 				reserved;
-	__u32 				payload;
+	__u32 total_data_length;
+	__u32 reserved;
+	__u32 payload;
 };
 
 #endif /* _NBAPI_VOLTOS_AFP_H */

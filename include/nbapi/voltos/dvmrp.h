@@ -36,10 +36,10 @@ enum {
 #define DVMRP_CMD_MAX			(__DVMRP_CMD_MAX__ - 1)
 
 struct dvmrp_igmp_hdr {
-	__u8					version:4,
-						type:4;
-	__u8				subtype;
-	__csum16			checksum;
+	__u8	version:4,
+		type:4;
+	__u8 subtype;
+	__csum16 checksum;
 };
 
 #endif /* _NBAPI_VOLTOS_DVMRP_H */

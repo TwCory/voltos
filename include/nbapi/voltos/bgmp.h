@@ -16,19 +16,19 @@ struct bgmp_msg_hdr {
 };
 
 struct bgmp_open_pkt {
-	struct bgmp_msg_hdr			header;
+	struct bgmp_msg_hdr msg_hdr;
 };
 
 struct bgmp_update_pkt {
-	struct bgmp_msg_hdr			header;
+	struct bgmp_msg_hdr msg_hdr;
 };
 
 struct bgmp_notification_pkt {
-	struct bgmp_msg_hdr			header;
+	struct bgmp_msg_hdr msg_hdr;
 };
 
 struct bgmp_keepalive_pkt {
-	struct bgmp_msg_hdr			header;
+	struct bgmp_msg_hdr msg_hdr;
 };
 
 #endif /* _NBAPI_VOLTOS_BGMP_H */

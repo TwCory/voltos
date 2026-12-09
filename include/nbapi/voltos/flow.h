@@ -14,6 +14,7 @@
 
 enum {
 	FLOW_FLAG_AOR			= (1 << 0),
+#define FLOW_FLAG_AOR			FLOW_FLAG_AOR
 };
 
 #endif /* _NBAPI_VOLTOS_FLOW_H */

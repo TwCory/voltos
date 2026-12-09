@@ -68,11 +68,11 @@ enum {
 #define DSR_AFI_MAX					(__DSR_AFI_MAX__ - 1)
 
 struct dsr_hdr {
-	__u8 						next_header;
-	__u8 							f_bit:1,
-								reserved:7;
-	__net16						payload_length;
-	unsigned char					options[];
+	__u8 next_header;
+	__u8 	f_bit:1,
+		reserved:7;
+	__net16	payload_length;
+	unsigned char options[];
 };
 
 

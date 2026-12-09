@@ -17,17 +17,17 @@
 #define CARP_ADVSKEW_MAX	240
 
 struct carp_hdr {
-	__u8 				version:4,
-					type:4;
-	__u8 			vhid;
-	__u8 			advskew;
-	__u8 			authlen;
-	__u8 			pad1;
-	__u8 			advbase;
-	__csum16 		chksum;
-	__net32 		counter1;
-	__net32 		counter2;
-	unsigned char 		hmac[20];
+	__u8 	version:4,
+		type:4;
+	__u8 vhid;
+	__u8 advskew;
+	__u8 authlen;
+	__u8 pad1;
+	__u8 advbase;
+	__csum16 chksum;
+	__net32 counter1;
+	__net32 counter2;
+	unsigned char hmac[20];
 } __attribute__ ((packed));
 
 #endif /* _NBAPI_VOLTOS_CARP_H */

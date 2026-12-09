@@ -63,23 +63,23 @@ struct bgp_msg_hdr {
 };
 
 struct bgp_open_pkt {
-	struct bgp_msg_hdr			header;
+	struct bgp_msg_hdr			msg_hdr;
 };
 
 struct bgp_update_pkt {
-	struct bgp_msg_hdr			header;
+	struct bgp_msg_hdr			msg_hdr;
 };
 
 struct bgp_notification_pkt {
-	struct bgp_msg_hdr			header;
+	struct bgp_msg_hdr			msg_hdr;
 };
 
 struct bgp_keepalive_pkt {
-	struct bgp_msg_hdr			header;
+	struct bgp_msg_hdr			msg_hdr;
 };
 
 struct bgp_route_refresh_pkt {
-	struct bgp_msg_hdr			header;
+	struct bgp_msg_hdr			msg_hdr;
 };
 
 #endif /* _NBAPI_VOLTOS_BGP_H */
