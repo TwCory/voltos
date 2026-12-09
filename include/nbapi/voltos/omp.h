@@ -13,6 +13,26 @@
 #define OMP_VERSION			0
 
 enum {
+	OMP_LOSS_REASON_
+};
+
+enum {
+	OMP_SERVICE_
+};
+
+enum {
+	OMP_L2VPN_TYPE_
+};
+
+enum {
+	OMP_L2_ROUTE_TYPE_
+};
+
+enum {
+	OMP_RIB_FLAG_
+};
+
+enum {
 	OMP_AFI_UNSPEC			= 0,
 #define OMP_AFI_UNSPEC			OMP_AFI_UNSPEC
 	OMP_AFI_IPV4_UNICAST		= 1,

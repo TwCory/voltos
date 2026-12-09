@@ -9,4 +9,11 @@
 #ifndef _NBAPI_VOLTOS_VLT_H
 #define _NBAPI_VOLTOS_VLT_H
 
+enum {
+	VLTI_STATE_UNSPEC 	= 0,
+	VLTI_STATE_DOWN 	= 1,
+	VLTI_STATE_UP 		= 2,
+	__VLTI_STATE_MAX__
+};
+
 #endif /* _NBAPI_VOLTOS_VLT_H */

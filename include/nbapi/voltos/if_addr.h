@@ -9,6 +9,12 @@
 #ifndef _NBAPI_VOLTOS_IF_ADDR_H
 #define _NBAPI_VOLTOS_IF_ADDR_H
 
+enum {
+	IFA_FAMILY_INET,
+	IFA_FAMILY_INET6,
+	__IFA_FAMILY_MAX__
+};
+
 struct ifaddr {
 
 };

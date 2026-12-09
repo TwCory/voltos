@@ -11,9 +11,9 @@
 
 enum {
 	PFR_ROLE_UNSPEC		= 0,
-	PFR_ROLE_Border		= 1,
-	PFR_ROLE_Master		= 2,
-	PFR_ROLE_Proxy		= 3,
+	PFR_ROLE_BORDER		= 1,
+	PFR_ROLE_MASTER		= 2,
+	PFR_ROLE_PROXY		= 3,
 	__PFR_ROLE_MAX__
 };
 

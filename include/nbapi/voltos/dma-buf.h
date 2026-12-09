@@ -8,4 +8,8 @@
 #ifndef _NBAPI_VOLTOS_DMA_BUF_H
 #define _NBAPI_VOLTOS_DMA_BUF_H
 
+struct dma_buf_sync {
+
+};
+
 #endif /* _NBAPI_VOLTOS_DMA_BUF_H */

@@ -18,4 +18,8 @@ enum {
 
 #define DMI_ACCESS_MAX				(__DMI_ACCESS_MAX__ - 1)
 
+enum {
+	DMI_SYNC_TYPE_
+};
+
 #endif /* _NBAPI_VOLTOS_DMI_H */

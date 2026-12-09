@@ -9,6 +9,8 @@
 #ifndef _NBAPI_VOLTOS_AODV_H
 #define _NBAPI_VOLTOS_AODV_H
 
+#include <voltos/types.h>
+
 #define AODV_PORT			654
 
 enum {

@@ -32,14 +32,4 @@ struct sockaddr_dn {
 #define sdn_nodeaddrl			sdn_naddr.a_len
 #define sdn_nodeaddr			sdn_naddr.a_addr
 
-/* Global */
-enum {
-
-};
-
-/* Interface */
-enum {
-
-};
-
 #endif /* _NBAPI_VOLTOS_DECNET_H */

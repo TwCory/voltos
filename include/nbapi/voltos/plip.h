@@ -9,4 +9,8 @@
 #ifndef _NBAPI_VOLTOS_PLIP_H
 #define _NBAPI_VOLTOS_PLIP_H
 
+struct plip_hdr_metadata {
+	__le16 length;
+};
+
 #endif /* _NBAPI_VOLTOS_PLIP_H */

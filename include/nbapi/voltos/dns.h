@@ -15,6 +15,10 @@
 #define DNS_QUIC_PORT		853
 #define DNS_TLS_PORT		853
 
+enum {
+	DNS_SRC_TYPE_
+};
+
 struct dns_common_hdr {
 	__u16 			xid;
 	__u16				qr:1,

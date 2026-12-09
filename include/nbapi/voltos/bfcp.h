@@ -10,15 +10,15 @@
 #define _NBAPI_VOLTOS_BFCP_H
 
 enum {
-	BFCP_ATTRIBUTE_
+	BFCP_ATTR_
 };
 
 enum {
-	BFCP_PRIMITIVE_
+	BFCP_PRIM_
 };
 
 enum {
-	BFCP_REQUEST_STATUS_
+	BFCP_REQ_STATUS_
 };
 
 enum {

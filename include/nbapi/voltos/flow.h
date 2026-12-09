@@ -12,4 +12,8 @@
 #define FLOW_NAME_SIZE			(32)
 #define FLOW_EXPORT_NAME_SIZE		(32)
 
+enum {
+	FLOW_FLAG_AOR			= (1 << 0),
+};
+
 #endif /* _NBAPI_VOLTOS_FLOW_H */

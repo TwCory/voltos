@@ -9,4 +9,12 @@
 #ifndef _NBAPI_VOLTOS_BRIDGE_MATM_H
 #define _NBAPI_VOLTOS_BRIDGE_MATM_H
 
+enum {
+	MATM_TABLE_TYPE_
+};
+
+enum {
+	MATM_ADDR_TYPE_
+};
+
 #endif /* _NBAPI_VOLTOS_BRIDGE_MATM_H */

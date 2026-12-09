@@ -63,4 +63,24 @@ enum {
 
 #define BFD_AUTH_TYPE_MAX					(__BFD_AUTH_TYPE_MAX__ - 1)
 
+enum {
+	BFD_SESSION_TYPE_
+};
+
+enum {
+	BFD_LOCAL_STATE_
+};
+
+enum {
+	BFD_REMOTE_STATE_
+};
+
+enum {
+	BFD_LSP_TYPE_
+};
+
+enum {
+	BFD_SESSION_HOST_
+};
+
 #endif /* _NBAPI_VOLTOS_BFD_H */

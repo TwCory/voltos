@@ -10,10 +10,10 @@
 #define _NBAPI_VOLTOS_FOU_H
 
 enum {
-	FOU_P_UNSPEC		= 0,
-	FOU_P_Direct		= 1,
-	FOU_P_GUE		= 2,
-	__FOU_P_MAX__
+	FOU_TYPE_UNSPEC 	= 0,
+	FOU_TYPE_DIRECT 	= 1,
+	FOU_TYPE_GUE 		= 2,
+	__FOU_TYPE_MAX__
 };
 
 #endif /* _NBAPI_VOLTOS_FOU_H */

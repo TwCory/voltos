@@ -31,4 +31,12 @@ enum {
 
 #define MSDP_TLV_MAX					(__MSDP_TLV_MAX__ - 1)
 
+enum {
+	MSDP_CONN_STATE_
+};
+
+enum {
+	MSDP_SAF_TYPE_
+};
+
 #endif /* _NBAPI_VOLTOS_MSDP_H */

@@ -8,5 +8,8 @@
 #ifndef _NBAPI_VOLTOS_LOCATION_H
 #define _NBAPI_VOLTOS_LOCATION_H
 
+enum {
+	LOCATION_TYPE_
+};
 
 #endif /* _NBAPI_VOLTOS_LOCATION_H */

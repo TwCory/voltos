@@ -8,6 +8,8 @@
 #ifndef _NBAPI_VOLTOS_EVENTPOLL_H
 #define _NBAPI_VOLTOS_EVENTPOLL_H
 
+#include <voltos/types.h>
+
 struct epoll_event {
 	__poll_t 		events;
 	__u64 			data;

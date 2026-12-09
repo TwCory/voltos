@@ -52,14 +52,4 @@ enum {
 
 #define CDP_UNIDIR_MODE_MAX			(__CDP_UNIDIR_MODE_MAX__ - 1)
 
-/* Global */
-enum {
-
-};
-
-/* Interface */
-enum {
-
-};
-
 #endif /* _NBAPI_VOLTOS_CDP_H */

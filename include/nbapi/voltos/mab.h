@@ -9,7 +9,7 @@
 #ifndef _NBAPI_VOLTOS_MAB_H
 #define _NBAPI_VOLTOS_MAB_H
 
-enum mab_status {
+enum {
 	MAB_STATUS_UNSPEC			= 0,
 	MAB_STATUS_DISABLED			= 1,
 	MAB_STATUS_ENABLED			= 2,
@@ -18,7 +18,7 @@ enum mab_status {
 
 #define MAB_STATUS_MAX				(__MAB_STATUS_MAX__ - 1)
 
-enum mab_sm_state {
+enum {
 	MAB_SM_STATE_UNSPEC			= 0,
 	MAB_SM_STATE_INITIALIZE			= 1,
 	MAB_SM_STATE_ACQUIRING			= 2,
@@ -29,7 +29,7 @@ enum mab_sm_state {
 
 #define MAB_SM_STATE_MAX			(__MAB_SM_STATE_MAX__ - 1)
 
-enum mab_auth_state {
+enum {
 	MAB_AUTH_STATE_UNSPEC			= 0,
 	MAB_AUTH_STATE_SUCCESS			= 1,
 	MAB_AUTH_STATE_FAIL			= 2,

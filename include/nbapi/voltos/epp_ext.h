@@ -10,7 +10,7 @@
 #define _NBAPI_VOLTOS_EPP_EXT_H
 
 enum {
-	EPP_EXTENSION_
+	EPP_EXT_
 };
 
 #endif /* _NBAPI_VOLTOS_EPP_EXT_H */

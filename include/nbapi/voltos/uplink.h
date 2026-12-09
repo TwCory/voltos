@@ -3,16 +3,21 @@
 /*
  *	include/nbapi/voltos/uplink.h
  *
+ *	Uplink Auto Config (UAC) feature
  */
 
 #ifndef _NBAPI_VOLTOS_UPLINK_H
 #define _NBAPI_VOLTOS_UPLINK_H
 
 enum {
-	UL_ADDR_TYPE_UNSPEC,
-	UL_ADDR_TYPE_IPV4,
-	UL_ADDR_TYPE_IPV6,
-	__UL_ADDR_TYPE_MAX__
+	UAC_ADDR_TYPE_NONE = 0,
+	UAC_ADDR_TYPE_IPV4 = 1,
+	UAC_ADDR_TYPE_IPV6 = 2,
+	__UAC_ADDR_TYPE_MAX__
+};
+
+enum {
+	UAC_SCORE_
 };
 
 #endif /* _NBAPI_VOLTOS_UPLINK_H */

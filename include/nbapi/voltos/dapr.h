@@ -16,9 +16,9 @@
 
 #define DAPR_BORDER_ROUTER_MAX			(20)
 
-typedef unsigned char 				__voltos_dapr_cseq_t;
+typedef unsigned char 				__dapr_cseq_t;
 
-enum dapr_interface_mode {
+enum {
 	DAPR_INTERFACE_MODE_UNSPEC		= 0,
 	DAPR_INTERFACE_MODE_INGRESS		= 1,
 	DAPR_INTERFACE_MODE_EGRESS		= 2,

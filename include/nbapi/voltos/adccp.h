@@ -8,6 +8,11 @@
 #ifndef _NBAPI_VOLTOS_ADCCP_H
 #define _NBAPI_VOLTOS_ADCCP_H
 
-struct adccp_hdr;
+#include <voltos/types.h>
+
+struct adccp_hdr {
+	__u8 ctrl0;
+	__u8 ctrl1;
+} __attribute__ ((packed));
 
 #endif /* _NBAPI_VOLTOS_ADCCP_H */

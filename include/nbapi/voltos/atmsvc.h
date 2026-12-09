@@ -10,7 +10,6 @@
 #define _NBAPI_VOLTOS_ATMSVC_H
 
 #include <voltos/atm.h>
-#include <voltos/atm_api.h>
 #include <voltos/socket.h>
 #include <voltos/types.h>
 

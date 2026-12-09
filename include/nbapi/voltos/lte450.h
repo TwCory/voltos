@@ -66,4 +66,12 @@ enum {
 
 #define LTE450_RRC_STATE_MAX				(__LTE450_RRC_STATE_MAX__ - 1)
 
+enum {
+	LTE450_BAND_
+};
+
+enum {
+	LTE450_BW_
+};
+
 #endif /* _NBAPI_VOLTOS_LTE450_H */

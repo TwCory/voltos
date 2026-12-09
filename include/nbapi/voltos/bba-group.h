@@ -10,10 +10,11 @@
 #define _NBAPI_VOLTOS_BBA_GROUP_H
 
 #define BBA_GROUP_NAME_SIZE			(32)
+#define BBA_GROUP_NAME_GLOBAL			"global"
 
-enum bba_group_type {
+enum {
 	BBA_GROUP_TYPE_UNSPEC			= 0,
-	BBA_GROUP_TYPE_PPPoE			= 1,
+	BBA_GROUP_TYPE_PPPOE			= 1,
 	__BBA_GROUP_TYPE_MAX__
 };
 

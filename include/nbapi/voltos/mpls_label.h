@@ -9,8 +9,17 @@
 #define _NBAPI_VOLTOS_MPLS_LABEL_H
 
 enum {
-	MPLS_LBLP_LDP
-	MPLS_LBLP_TDP
+	MPLS_EGRESS_LABEL_TYPE_
+};
+
+/* Label Distribution Method */
+enum {
+	MPLS_LD_METHOD_
+};
+
+/* Next-Hop Type */
+enum {
+	MPLS_NH_TYPE_
 };
 
 #endif /* _NBAPI_VOLTOS_MPLS_LABEL_H */

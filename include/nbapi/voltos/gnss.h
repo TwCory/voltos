@@ -20,4 +20,24 @@ enum {
 
 #define GNSS_TYPE_MAX			(__GNSS_TYPE_MAX__ - 1)
 
+enum {
+	GNSS_STATE_
+};
+
+enum {
+	GNSS_LOCK_STATE_
+};
+
+enum {
+	GNSS_TRACKING_STATE_
+};
+
+enum {
+	GNSS_ALARM_STATE_
+};
+
+enum {
+	GNSS_ACQ_FLAG_
+};
+
 #endif /* _NBAPI_VOLTOS_GNSS_H */

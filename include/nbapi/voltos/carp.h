@@ -14,6 +14,8 @@
 #define CARP_PROTOCOL		112
 #define CARP_TTL		255
 
+#define CARP_ADVSKEW_MAX	240
+
 struct carp_hdr {
 	__u8 				version:4,
 					type:4;

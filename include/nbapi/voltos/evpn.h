@@ -40,12 +40,50 @@ enum {
 #define EVPN_ROUTE_TYPE_MAX					(__EVPN_ROUTE_TYPE_MAX__ - 1)
 
 enum {
-	EVPN_TYPE_UNSPEC,
-	EVPN_TYPE_VPWS,
-	EVPN_TYPE_VLAN_BASED,
-	EVPN_TYPE_VLAN_BUNDLE,
-	EVPN_TYPE_VLAN_AWARE,
+	EVPN_TYPE_UNSPEC					= 0,
+	EVPN_TYPE_VPWS						= 1,
+	EVPN_TYPE_VLAN_BASED					= 2,
+	EVPN_TYPE_VLAN_BUNDLE					= 3,
+	EVPN_TYPE_VLAN_AWARE					= 4,
 	__EVPN_TYPE_MAX__
+};
+
+enum {
+	EVPN_ENCAPSULATION_
+};
+
+enum {
+	EVPN_REPLICATION_
+};
+
+/* Distributed Gateway */
+enum {
+	EVPN_DG_TYPE_
+};
+
+/* Flood Suppression Flags */
+enum {
+	EVPN_FS_FLAG_
+};
+
+enum {
+	EVPN_IRB_TYPE_
+};
+
+enum {
+	EVPN_EVI_STATE_
+};
+
+enum {
+	EVPN_EFI_STATE_
+};
+
+enum {
+	EVPN_EFP_STATE_
+};
+
+enum {
+	EVPN_NET_TYPE_
 };
 
 #endif /* _NBAPI_VOLTOS_EVPN_H */

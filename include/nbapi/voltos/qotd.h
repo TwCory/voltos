@@ -9,6 +9,8 @@
 #ifndef _NBAPI_VOLTOS_QOTD_H
 #define _NBAPI_VOLTOS_QOTD_H
 
-#define QOTD_PORT	17
+#define QOTD_PORT		17
+
+#define QOTD_QUOTE_LEN		(512)
 
 #endif /* _NBAPI_VOLTOS_QOTD_H */

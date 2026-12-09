@@ -10,6 +10,8 @@
 #ifndef _NBAPI_VOLTOS_AFP_H
 #define _NBAPI_VOLTOS_AFP_H
 
+#include <voltos/types.h>
+
 #define AFP_PORT			548
 
 enum {

@@ -11,10 +11,29 @@
 #include <voltos/socket.h>
 #include <voltos/types.h>
 
+#define AX25_MTU		256
 #define AX25_PROTOCOL		93
+#define AX25_SOL		250
 
 #define AX25_DIGIS_MAX		8
 #define AX25_CALL_LEN		6
+
+enum {
+	AX25_SO_UNSPEC 		= 0,
+	AX25_SO_WINDOW 		= 1,
+	AX25_SO_T1 		= 2,
+	AX25_SO_N2 		= 3,
+	AX25_SO_T3 		= 4,
+	AX25_SO_T2 		= 5,
+	AX25_SO_BACKOFF 	= 6,
+	AX25_SO_EXTSEQ 		= 7,
+	AX25_SO_PIDINCL 	= 8,
+	AX25_SO_IDLE 		= 9,
+	AX25_SO_PACLEN 		= 10,
+	AX25_SO_IAMDIGI 	= 12,
+	AX25_SO_KILL 		= 99,
+	__AX25_SO_MAX__
+};
 
 struct ax25_addr {
 	char			s_call[AX25_CALL_LEN];
