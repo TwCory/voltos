@@ -109,9 +109,9 @@ enum {
 #define ETH_TYPE_MAX				(__ETH_TYPE_MAX__ - 1)
 
 struct eth_hdr {
-	unsigned char 				dst[ETH_ADDR_LEN];
-	unsigned char 				src[ETH_ADDR_LEN];
-	__net16 				type;
+	unsigned char dst[ETH_ADDR_LEN];
+	unsigned char src[ETH_ADDR_LEN];
+	__net16 type;
 } __attribute__ ((packed));
 
 #endif /* _NBAPI_VOLTOS_IF_ETHER_H */

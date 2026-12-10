@@ -27,28 +27,6 @@
 #define VLAN_NAME_FDDINET_DEFAULT	"fddinet-default"
 #define VLAN_NAME_TRNET_DEFAULT		"trnet-default"
 
-typedef unsigned short 			__voltos_vlan_id_t;
-
-enum vlan_media_type {
-	VLAN_MEDIA_TYPE_UNSPEC		= 0,
-	VLAN_MEDIA_TYPE_ETHERNET	= 1,
-	VLAN_MEDIA_TYPE_FDDI		= 2,
-	VLAN_MEDIA_TYPE_FDDI_NET	= 3,
-	VLAN_MEDIA_TYPE_TR		= 4,
-	VLAN_MEDIA_TYPE_TR_NET		= 5,
-	VLAN_MEDIA_TYPE_UNSUPPORTED	= 6,
-	__VLAN_MEDIA_TYPE_MAX__
-};
-
-#define VLAN_MEDIA_TYPE_MAX		(__VLAN_MEDIA_TYPE_MAX__ - 1)
-
-enum vlan_state {
-	VLAN_STATE_UNSPEC		= 0,
-	VLAN_STATE_ACTIVE		= 1,
-	VLAN_STATE_SUSPENDED		= 2,
-	__VLAN_STATE_MAX__
-};
-
-#define VLAN_STATE_MAX			(__VLAN_STATE_MAX__ - 1)
+typedef unsigned short 			__vlan_id_t;
 
 #endif /* _NBAPI_VOLTOS_VLAN_H */

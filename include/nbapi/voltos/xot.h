@@ -3,7 +3,7 @@
 /*
  *	include/nbapi/voltos/xot.h
  *
- * 	X.25 over TCP/IP (XOT)
+ * 	X.25 over TCP/IP (XoT)
  */
 
 #ifndef _NBAPI_VOLTOS_XOT_H
@@ -11,12 +11,12 @@
 
 #include <voltos/types.h>
 
-#define XOT_PORT			1998
-#define XOT_VERSION			0
+#define XOT_PORT		1998
+#define XOT_VERSION		0
 
 struct xot_hdr {
-	__net16 			version;
-	__net16 			length;
+	__net16 version;
+	__net16 length;
 };
 
 #endif /* _NBAPI_VOLTOS_XOT_H */

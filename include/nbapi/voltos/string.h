@@ -8,12 +8,12 @@
 #ifndef _NBAPI_VOLTOS_STRING_H
 #define _NBAPI_VOLTOS_STRING_H
 
-struct __kernel_string {
-	char 					*ks_data;
-	unsigned int 				ks_length;
-	unsigned int 				ks_size;
+struct __string {
+	char *s_data;
+	unsigned int s_length;
+	unsigned int s_size;
 };
 
-typedef struct __kernel_string			__kernel_string_t;
+typedef struct __string	__string_t;
 
 #endif /* _NBAPI_VOLTOS_STRING_H */

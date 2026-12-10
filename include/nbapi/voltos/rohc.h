@@ -16,7 +16,7 @@ enum {
 };
 
 enum {
-	ROHC_SUBOPTION_ID_
+	ROHC_SUBOPT_ID_
 };
 
 #endif /* _NBAPI_VOLTOS_ROHC_H */

@@ -76,16 +76,16 @@ enum {
 #define GRE_VERSION_MAX			(__GRE_VERSION_MAX__ - 1)
 
 struct gre_base_hdr {
-	__net16 			flags;
-	__net16 			proto;
+	__net16 flags;
+	__net16 proto;
 } __attribute__ ((packed));
 
 struct gre_full_hdr {
-	struct gre_base_hdr 		fixed_hdr;
-	__csum16 			chksum;
-	__net16				rsrvd0;
-	__net32				key;
-	__net32				seqno;
+	struct gre_base_hdr fixed_hdr;
+	__csum16 chksum;
+	__net16	rsrvd0;
+	__net32	key;
+	__net32	seqno;
 } __attribute__ ((packed));
 
 #endif /* _NBAPI_VOLTOS_GRE_H */

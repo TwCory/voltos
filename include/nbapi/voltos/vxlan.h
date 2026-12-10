@@ -28,7 +28,7 @@ enum {
 };
 
 struct vxlan_vni {
-	unsigned char			s_vni[VXLAN_VNI_LEN];
+	unsigned char s_vni[VXLAN_VNI_LEN];
 };
 
 struct vxlan_hdr {

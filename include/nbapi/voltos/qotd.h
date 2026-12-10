@@ -11,6 +11,7 @@
 
 #define QOTD_PORT		17
 
-#define QOTD_QUOTE_LEN		(512)
+#define QOTD_QUOTE_SIZE_MIN	1
+#define QOTD_QUOTE_SIZE_MAX	512
 
 #endif /* _NBAPI_VOLTOS_QOTD_H */

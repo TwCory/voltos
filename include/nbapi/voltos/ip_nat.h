@@ -11,4 +11,9 @@
 
 #define NAT44_POOL_NAME_SIZE				(32)
 
+enum {
+	NAT44_MODE_
+};
+
+
 #endif /* _NBAPI_VOLTOS_IP_NAT_H */

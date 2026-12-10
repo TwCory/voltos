@@ -13,7 +13,7 @@
 #define ACL_REMARK_SIZE				(64)
 
 typedef unsigned short 				__acl_id_t;
-typedef unsigned int				__acl_seqno_t;
+typedef unsigned int				__acl_seq_t;
 
 enum {
 	ACL_FLAG_INTERNAL			= (1 << 0),

@@ -10,7 +10,6 @@
 #define _NBAPI_VOLTOS_UN_H
 
 #include <voltos/socket.h>
-#include <voltos/types.h>
 
 #define UNIX_PATH_MAX			(108)
 

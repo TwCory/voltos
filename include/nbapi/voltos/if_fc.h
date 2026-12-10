@@ -19,16 +19,16 @@
 #define FC_UI_CMD		0x03
 
 struct fc_hdr_metadata {
-	unsigned char		dst[FC_ADDR_LEN];
-	unsigned char		src[FC_ADDR_LEN];
+	unsigned char dst[FC_ADDR_LEN];
+	unsigned char src[FC_ADDR_LEN];
 };
 
 struct fc_llc {
-	__u8 			dst_sap;
-	__u8 			src_sap;
-	__u8 			llc_control;
-	__u8 			protocol_id[3];
-	__net16 		ethertype;
+	__u8 dst_sap;
+	__u8 src_sap;
+	__u8 llc_ctrl;
+	__u8 proto_id[3];
+	__net16 type;
 };
 
 #endif /* _NBAPI_VOLTOS_IF_FC_H */

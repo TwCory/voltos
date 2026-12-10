@@ -46,10 +46,10 @@ enum {
 #define UDP_OPTION_KIND_MAX			(__UDP_OPTION_KIND_MAX__ - 1)
 
 struct udp_hdr {
-	__net16 				src_port;
-	__net16 				dst_port;
-	__net16 				length;
-	__csum16 				checksum;
+	__net16 src_port;
+	__net16 dst_port;
+	__net16 length;
+	__csum16 checksum;
 };
 
 #endif /* _NBAPI_VOLTOS_UDP_H */

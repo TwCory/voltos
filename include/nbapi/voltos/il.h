@@ -10,6 +10,7 @@
 #define _NBAPI_VOLTOS_IL_H
 
 #define IL_PROTOCOL	40
+#define IL_VERSION	1
 
 struct il_hdr {
 	__u8 vihl;

@@ -11,7 +11,7 @@
 
 #define VRF_NAME_SIZE					(32)
 
-typedef unsigned int					__kernel_vrf_id_t;
+typedef unsigned int					__vrf_id_t;
 
 enum {
 	VRF_TYPE_UNSPEC					= 0,

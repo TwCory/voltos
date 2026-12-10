@@ -3,6 +3,7 @@
 /*
  *	include/nbapi/voltos/xtagatm.h
  *
+ *	Extended Tag ATM Interface/Controller definitions
  */
 
 #ifndef _NBAPI_VOLTOS_XTAGATM_H

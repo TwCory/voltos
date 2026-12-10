@@ -36,7 +36,7 @@ enum {
 };
 
 enum {
-	MRP_NET_TOPOLOGY_
+	MRP_NET_TOPO_
 };
 
 #endif /* _NBAPI_VOLTOS_MRP_H */

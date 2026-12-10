@@ -8,4 +8,12 @@
 #ifndef _NBAPI_VOLTOS_MPLS_TE_H
 #define _NBAPI_VOLTOS_MPLS_TE_H
 
+enum {
+	MPLS_TE_SLSP_ROLE_
+};
+
+enum {
+	MPLS_TE_SLSP_STATE_
+};
+
 #endif /* _NBAPI_VOLTOS_MPLS_TE_H */

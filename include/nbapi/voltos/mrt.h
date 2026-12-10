@@ -228,10 +228,10 @@ enum {
 #define MRT_BGP4MP_ET_SUBTYPE_MAX				(__MRT_BGP4MP_ET_SUBTYPE_MAX__ - 1)
 
 struct mrt_common_hdr {
-	__u32 							timestamp;
-	__u16 							type;
-	__u16 							subtype;
-	__u32 							length;
+	__u32 timestamp;
+	__u16 type;
+	__u16 subtype;
+	__u32 length;
 };
 
 #endif /* _NBAPI_VOLTOS_MRT_H */

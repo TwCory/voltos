@@ -9,7 +9,7 @@
 #ifndef _NBAPI_VOLTOS_IDB_H
 #define _NBAPI_VOLTOS_IDB_H
 
-typedef unsigned int 			__idb_index_t;
-typedef unsigned int 			__idb_sort_t;
+typedef unsigned int __idb_index_t;
+typedef unsigned int __idb_sort_t;
 
 #endif /* _NBAPI_VOLTOS_IDB_H */

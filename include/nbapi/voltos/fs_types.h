@@ -9,6 +9,12 @@
 #ifndef _NBAPI_VOLTOS_FS_TYPES_H
 #define _NBAPI_VOLTOS_FS_TYPES_H
 
+enum {
+	FS_CLASS_DISK
+	FS_CLASS_FLASH
+	FS_CLASS_NETWORK
+};
+
 enum fs_type {
 	FS_TYPE_UNSPEC				= 0,
 	FS_TYPE_DISK				= 1,

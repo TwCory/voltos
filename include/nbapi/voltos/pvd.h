@@ -10,9 +10,12 @@
 #define _NBAPI_VOLTOS_PVD_H
 
 enum {
-	PVD_OPTION_FLAG_H = (1 << 0),
-	PVD_OPTION_FLAG_L = (1 << 1),
-	PVD_OPTION_FLAG_R = (1 << 2),
+	PVD_OPT_FLAG_H 		= (1 << 0),
+#define PVD_OPT_FLAG_H		PVD_OPT_FLAG_H
+	PVD_OPT_FLAG_L 		= (1 << 1),
+#define PVD_OPT_FLAG_L		PVD_OPT_FLAG_L
+	PVD_OPT_FLAG_R 		= (1 << 2),
+#define PVD_OPT_FLAG_R		PVD_OPT_FLAG_R
 };
 
 #endif /* _NBAPI_VOLTOS_PVD_H */

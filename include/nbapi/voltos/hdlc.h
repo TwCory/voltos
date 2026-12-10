@@ -18,16 +18,16 @@
 #define HDLC_MRU_DEFAULT	1600
 
 struct hdlc_hdr {
-	__u8			address;
-	__u8 			control;
-	unsigned char		payload[];
+	__u8 addr;
+	__u8 ctrl;
+	unsigned char payload[];
 } __attribute__ ((packed));
 
 struct chdlc_hdr {
-	__u8			address;
-	__u8			control;
-	__net16			protocol;
-	unsigned char		payload[];
+	__u8 addr;
+	__u8 ctrl;
+	__net16	proto;
+	unsigned char payload[];
 } __attribute__ ((packed));
 
 #endif /* _NBAPI_VOLTOS_HDLC_H */

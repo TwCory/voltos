@@ -9,7 +9,7 @@
 #define _NBAPI_VOLTOS_A_OUT_H
 
 /* Machine Types */
-enum {
+enum machine_type {
 	MT_
 };
 

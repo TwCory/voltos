@@ -26,13 +26,13 @@ enum {
 };
 
 struct spx_hdr {
-	__u8 		conn_ctrl;
-	__u8 		ds_type;
-	__net16 	src_conn_id;
-	__net16 	dst_conn_id;
-	__net16		seq_no;
-	__net16		ack_no;
-	__net16		alloc_no;
+	__u8 ctrl;
+	__u8 ds_type;
+	__net16 src_cid;
+	__net16 dst_cid;
+	__net16	seq;
+	__net16	ack;
+	__net16	alloc;
 };
 
 #endif /* _NBAPI_VOLTOS_SPX_H */
