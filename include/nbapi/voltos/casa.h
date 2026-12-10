@@ -9,4 +9,6 @@
 #ifndef _NBAPI_VOLTOS_CASA_H
 #define _NBAPI_VOLTOS_CASA_H
 
+#define CASA_VERSION		1
+
 #endif /* _NBAPI_VOLTOS_CASA_H */

@@ -12,10 +12,10 @@
 #define BBU_CHARGE_LEVEL_MIN			0
 #define BBU_CHARGE_LEVEL_MAX			100
 
-typedef unsigned char 				__voltos_bbu_index_t;
-typedef unsigned short				__voltos_bbu_version_t;
+typedef unsigned char 				__bbu_index_t;
+typedef unsigned short				__bbu_version_t;
 
-enum bbu_module_presence {
+enum {
 	BBU_MODULE_PRESENCE_UNSPEC		= 0,
 	BBU_MODULE_PRESENCE_ABSENT		= 1,
 	BBU_MODULE_PRESENCE_READY		= 2,
@@ -24,7 +24,7 @@ enum bbu_module_presence {
 
 #define BBU_MODULE_PRESENCE_MAX			(__BBU_MODULE_PRESENCE_MAX__ - 1)
 
-enum bbu_battery_state {
+enum {
 	BBU_BATTERY_STATE_UNSPEC		= 0,
 	BBU_BATTERY_STATE_ERROR			= 1,
 	BBU_BATTERY_STATE_BAD_CELL		= 2,
@@ -38,23 +38,23 @@ enum bbu_battery_state {
 
 #define BBU_BATTERY_STATE_MAX			(__BBU_BATTERY_STATE_MAX__ - 1)
 
-enum bbu_charge_monitor_state {
-	BBU_CHARGE_MONITOR_STATE_UNSPEC		= 0,
-	BBU_CHARGE_MONITOR_STATE_DISABLED	= 1,
-	BBU_CHARGE_MONITOR_STATE_ENABLED	= 2,
-	__BBU_CHARGE_MONITOR_STATE_MAX__
+enum {
+	BBU_MONITOR_STATUS_DISABLED		= 0,
+	BBU_MONITOR_STATUS_ENABLED		= 1,
+	__BBU_MONITOR_STATUS_MAX__
 };
 
-#define BBU_CHARGE_MONITOR_STATE_MAX		(__BBU_CHARGE_MONITOR_STATE_MAX__ - 1)
+#define BBU_MONITOR_STATUS_MAX			(__BBU_MONITOR_STATUS_MAX__ - 1)
 
-enum bbu_class {
-	BBU_CLASS_UNSPEC			= 0,
-	BBU_CLASS_LEAD_ACID			= 1,
-	BBU_CLASS_LITHIUM_ION			= 2,
-	BBU_CLASS_LITHIUM_POLYMER		= 3,
-	__BBU_CLASS_MAX__
+enum {
+	BBU_BATTERY_CLASS_UNSPEC		= 0,
+	BBU_BATTERY_CLASS_LEAD_ACID		= 1,
+	BBU_BATTERY_CLASS_LITHIUM_ION		= 2,
+	BBU_BATTERY_CLASS_LITHIUM_POLYMER	= 3,
+	BBU_BATTERY_CLASS_SOLID_STATE		= 4,
+	__BBU_BATTERY_CLASS_MAX__
 };
 
-#define BBU_CLASS_MAX				(__BBU_CLASS_MAX__ - 1)
+#define BBU_BATTERY_CLASS_MAX			(__BBU_BATTERY_CLASS_MAX__ - 1)
 
 #endif /* _NBAPI_VOLTOS_BBU_H */

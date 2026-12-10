@@ -9,4 +9,8 @@
 #ifndef _NBAPI_VOLTOS_MRM_H
 #define _NBAPI_VOLTOS_MRM_H
 
+#define MRM_VERSION			1
+
+#define MRM_STATUS_REPORT_NAME_SIZE	(64)
+
 #endif /* _NBAPI_VOLTOS_MRM_H */

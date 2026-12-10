@@ -13,6 +13,7 @@
 #include <voltos/types.h>
 
 #define AFP_PORT			548
+#define AFP_VERSION			1
 
 enum {
 	DSI_FLAG_REQUEST		= 0x00,

@@ -10,6 +10,7 @@
 #define _NBAPI_VOLTOS_NETBLT_H
 
 #define NETBLT_PROTOCOL			30
+#define NETBLT_VERSION			1
 
 enum {
 	NETBLT_PKT_TYPE_OPEN		= 0,

@@ -9,4 +9,6 @@
 #ifndef _NBAPI_VOLTOS_ZTP_H
 #define _NBAPI_VOLTOS_ZTP_H
 
+#define ZTP_VERSION		1
+
 #endif /* _NBAPI_VOLTOS_ZTP_H */

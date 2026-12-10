@@ -10,6 +10,7 @@
 #define _NBAPI_VOLTOS_QOTD_H
 
 #define QOTD_PORT		17
+#define QOTD_VERSION		1
 
 #define QOTD_QUOTE_SIZE_MIN	1
 #define QOTD_QUOTE_SIZE_MAX	512

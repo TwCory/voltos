@@ -10,12 +10,6 @@
 #define _NBAPI_VOLTOS_RTMP_H
 
 #define RTMP_PORT	201
-
-enum {
-	RTMP_JITTER,
-	RTMP_STUB,
-	SEND_RTMPS,
-	STRICT_RTMP_CHECKING,
-};
+#define RTMP_VERSION	1
 
 #endif /* _NBAPI_VOLTOS_RTMP_H */

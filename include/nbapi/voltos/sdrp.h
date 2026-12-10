@@ -10,6 +10,7 @@
 #define _NBAPI_VOLTOS_SDRP_H
 
 #define SDRP_PROTOCOL			42
+#define SDRP_VERSION			1
 
 enum {
 	SDRP_AFI_UNSPEC 		= 0,

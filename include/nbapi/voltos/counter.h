@@ -9,4 +9,10 @@
 #ifndef _NBAPI_VOLTOS_COUNTER_H
 #define _NBAPI_VOLTOS_COUNTER_H
 
+#define COUNTER_VERSION		1
+
+enum {
+	COUNTER_COMPONENT_
+};
+
 #endif /* _NBAPI_VOLTOS_COUNTER_H */

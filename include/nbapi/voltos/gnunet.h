@@ -9,5 +9,6 @@
 #define _NBAPI_VOLTOS_GNUNET_H
 
 #define GNUNET_PORT			2086
+#define GNUNET_VERSION			1
 
 #endif /* _NBAPI_VOLTOS_GNUNET_H */

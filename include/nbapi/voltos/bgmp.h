@@ -10,6 +10,7 @@
 #define _NBAPI_VOLTOS_BGMP_H
 
 #define BGMP_PORT	264
+#define BGMP_VERSION	1
 
 struct bgmp_msg_hdr {
 

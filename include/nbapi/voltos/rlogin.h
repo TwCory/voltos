@@ -10,5 +10,6 @@
 #define _NBAPI_VOLTOS_RLOGIN_H
 
 #define RLOGIN_PORT		513
+#define RLOGIN_VERSION		1
 
 #endif /* _NBAPI_VOLTOS_RLOGIN_H */

@@ -9,5 +9,6 @@
 #ifndef _NBAPI_VOLTOS_ZMAC_H
 #define _NBAPI_VOLTOS_ZMAC_H
 
+#define ZMAC_VERSION	1
 
 #endif /* _NBAPI_VOLTOS_ZMAC_H */

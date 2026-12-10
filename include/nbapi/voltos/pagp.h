@@ -9,4 +9,6 @@
 #ifndef _NBAPI_VOLTOS_PAGP_H
 #define _NBAPI_VOLTOS_PAGP_H
 
+#define PAGP_VERSION		1
+
 #endif /* _NBAPI_VOLTOS_PAGP_H */

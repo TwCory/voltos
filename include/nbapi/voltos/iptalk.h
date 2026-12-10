@@ -8,6 +8,7 @@
 #ifndef _NBAPI_VOLTOS_IPTALK_H
 #define _NBAPI_VOLTOS_IPTALK_H
 
-#define IPTALK_BASE_PORT	768
+#define IPTALK_PORT		768
+#define IPTALK_VERSION		1
 
 #endif /* _NBAPI_VOLTOS_IPTALK_H */

@@ -9,4 +9,6 @@
 #ifndef _NBAPI_VOLTOS_EPM_H
 #define _NBAPI_VOLTOS_EPM_H
 
+#define EPM_VERSION		1
+
 #endif /* _NBAPI_VOLTOS_EPM_H */

@@ -9,6 +9,8 @@
 #ifndef _NBAPI_VOLTOS_MAB_H
 #define _NBAPI_VOLTOS_MAB_H
 
+#define MAB_VERSION				1
+
 enum {
 	MAB_STATUS_UNSPEC			= 0,
 	MAB_STATUS_DISABLED			= 1,

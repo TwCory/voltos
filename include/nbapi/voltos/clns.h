@@ -13,6 +13,10 @@
 #define CLNS_MTU_MAX			10
 #define CLNS_MTU_DEFAULT		1
 
+#define CLNS_PACKET_LIFETIME_MIN	0
+#define CLNS_PACKET_LIFETIME_MAX	255
+#define CLNS_PACKET_LIFETIME_DEFAULT	64
+
 struct clns_hdr {
 	
 };

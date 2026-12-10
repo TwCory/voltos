@@ -18,7 +18,7 @@ enum {
 };
 
 enum {
-	STUN_ATTRIBUTE_
+	STUN_ATTR_
 };
 
 enum {

@@ -9,5 +9,6 @@
 #ifndef _NBAPI_VOLTOS_NAT_PMP_H
 #define _NBAPI_VOLTOS_NAT_PMP_H
 
+#define NAT_PMP_VERSION		1
 
 #endif /* _NBAPI_VOLTOS_NAT_PMP_H */

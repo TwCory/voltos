@@ -27,6 +27,8 @@ enum {
 	__RSIP_PARAM_MAX__
 };
 
+#define RSIP_PARAM_MAX				(__RSIP_PARAM_MAX__ - 1)
+
 enum {
 	RSIP_ADDR_TYPE_UNSPEC 			= 0,
 	RSIP_ADDR_TYPE_IPV4 			= 1,
@@ -36,6 +38,8 @@ enum {
 	__RSIP_ADDR_TYPE_MAX__
 };
 
+#define RSIP_ADDR_TYPE_MAX			(__RSIP_ADDR_TYPE_MAX__ - 1)
+
 enum {
 	RSIP_TUNNEL_TYPE_UNSPEC 		= 0,
 	RSIP_TUNNEL_TYPE_IPIP 			= 1,
@@ -43,6 +47,8 @@ enum {
 	RSIP_TUNNEL_TYPE_L2TP 			= 3,
 	__RSIP_TUNNEL_TYPE_MAX__
 };
+
+#define RSIP_TUNNEL_TYPE_MAX			(__RSIP_TUNNEL_TYPE_MAX__ - 1)
 
 enum {
 	RSIP_METHOD_UNSPEC 			= 0,
@@ -52,6 +58,8 @@ enum {
 	__RSIP_METHOD_MAX__
 };
 
+#define RSIP_METHOD_MAX				(__RSIP_METHOD_MAX__ - 1)
+
 /* Local Flow Policies */
 enum {
 	RSIP_LFP_UNSPEC 			= 0,
@@ -59,6 +67,8 @@ enum {
 	RSIP_LFP_MICRO_FLOWS 			= 2,
 	__RSIP_LFP_MAX__
 };
+
+#define RSIP_LFP_MAX				(__RSIP_LFP_MAX__ - 1)
 
 /* Remote Flow Policies */
 enum {
@@ -68,6 +78,8 @@ enum {
 	RSIP_RFP_NO_POLICY 			= 3,
 	__RSIP_RFP_MAX__
 };
+
+#define RSIP_RFP_MAX				(__RSIP_RFP_MAX__ - 1)
 
 enum {
 	RSIP_MSG_TYPE_UNSPEC 			= 0,
@@ -92,6 +104,8 @@ enum {
 	RSIP_MSG_TYPE_ASSIGN_RESPONSE_IPSEC 	= 23,
 	__RSIP_MSG_TYPE_MAX__
 };
+
+#define RSIP_MSG_TYPE_MAX			(__RSIP_MSG_TYPE_MAX__ - 1)
 
 enum {
 	RSIP_ERROR_UNSPEC 			= 0,
@@ -129,5 +143,7 @@ enum {
 	RSIP_ERROR_IPSEC_SPI_INUSE 		= 403,
 	__RSIP_ERROR_MAX__
 };
+
+#define RSIP_ERROR_MAX				(__RSIP_ERROR_MAX__ - 1)
 
 #endif /* _NBAPI_VOLTOS_RSIP_H */

@@ -9,8 +9,8 @@
 #ifndef _NBAPI_VOLTOS_DIO_H
 #define _NBAPI_VOLTOS_DIO_H
 
-typedef unsigned short				__voltos_dio_portn_t;
-typedef unsigned short				__voltos_dio_portv_t;
+typedef unsigned short				__dio_portn_t;
+typedef unsigned short				__dio_portv_t;
 
 enum {
 	DIO_PORT_APP_TYPE_UNSPEC		= 0,

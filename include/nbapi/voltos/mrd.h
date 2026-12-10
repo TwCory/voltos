@@ -18,30 +18,36 @@
 
 enum {
 	MRD_MSG_TYPE_UNSPEC		= 0,
+#define MRD_MSG_TYPE_UNSPEC		MRD_MSG_TYPE_UNSPEC
 	MRD_MSG_TYPE_ADVERTISEMENT	= 1,
+#define MRD_MSG_TYPE_ADVERTISEMENT	MRD_MSG_TYPE_ADVERTISEMENT
 	MRD_MSG_TYPE_SOLICITATION	= 2,
+#define MRD_MSG_TYPE_SOLICITATION	MRD_MSG_TYPE_SOLICITATION
 	MRD_MSG_TYPE_TERMINATION	= 3,
+#define MRD_MSG_TYPE_TERMINATION	MRD_MSG_TYPE_TERMINATION
 	__MRD_MSG_TYPE_MAX__
 };
 
-struct mrd_advertise_pkt {
-	__u8 				type;
-	__u8 				ad_interval;
-	__csum16 			checksum;
-	__net16 			query_interval;
-	__net16 			robustness_variable;
-};
+#define MRD_MSG_TYPE_MAX		(__MRD_MSG_TYPE_MAX__ - 1)
+
+struct mrd_advert_pkt {
+	__u8 type;
+	__u8 adv_interval;
+	__csum16 chksum;
+	__net16 query_interval;
+	__net16 robust_var;
+} __attribute__ ((packed));
 
 struct mrd_solicit_pkt {
-	__u8 				type;
-	__u8 				reserved;
-	__csum16 			checksum;
-};
+	__u8 type;
+	__u8 rsrvd;
+	__csum16 chksum;
+} __attribute__ ((packed));
 
-struct mrd_terminate_pkt {
-	__u8 				type;
-	__u8 				reserved;
-	__csum16 			checksum;
-};
+struct mrd_term_pkt {
+	__u8 type;
+	__u8 rsrvd;
+	__csum16 chksum;
+} __attribute__ ((packed));
 
 #endif /* _NBAPI_VOLTOS_MRD_H */

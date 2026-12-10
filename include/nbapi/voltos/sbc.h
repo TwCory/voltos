@@ -8,4 +8,6 @@
 #ifndef _NBAPI_VOLTOS_SBC_H
 #define _NBAPI_VOLTOS_SBC_H
 
+#define SBC_VERSION		1
+
 #endif /* _NBAPI_VOLTOS_SBC_H */

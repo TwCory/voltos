@@ -9,4 +9,6 @@
 #ifndef _NBAPI_VOLTOS_WAAS_H
 #define _NBAPI_VOLTOS_WAAS_H
 
+#define WAAS_VERSION	1
+
 #endif /* _NBAPI_VOLTOS_WAAS_H */

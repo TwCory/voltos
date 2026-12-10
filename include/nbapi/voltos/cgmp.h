@@ -9,6 +9,8 @@
 #ifndef _NBAPI_VOLTOS_CGMP_H
 #define _NBAPI_VOLTOS_CGMP_H
 
+#define CGMP_VERSION		1
+
 struct cgmp_hdr {
 
 };

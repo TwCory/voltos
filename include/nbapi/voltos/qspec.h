@@ -9,6 +9,8 @@
 #ifndef _NBAPI_VOLTOS_QSPEC_H
 #define _NBAPI_VOLTOS_QSPEC_H
 
+#define QSPEC_VERSION		1
+
 enum {
 	QSPEC_OBJECT_
 };

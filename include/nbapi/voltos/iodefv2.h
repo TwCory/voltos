@@ -9,5 +9,6 @@
 #ifndef _NBAPI_VOLTOS_IODEFV2_H
 #define _NBAPI_VOLTOS_IODEFV2_H
 
+#define IODEFV2_VERSION		2
 
 #endif /* _NBAPI_VOLTOS_IODEFV2_H */

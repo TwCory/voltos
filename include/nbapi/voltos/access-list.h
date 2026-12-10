@@ -16,6 +16,16 @@ typedef unsigned short 				__acl_id_t;
 typedef unsigned int				__acl_seq_t;
 
 enum {
+	ACL_ID_TYPE_NUMBER 			= 0,
+#define ACL_ID_TYPE_NUMBER			ACL_ID_TYPE_NUMBER
+	ACL_ID_TYPE_NAME 			= 1,
+#define ACL_ID_TYPE_NAME			ACL_ID_TYPE_NAME
+	__ACL_ID_TYPE_MAX__
+};
+
+#define ACL_ID_TYPE_MAX				(__ACL_ID_TYPE_MAX__ - 1)
+
+enum {
 	ACL_FLAG_INTERNAL			= (1 << 0),
 #define ACL_FLAG_INTERNAL			ACL_FLAG_INTERNAL
 	ACL_FLAG_COMPILED			= (1 << 1),

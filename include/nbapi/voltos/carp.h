@@ -14,6 +14,7 @@
 #define CARP_PROTOCOL		112
 #define CARP_TTL		255
 
+#define CARP_ADVSKEW_MIN	0
 #define CARP_ADVSKEW_MAX	240
 
 struct carp_hdr {

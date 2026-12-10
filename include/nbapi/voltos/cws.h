@@ -9,4 +9,6 @@
 #ifndef _NBAPI_VOLTOS_CWS_H
 #define _NBAPI_VOLTOS_CWS_H
 
+#define CWS_VERSION		1
+
 #endif /* _NBAPI_VOLTOS_CWS_H */

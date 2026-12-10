@@ -116,22 +116,22 @@ enum {
 #define SSTP_PROTOCOL_MAX				(__SSTP_PROTOCOL_MAX__ - 1)
 
 struct sstp_hdr {
-	__u8 						version;
-	__u8							reserved:7,
-								c_bit:1;
-	__net16						length;
+	__u8 version;
+	__u8	reserved:7,
+		c_bit:1;
+	__net16	length;
 } __attribute__ ((packed));
 
 struct sstp_ctrl_pkt {
-	struct sstp_hdr					header;
-	__net16						msg_type;
-	__net16						nr_attrs;
-	unsigned char					attrs[];
+	struct sstp_hdr	hdr;
+	__net16	msg_type;
+	__net16	nr_attrs;
+	unsigned char attrs[];
 } __attribute__ ((packed));
 
 struct sstp_data_pkt {
-	struct sstp_hdr					header;
-	unsigned char					data[];
+	struct sstp_hdr	hdr;
+	unsigned char data[];
 } __attribute__ ((packed));
 
 #endif /* _NBAPI_VOLTOS_SSTP_H */

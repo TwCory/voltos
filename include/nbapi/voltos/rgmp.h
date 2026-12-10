@@ -9,6 +9,8 @@
 #ifndef _NBAPI_VOLTOS_RGMP_H
 #define _NBAPI_VOLTOS_RGMP_H
 
+#define RGMP_VERSION		1
+
 struct rgmp_hdr {
 
 };

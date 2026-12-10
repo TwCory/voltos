@@ -9,6 +9,8 @@
 #ifndef _NBAPI_VOLTOS_L2NAT_H
 #define _NBAPI_VOLTOS_L2NAT_H
 
+#define L2NAT_VERSION			1
+
 #define L2NAT_INSTANCE_NAME_SIZE	(80)
 
 enum {

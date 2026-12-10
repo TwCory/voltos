@@ -9,6 +9,8 @@
 #ifndef _NBAPI_VOLTOS_ZHLS_H
 #define _NBAPI_VOLTOS_ZHLS_H
 
+#define ZHLS_VERSION			1
+
 enum {
 	ZHLS_AFI_UNSPEC			= 0,
 #define ZHLS_AFI_UNSPEC			ZHLS_AFI_UNSPEC

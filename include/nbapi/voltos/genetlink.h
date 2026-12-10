@@ -16,10 +16,10 @@
 #define GENL_ID_MIN		1
 #define GENL_ID_MAX		1024
 
-struct genl_msg_hdr {
-	__u8 			command;
-	__u8 			version;
-	__u16 			reserved;
+struct genlmsghdr {
+	__u8 cmd;
+	__u8 version;
+	__u16 rsrvd;
 };
 
 #endif /* _NBAPI_VOLTOS_GENETLINK_H */

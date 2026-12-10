@@ -8,4 +8,6 @@
 #ifndef _NBAPI_VOLTOS_MDT_H
 #define _NBAPI_VOLTOS_MDT_H
 
+#define MDT_VERSION		1
+
 #endif /* _NBAPI_VOLTOS_MDT_H */

@@ -30,9 +30,9 @@
 #define IF_NAME_SIZE					IFNAMSIZ
 #endif /* IF_NAME_SIZE */
 
-typedef int 						__kernel_if_index_t;
+typedef int 						__if_index_t;
 
-enum __kernel_if_flags {
+enum __if_flags {
 	IFF_UP						= (1 << 0),
 #define IFF_UP						IFF_UP
 	IFF_BROADCAST					= (1 << 1),
@@ -75,7 +75,7 @@ enum __kernel_if_flags {
 #define IFF_VOLATILE					IFF_VOLATILE
 };
 
-typedef enum __kernel_if_flags 				__kernel_if_flags_t;
+typedef enum __if_flags 				__if_flags_t;
 
 enum {
 	IF_STATE_UNKNOWN				= 0,
@@ -130,17 +130,17 @@ enum {
 #define IF_LINK_MODE_MAX				(__IF_LINK_MODE_MAX__ - 1)
 
 struct ifmap {
-	unsigned long 					mem_start;
-	unsigned long 					mem_end;
-	unsigned short 					base_addr; 
-	unsigned char 					irq;
-	unsigned char 					dma;
-	unsigned char 					port;
+	unsigned long mem_start;
+	unsigned long mem_end;
+	unsigned short base_addr; 
+	unsigned char irq;
+	unsigned char dma;
+	unsigned char port;
 };
 
 struct if_settings {
-	unsigned int 					type;
-	unsigned int 					size;
+	unsigned int type;
+	unsigned int size;
 
 	union {
 

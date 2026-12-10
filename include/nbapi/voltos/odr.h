@@ -9,6 +9,8 @@
 #ifndef _NBAPI_VOLTOS_ODR_H
 #define _NBAPI_VOLTOS_ODR_H
 
+#define ODR_VERSION			1
+
 enum {
 	ODR_AFI_UNSPEC			= 0,
 #define ODR_AFI_UNSPEC			ODR_AFI_UNSPEC

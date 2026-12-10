@@ -9,6 +9,8 @@
 #ifndef _NBAPI_VOLTOS_HSLS_H
 #define _NBAPI_VOLTOS_HSLS_H
 
+#define HSLS_VERSION			1
+
 enum {
 	HSLS_AFI_UNSPEC			= 0,
 #define HSLS_AFI_UNSPEC			HSLS_AFI_UNSPEC

@@ -9,6 +9,10 @@
 #ifndef _NBAPI_VOLTOS_MVR_H
 #define _NBAPI_VOLTOS_MVR_H
 
+#define MVR_VERSION			1
+
+#define MVR_GROUP_NAME_SIZE		(32)
+
 #define MVR_GROUP_ID_MIN		1
 #define MVR_GROUP_ID_MAX		256
 

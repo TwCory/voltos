@@ -9,4 +9,6 @@
 #ifndef _NBAPI_VOLTOS_NBAR_H
 #define _NBAPI_VOLTOS_NBAR_H
 
+#define NBAR_VERSION		1
+
 #endif /* _NBAPI_VOLTOS_NBAR_H */

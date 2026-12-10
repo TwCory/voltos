@@ -8,6 +8,8 @@
 #ifndef _NBAPI_VOLTOS_DMI_H
 #define _NBAPI_VOLTOS_DMI_H
 
+#define DMI_VERSION				1
+
 enum {
 	DMI_ACCESS_UNSPEC			= 0,
 #define DMI_ACCESS_UNSPEC			DMI_ACCESS_UNSPEC

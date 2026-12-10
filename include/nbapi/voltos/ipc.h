@@ -9,10 +9,6 @@
 #ifndef _NBAPI_VOLTOS_IPC_H
 #define _NBAPI_VOLTOS_IPC_H
 
-#include <asm/ipcbuf.h>
-
-#define IPC_MSGHDR_CACHE_MIN		1
-#define IPC_MSGHDR_CACHE_MAX		1500
-#define IPC_MSGHDR_CACHE_DEFAULT	1000
+#define IPC_VERSION		1
 
 #endif /* _NBAPI_VOLTOS_IPC_H */

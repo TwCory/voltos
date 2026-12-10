@@ -10,6 +10,7 @@
 #define _NBAPI_VOLTOS_SCCP_H
 
 #define SCCP_PORT				2000
+#define SCCP_VERSION				1
 
 enum {
 	SCCP_SESSION_STATE_DOWN			= 0,

@@ -8,6 +8,8 @@
 #ifndef _NBAPI_VOLTOS_IDA_CLIENT_H
 #define _NBAPI_VOLTOS_IDA_CLIENT_H
 
+#define IDA_VERSION				1
+
 #ifndef IDA_SERVER_URL_DEFAULT
 #define IDA_SERVER_URL_DEFAULT			"example.com"
 #endif /* IDA_SERVER_URL_DEFAULT */

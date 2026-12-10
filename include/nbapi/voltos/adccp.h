@@ -10,6 +10,8 @@
 
 #include <voltos/types.h>
 
+#define ADCCP_VERSION		1
+
 struct adccp_hdr {
 	__u8 ctrl0;
 	__u8 ctrl1;

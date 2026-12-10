@@ -10,5 +10,6 @@
 #ifndef _NBAPI_VOLTOS_IP_VS_H
 #define _NBAPI_VOLTOS_IP_VS_H
 
+#define IP_VS_VERSION		1
 
 #endif /* _NBAPI_VOLTOS_IP_VS_H */

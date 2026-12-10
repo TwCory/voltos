@@ -9,5 +9,6 @@
 #ifndef _NBAPI_VOLTOS_LLTD_H
 #define _NBAPI_VOLTOS_LLTD_H
 
+#define LLTD_VERSION			1
 
 #endif /* _NBAPI_VOLTOS_LLTD_H */

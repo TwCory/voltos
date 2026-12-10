@@ -9,6 +9,8 @@
 #ifndef _NBAPI_VOLTOS_BERT_H
 #define _NBAPI_VOLTOS_BERT_H
 
+#define BERT_VERSION						1
+
 #define BERT_PROFILE_NAME_SIZE					(32)
 
 #define BERT_PATTERN_ERROR_MIN					1

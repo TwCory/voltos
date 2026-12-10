@@ -9,6 +9,8 @@
 #ifndef _NBAPI_VOLTOS_FPM_H
 #define _NBAPI_VOLTOS_FPM_H
 
+#define FPM_VERSION			1
+
 #define FPM_PACKAGE_NAME_SIZE		(32)
 #define FPM_PACKAGE_GROUP_NAME_SIZE	(32)
 

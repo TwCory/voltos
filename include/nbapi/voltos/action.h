@@ -9,4 +9,6 @@
 #ifndef _NBAPI_VOLTOS_ACTION_H
 #define _NBAPI_VOLTOS_ACTION_H
 
+#define ACTION_VERSION		1
+
 #endif /* _NBAPI_VOLTOS_ACTION_H */

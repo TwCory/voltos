@@ -11,6 +11,7 @@
 #define _NBAPI_VOLTOS_DNSIX_H
 
 #define DNSIX_PORT					90
+#define DNSIX_VERSION					1
 
 #define DNSIX_DMDP_RETRY_MIN				0
 #define DNSIX_DMDP_RETRY_MAX				200

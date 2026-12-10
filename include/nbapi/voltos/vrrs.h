@@ -9,6 +9,8 @@
 #ifndef _NBAPI_VOLTOS_VRRS_H
 #define _NBAPI_VOLTOS_VRRS_H
 
+#define VRRS_VERSION			1
+
 #define VRRS_GROUP_NAME_SIZE		(32)
 #define VRRS_FOLLOW_NAME_SIZE		(32)
 

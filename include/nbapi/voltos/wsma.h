@@ -9,6 +9,8 @@
 #ifndef _NBAPI_VOLTOS_WSMA_H
 #define _NBAPI_VOLTOS_WSMA_H
 
+#define WSMA_VERSION			1
+
 #define WSMA_PROFILE_NAME_SIZE		(32)
 
 enum {

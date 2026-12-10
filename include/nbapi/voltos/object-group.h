@@ -9,6 +9,8 @@
 #ifndef _NBAPI_VOLTOS_OBJECT_GROUP_H
 #define _NBAPI_VOLTOS_OBJECT_GROUP_H
 
+#define OG_VERSION			1
+
 #define OG_NAME_SIZE			(32)
 
 enum {

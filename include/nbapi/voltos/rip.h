@@ -88,20 +88,20 @@ enum {
 #define RIP_AUTH_TYPE_MAX			(__RIP_AUTH_TYPE_MAX__ - 1)
 
 struct rip_rte {
-	__u16 					family;
-	__u16 					tag;
-	struct in_addr 				prefix;
-	struct in_addr 				mask;
-	struct in_addr				nexthop;
-	__u32					metric;
+	__u16 family;
+	__u16 tag;
+	struct in_addr prefix;
+	struct in_addr mask;
+	struct in_addr nexthop;
+	__u32 metric;
 };
 
 struct rip_pkt {
-	__u8					command;
-	__u8					version;
-	unsigned char				pad0;
-	unsigned char				pad1;
-	struct rip_rte				rte[1];
+	__u8 command;
+	__u8 version;
+	unsigned char pad0;
+	unsigned char pad1;
+	struct rip_rte rte[1];
 };
 
 #endif /* _NBAPI_VOLTOS_RIP_H */

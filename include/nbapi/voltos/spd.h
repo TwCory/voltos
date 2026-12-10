@@ -9,4 +9,6 @@
 #ifndef _NBAPI_VOLTOS_SPD_H
 #define _NBAPI_VOLTOS_SPD_H
 
+#define SPD_VERSION		1
+
 #endif /* _NBAPI_VOLTOS_SPD_H */

@@ -9,6 +9,7 @@
 #ifndef _NBAPI_VOLTOS_PNP_H
 #define _NBAPI_VOLTOS_PNP_H
 
-typedef unsigned short __pnp_port_id_t;
+/* Two-octet port number */
+typedef unsigned short __pnp_portn_t;
 
 #endif /* _NBAPI_VOLTOS_PNP_H */

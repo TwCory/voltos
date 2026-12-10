@@ -9,4 +9,6 @@
 #ifndef _NBAPI_VOLTOS_L3NAT_H
 #define _NBAPI_VOLTOS_L3NAT_H
 
+#define L3NAT_VERSION		1
+
 #endif /* _NBAPI_VOLTOS_L3NAT_H */

@@ -9,6 +9,8 @@
 #ifndef _NBAPI_VOLTOS_DAPR_H
 #define _NBAPI_VOLTOS_DAPR_H
 
+#define DAPR_VERSION				1
+
 #define DAPR_INSTANCE_NAME_SIZE			(20)
 #define DAPR_LINK_GROUP_NAME_SIZE		(50)
 #define DAPR_CLASS_NAME_SIZE			(64)

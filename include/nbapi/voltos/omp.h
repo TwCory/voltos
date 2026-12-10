@@ -9,15 +9,15 @@
 #ifndef _NBAPI_VOLTOS_OMP_H
 #define _NBAPI_VOLTOS_OMP_H
 
-#define OMP_PORT			0
-#define OMP_VERSION			0
+#define OMP_PORT			940
+#define OMP_VERSION			1
 
 enum {
 	OMP_LOSS_REASON_
 };
 
 enum {
-	OMP_SERVICE_
+	OMP_SVC_TYPE_
 };
 
 enum {
@@ -25,7 +25,7 @@ enum {
 };
 
 enum {
-	OMP_L2_ROUTE_TYPE_
+	OMP_L2ROUTE_TYPE_
 };
 
 enum {

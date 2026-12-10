@@ -8,4 +8,6 @@
 #ifndef _NBAPI_VOLTOS_L3MGR_H
 #define _NBAPI_VOLTOS_L3MGR_H
 
+#define L3MGR_VERSION		1
+
 #endif /* _NBAPI_VOLTOS_L3MGR_H */
