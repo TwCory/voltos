@@ -9,34 +9,19 @@
 #ifndef _ROUTER_AODV_H
 #define _ROUTER_AODV_H
 
-struct aodv_interface {
-	struct aodv_router		*aodv;
-	struct interface 		*interface;
-};
+int aodv_RERR_send();
+int aodv_RERR_recv();
 
-struct aodv_route {
-	struct aodv_router		*aodv;
-	struct route 			*route;
-};
+int aodv_RREP_send();
+int aodv_RREP_recv();
 
-struct aodv_router {
-	bool 				enabled;
-	distance_t			distance;
-};
+int aodv_RREP_ACK_send();
+int aodv_RREP_ACK_recv();
 
-extern void aodv_interface_init(void);
-extern void aodv_router_init(void);
+int aodv_RREQ_send();
+int aodv_RREQ_recv();
 
-extern void aodv_RERR_send();
-extern void aodv_RERR_recv();
-
-extern void aodv_RREP_send();
-extern void aodv_RREP_recv();
-
-extern void aodv_RREP_ACK_send();
-extern void aodv_RREP_ACK_recv();
-
-extern void aodv_RREQ_send();
-extern void aodv_RREQ_recv();
+int aodv_send();
+int aodv_recv();
 
 #endif /* _ROUTER_AODV_H */

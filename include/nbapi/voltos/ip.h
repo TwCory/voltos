@@ -53,6 +53,4 @@ struct ipv4_esp_hdr {
 	unsigned char			esp_data[];
 };
 
-
-
 #endif /* _NBAPI_VOLTOS_IP_H */

@@ -9,24 +9,7 @@
 #ifndef _ROUTER_ISIS_H
 #define _ROUTER_ISIS_H
 
-struct isis_adjacency {
-	struct isis_router 		*isis;
-};
-
-struct isis_circuit {
-	struct isis_router 		*isis;
-};
-
-struct isis_interface {
-	struct isis_router 		*isis;
-	struct interface 		*interface;
-};
-
-struct isis_router {
-	bool 				enabled;
-};
-
-extern void isis_interface_init(void);
-extern void isis_router_init(void);
+int isis_send();
+int isis_recv();
 
 #endif /* _ROUTER_ISIS_H */

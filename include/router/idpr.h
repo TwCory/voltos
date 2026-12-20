@@ -9,22 +9,7 @@
 #ifndef _ROUTER_IDPR_H
 #define _ROUTER_IDPR_H
 
-struct idpr_interface {
-	struct idpr_router		*idpr;
-	struct interface 		*interface;
-};
-
-struct idpr_route {
-	struct idpr_router		*idpr;
-	struct route 			*route;
-};
-
-struct idpr_router {
-	bool 				enabled;
-	distance_t			distance;
-};
-
-extern void idpr_interface_init(void);
-extern void idpr_router_init(void);
+int idpr_send();
+int idpr_recv();
 
 #endif /* _ROUTER_IDPR_H */

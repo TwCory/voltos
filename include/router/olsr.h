@@ -9,34 +9,19 @@
 #ifndef _ROUTER_OLSR_H
 #define _ROUTER_OLSR_H
 
-struct olsr_interface {
-	struct olsr_router 		*olsr;
-	struct interface 		*interface;
-};
+int olsr_HELLO_send();
+int olsr_HELLO_recv();
 
-struct olsr_route {
-	struct olsr_router		*olsr;
-	struct route 			*route;
-};
+int olsr_TC_send();
+int olsr_TC_recv();
 
-struct olsr_router {
-	bool 				enabled;
-	distance_t			distance;
-};
+int olsr_MID_send();
+int olsr_MID_recv();
 
-extern void olsr_interface_init(void);
-extern void olsr_router_init(void);
+int olsr_HNA_send();
+int olsr_HNA_recv();
 
-extern void olsr_hello_send();
-extern void olsr_hello_recv();
-
-extern void olsr_tc_send();
-extern void olsr_tc_recv();
-
-extern void olsr_mid_send();
-extern void olsr_mid_recv();
-
-extern void olsr_hna_send();
-extern void olsr_hna_recv();
+int olsr_send();
+int olsr_recv();
 
 #endif /* _ROUTER_OLSR_H */

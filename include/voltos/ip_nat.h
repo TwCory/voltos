@@ -10,7 +10,7 @@
 
 #include <nbapi/voltos/ip_nat.h>
 
-struct ip_nat_pool {
+struct nat44_pool {
 
 };
 

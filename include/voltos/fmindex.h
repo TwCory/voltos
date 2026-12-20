@@ -11,6 +11,6 @@
 
 typedef struct {
 
-} fmindex_t;
+} fm_index_t;
 
 #endif /* _VOLTOS_FMINDEX_H */

@@ -79,13 +79,13 @@ enum {
 #define PGM_OPTION_MAX			(__PGM_OPTION_MAX__ - 1)
 
 struct pgm_hdr {
-	__net16 			src_port;
-	__net16 			dst_port;
-	__u8 				type;
-	__u8 				options;
-	__csum16 			checksum;
-	__u8 				gsi[PGM_GSI_LEN];
-	__net16 			tsdu_length;
+	__net16 src_port;
+	__net16 dst_port;
+	__u8 type;
+	__u8 options;
+	__csum16 checksum;
+	__u8 gsi[PGM_GSI_LEN];
+	__net16 tsdu_length;
 };
 
 struct pgm_spm_pkt {

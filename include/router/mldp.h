@@ -9,10 +9,7 @@
 #ifndef _ROUTER_MLDP_H
 #define _ROUTER_MLDP_H
 
-struct mldp_interface {
-	struct interface 		*interface;
-};
-
-extern void mldp_interface_init(void);
+int mldp_send();
+int mldp_recv();
 
 #endif /* _ROUTER_MLDP_H */

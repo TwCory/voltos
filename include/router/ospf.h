@@ -9,47 +9,22 @@
 #ifndef _ROUTER_OSPF_H
 #define _ROUTER_OSPF_H
 
-struct ospf_area {
-	struct ospf_router		*ospf;
-};
+int ospf_hello_send();
+int ospf_hello_recv();
 
-struct ospf_interface {
-	struct ospf_router		*ospf;
-	struct interface 		*interface;
-};
+int ospf_dbdesc_send();
+int ospf_dbdesc_recv();
 
-struct ospf_ism {
-	struct ospf_router		*ospf;
-};
+int ospf_lsreq_send();
+int ospf_lsreq_recv();
 
-struct ospf_neighbour {
-	struct ospf_router		*ospf;
-};
+int ospf_lsupd_send();
+int ospf_lsupd_recv();
 
-struct ospf_nsm {
-	struct ospf_router		*ospf;
-};
+int ospf_lsack_send();
+int ospf_lsack_recv();
 
-struct ospf_router {
-	bool 				enabled;
-};
-
-extern void ospf_interface_init(void);
-extern void ospf_router_init(void);
-
-extern void ospf_dbdesc_send();
-extern void ospf_dbdesc_recv();
-
-extern void ospf_hello_send();
-extern void ospf_hello_recv();
-
-extern void ospf_lsack_send();
-extern void ospf_lsack_recv();
-
-extern void ospf_lsreq_send();
-extern void ospf_lsreq_recv();
-
-extern void ospf_lsupd_send();
-extern void ospf_lsupd_recv();
+int ospf_send();
+int ospf_recv();
 
 #endif /* _ROUTER_OSPF_H */

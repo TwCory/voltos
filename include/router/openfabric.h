@@ -9,16 +9,7 @@
 #ifndef _ROUTER_OPENFABRIC_H
 #define _ROUTER_OPENFABRIC_H
 
-struct openfabric_interface {
-	struct openfabric_router	*openfabric;
-	struct interface 		*interface;
-};
-
-struct openfabric_router {
-	bool 				enabled;
-};
-
-extern void openfabric_interface_init(void);
-extern void openfabric_router_init(void);
+int openfabric_send();
+int openfabric_recv();
 
 #endif /* _ROUTER_OPENFABRIC_H */

@@ -14,7 +14,7 @@ enum {
 };
 
 enum {
-	NTS_NEXT_PROTOCOL_
+	NTS_PROTOCOL_
 };
 
 enum {
@@ -22,7 +22,7 @@ enum {
 };
 
 enum {
-	NTS_WARN_
+	NTS_WARNING_
 };
 
 #endif /* _NBAPI_VOLTOS_NTS_H */

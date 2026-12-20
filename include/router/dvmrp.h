@@ -9,14 +9,7 @@
 #ifndef _ROUTER_DVMRP_H
 #define _ROUTER_DVMRP_H
 
-struct dvmrp_interface {
-	struct interface 		*interface;
-};
-
-struct dvmrp_mroute {
-	struct mroute 			*mroute;
-};
-
-extern void dvmrp_interface_init(void);
+int dvmrp_send();
+int dvmrp_recv();
 
 #endif /* _ROUTER_DVMRP_H */

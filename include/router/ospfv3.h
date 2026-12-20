@@ -9,24 +9,22 @@
 #ifndef _ROUTER_OSPFV3_H
 #define _ROUTER_OSPFV3_H
 
-struct ospf6_area {
-	struct ospf6_router 		*ospf6;
-};
+int ospfv3_hello_send();
+int ospfv3_hello_recv();
 
-struct ospf6_interface {
-	struct ospf6_router 		*ospf6;
-	struct interface 		*interface;
-};
+int ospfv3_dbdesc_send();
+int ospfv3_dbdesc_recv();
 
-struct ospf6_neighbour {
-	struct ospf6_router 		*ospf6;
-};
+int ospfv3_lsreq_send();
+int ospfv3_lsreq_recv();
 
-struct ospf6_router {
-	bool 				enabled;
-};
+int ospfv3_lsupd_send();
+int ospfv3_lsupd_recv();
 
-extern void ospf6_interface_init(void);
-extern void ospf6_router_init(void);
+int ospfv3_lsack_send();
+int ospfv3_lsack_recv();
+
+int ospfv3_send();
+int ospfv3_recv();
 
 #endif /* _ROUTER_OSPFV3_H */

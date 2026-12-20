@@ -9,22 +9,7 @@
 #ifndef _ROUTER_PNNI_H
 #define _ROUTER_PNNI_H
 
-struct pnni_interface {
-	struct pnni_router 		*pnni;
-	struct interface 		*interface;
-};
-
-struct pnni_route {
-	struct pnni_router 		*pnni;
-	struct route 			*route;
-};
-
-struct pnni_router {
-	bool 				enabled;
-	distance_t			distance;
-};
-
-extern void pnni_interface_init(void);
-extern void pnni_router_init(void);
+int pnni_send();
+int pnni_recv();
 
 #endif /* _ROUTER_PNNI_H */

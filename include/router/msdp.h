@@ -9,10 +9,7 @@
 #ifndef _ROUTER_MSDP_H
 #define _ROUTER_MSDP_H
 
-struct msdp_interface {
-	struct interface 		*interface;
-};
-
-extern void msdp_interface_init(void);
+int msdp_send();
+int msdp_recv();
 
 #endif /* _ROUTER_MSDP_H */

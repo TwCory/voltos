@@ -18,12 +18,12 @@ struct sockaddr_nl {
 	__u32				snl_groups;
 };
 
-struct nl_msg_hdr {
-	__u32 				length;
-	__u16 				type;
-	__u16 				flags;
-	__u32 				seqno;
-	__u32 				pid;
+struct nlmsghdr {
+	__u32 length;
+	__u16 type;
+	__u16 flags;
+	__u32 seqno;
+	__u32 pid;
 };
 
 #endif /* _NBAPI_VOLTOS_NETLINK_H */

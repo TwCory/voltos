@@ -20,7 +20,7 @@ enum {
 };
 
 enum {
-	NTP_EXT_FIELD_
+	NTP_EXT_
 };
 
 struct ntp_hdr {

@@ -8,6 +8,8 @@
 #ifndef _NBAPI_VOLTOS_PATCHKEY_H
 #define _NBAPI_VOLTOS_PATCHKEY_H
 
+#ifndef __PATCHKEY
 #define __PATCHKEY(id)
+#endif /* __PATCHKEY */
 
 #endif /* _NBAPI_VOLTOS_PATCHKEY_H */

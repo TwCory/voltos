@@ -8,8 +8,12 @@
 #ifndef _NBAPI_VOLTOS_RANDOM_H
 #define _NBAPI_VOLTOS_RANDOM_H
 
-struct rnd_pool_ctx {
+#include <voltos/types.h>
 
+struct rnd_pool_ctx {
+	int entropy_count;
+	int buffer_size;
+	__u32 buffer[];
 };
 
 #endif /* _NBAPI_VOLTOS_RANDOM_H */

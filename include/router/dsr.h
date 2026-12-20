@@ -9,25 +9,7 @@
 #ifndef _ROUTER_DSR_H
 #define _ROUTER_DSR_H
 
-struct dsr_interface {
-	struct dsr_router 		*dsr;
-	struct interface 		*interface;
-};
-
-struct dsr_route {
-	struct dsr_router		*dsr;
-	struct route 			*route;
-};
-
-struct dsr_router {
-	bool 				enabled;
-	distance_t			distance;
-};
-
-extern void dsr_interface_init(void);
-extern void dsr_router_init(void);
-
-extern void dsr_msg_send();
-extern void dsr_msg_recv();
+int dsr_send();
+int dsr_recv();
 
 #endif /* _ROUTER_DSR_H */

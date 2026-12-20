@@ -9,17 +9,7 @@
 #ifndef _ROUTER_BGMP_H
 #define _ROUTER_BGMP_H
 
-struct bgmp_interface {
-	struct interface 		*interface;
-};
-
-struct bgmp_mroute {
-	struct mroute 			*mroute;
-};
-
-extern void bgmp_interface_init(void);
-
-extern void bgmp_msg_send();
-extern void bgmp_msg_recv();
+int bgmp_send();
+int bgmp_recv();
 
 #endif /* _ROUTER_BGMP_H */

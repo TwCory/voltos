@@ -9,4 +9,10 @@
 #ifndef _NBAPI_VOLTOS_NVGRE_H
 #define _NBAPI_VOLTOS_NVGRE_H
 
+#define NVGRE_VNI_LEN		(3)
+
+struct nvgre_hdr {
+
+};
+
 #endif /* _NBAPI_VOLTOS_NVGRE_H */

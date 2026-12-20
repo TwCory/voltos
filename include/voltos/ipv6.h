@@ -10,4 +10,13 @@
 
 #include <nbapi/voltos/ipv6.h>
 
+struct {
+	__u8 hop_limit;
+};
+
+struct {
+	__u8 hop_limit;
+	__u16 mtu;
+};
+
 #endif /* _VOLTOS_IPV6_H */

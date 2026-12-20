@@ -8,7 +8,7 @@
 #ifndef _NBAPI_VOLTOS_FCNTL_H
 #define _NBAPI_VOLTOS_FCNTL_H
 
-#define F_VOLTOS_BASE			(0)
+#define F_VOLTOS_BASE			(1536)
 
 enum {
 	F_SET_LEASE			= (F_VOLTOS_BASE + 1),

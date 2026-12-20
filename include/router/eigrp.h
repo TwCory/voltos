@@ -9,45 +9,25 @@
 #ifndef _ROUTER_EIGRP_H
 #define _ROUTER_EIGRP_H
 
-typedef u16					eigrp_asn_t;
+int eigrp_hello_send();
+int eigrp_hello_recv();
 
-struct eigrp_interface {
-	struct eigrp_router			*eigrp;
-	struct interface 			*interface;
-};
+int eigrp_query_send();
+int eigrp_query_recv();
 
-struct eigrp_neighbour {
-	struct eigrp_router			*eigrp;
-};
+int eigrp_reply_send();
+int eigrp_reply_recv();
 
-struct eigrp_router {
-	eigrp_asn_t				asn;
-	const char				name[EIGRP_INSTANCE_NAME_SIZE];
-	bool 					enabled;
+int eigrp_siaQuery_send();
+int eigrp_siaQuery_recv();
 
-	distance_t				distance_internal;
-	distance_t				distance_external;
-};
+int eigrp_siaReply_send();
+int eigrp_siaReply_recv();
 
-extern void eigrp_interface_init(void);
-extern void eigrp_router_init(void);
+int eigrp_update_send();
+int eigrp_update_recv();
 
-extern void eigrp_hello_send();
-extern void eigrp_hello_recv();
-
-extern void eigrp_query_send();
-extern void eigrp_query_recv();
-
-extern void eigrp_reply_send();
-extern void eigrp_reply_recv();
-
-extern void eigrp_siaQuery_send();
-extern void eigrp_siaQuery_recv();
-
-extern void eigrp_siaReply_send();
-extern void eigrp_siaReply_recv();
-
-extern void eigrp_update_send();
-extern void eigrp_update_recv();
+int eigrp_send();
+int eigrp_recv();
 
 #endif /* _ROUTER_EIGRP_H */
