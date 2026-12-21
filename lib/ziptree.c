@@ -3,7 +3,6 @@
 /*
  *	lib/ziptree.c
  *
- *	Zip Trees
  */
 
 #include <voltos/ziptree.h>

@@ -3,7 +3,6 @@
 /*
  *	lib/zerovec.c
  *
- *	Lightweight Vectors
  */
 
 #include <voltos/zerovec.h>

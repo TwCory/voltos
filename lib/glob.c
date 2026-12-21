@@ -5,9 +5,5 @@
  *
  */
 
+#include <voltos/export.h>
 #include <voltos/glob.h>
-
-bool __pure glob_match(const char *pattern, const char *string)
-{
-
-}

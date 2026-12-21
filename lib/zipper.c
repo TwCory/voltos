@@ -3,7 +3,6 @@
 /*
  *	lib/zipper.c
  *
- *	Zipper Lists
  */
 
 #include <voltos/zipper.h>

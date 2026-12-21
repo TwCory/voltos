@@ -3,7 +3,6 @@
 /*
  *	lib/yaml.c
  *
- *	YAML File Parser
  */
 
 #include <voltos/yaml.h>
